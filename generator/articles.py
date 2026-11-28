@@ -4,13 +4,17 @@ one or two sites only, and every site gets its own full text, so ARTICLES is key
 slug -> shared fields, then content module name -> that site's copy.
 
 Facts checked Nov 2026: horse heights from UGA Extension B1192, sheep and goat height from
-UC ANR, private lines from Sunshine 811, Tampa cart sizes from the city's cart cleaning
+UC ANR, private lines from Sunshine 811, 811 notice, ticket life, tolerance zone and
+the 10-inch homeowner exemption from Fla. Stat. ch. 556 (2026), Tampa cart sizes from the city's cart cleaning
 program. Never add code numbers or permit rules here without a source.
 """
 
 UGA_HORSE = "https://fieldreport.caes.uga.edu/publications/B1192/"
 UC_GOATS = "https://ccfruitandnuts.ucanr.edu/sites/default/files/2020-08/332289.pdf"
 SUNSHINE_811 = "https://sunshine811.com/news-blog/april-is-safe-digging-month-know-the-ground-rules-florida"
+FL_556 = "https://www.flsenate.gov/Laws/Statutes/2026/Chapter556/All"
+SUNSHINE_HOME = "https://www.sunshine811.com/"
+SUNSHINE_PRIVATE = "https://www.sunshine811.com/private-facilities"
 TAMPA_CARTS = "https://www.fox13news.com/news/tampa-solid-waste-department-starts-trash-recycling-bin-cleaning-service"
 
 
@@ -35,6 +39,8 @@ R_GATES = ("Fence Gates", "fence-gates.html", "Walk, double drive and slide gate
 R_DRIVEWAY = ("Driveway Gates", "driveway-gates.html", "Manual gates, with operators as an add-on.")
 R_HOA_GUIDE = ("HOA Approval Guide", "hoa-fence-approval-guide.html", "What to send your HOA before you build.")
 R_FINANCING = ("Financing", "financing.html", "Payment plans through Wisetack.")
+R_REPLACE = ("Fence Replacement", "fence-replacement.html", "Removal, haul-away and a new fence.")
+R_CARE = ("Fence Care &amp; Easy Fixes", "fence-care.html", "Keep your fence in shape, and fix the small things.")
 R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and mesh options for horses and livestock.")
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
@@ -409,6 +415,148 @@ ARTICLES = {
                     ("Can you build one when you install my fence?", "Yes, and that's the easiest time, because the materials and crew are already on site."),
                 ],
                 related=[R_VINYL, R_HOA_GUIDE, R_DUMPSTER],
+            ),
+        },
+    ),
+    "fence-guides/call-811-before-you-dig": dict(
+        kicker="Fence Guides", photo="fence-gates.webp",
+        photo_alt="Wood fence and gate along a Florida backyard",
+        blurb="Why every fence starts with a locate ticket, and what 811 won't mark.",
+        sites={
+            "lutz": dict(
+                name="Call 811 Before You Dig",
+                tagline="Every fence post is a hole in the ground. Here's how to dig them safely.",
+                meta_title="Call 811 Before Installing a Fence in Lutz | {brand}",
+                meta="How Sunshine 811 works for a fence project in Lutz: how far ahead to call, what the paint and flags mean, the lines 811 won't mark, and what we handle for you.",
+                intro=["A fence looks like an above-ground project, but every post means a hole two feet or more into the ground, often dozens of them. Florida runs a free one-call system, Sunshine 811, so the companies with buried lines can mark them before anyone digs. Here's how it works and what it leaves out."],
+                glance=["Free: call 811 or file online", "At least 2 full business days ahead", "Tickets are good for 30 days", "Dig by hand within 24\" of a mark", "Private lines aren't marked"],
+                sections=[
+                    ("How the ticket works", [
+                        f'Florida law asks for notice "not less than 2 full business days" before digging ({_link(FL_556, "Florida Statutes, Chapter 556")}). Weekends and legal holidays don\'t count, so a ticket called in on a Thursday afternoon usually means marks by the following Tuesday. You can call 811 or file online through {_link(SUNSHINE_HOME, "Sunshine 811")}, and it costs nothing.',
+                        "The information on a ticket is valid for 30 calendar days. If the project slips past that, a new ticket is needed before digging starts again.",
+                    ]),
+                    ("Reading the marks in your yard", [
+                        "Utility locators mark their lines with colored paint on the grass and small flags. Each color stands for a type of utility. Florida also sets a tolerance zone of 24 inches on either side of a marked line. Inside that zone, holes have to be dug carefully by hand or with soft-digging methods, not with an auger.",
+                        "If a planned post lands on a mark, we move the post. Shifting a post a foot or two is easy before the fence goes up. Repairing a cut line isn't.",
+                    ]),
+                    ("What 811 doesn't mark", [
+                        f'Member utilities mark the lines they own. Lines you own aren\'t included ({_link(SUNSHINE_PRIVATE, "Sunshine 811 on private lines")}). In Lutz backyards that usually means sprinkler pipe and valves, power to a pool pump, shed or dock, landscape lighting, invisible dog fence wire and gas to a grill or pool heater.',
+                        "Tell us where those run, or show us the valve boxes and the panel. For anything you're unsure of, a private locator can mark it before the crew arrives.",
+                    ]),
+                    ("Lakes, oaks and sandy ground", [
+                        "Many Lutz lots run down to a lake or sit under big oaks. Older homes may have lines that were moved or added over the years, and lake lots often have power or water running toward a dock or pump. Sandy soil makes digging fast, which is exactly why a hidden line can be hit before anyone notices.",
+                    ]),
+                    ("What we handle for you", [
+                        "When 76 FENCE installs your fence, we file the 811 ticket, wait for the marks and plan post locations around them. We still ask about private lines at the estimate, because no ticket covers those.",
+                    ]),
+                ],
+                faqs=[
+                    ("Do I need to call 811 if my contractor is digging?", "The excavator files the ticket. On our jobs, that's us."),
+                    ("Is there an exemption for homeowners?", "Florida's exemption for owners of a single-family home only covers digging up to 10 inches deep. Fence post holes go much deeper."),
+                    ("What if a mark is right where I want the fence?", "We'll adjust the post spacing or the line. A fence can almost always work around a utility."),
+                ],
+                related=[R_REPLACE, R_REPAIR, R_GATES],
+            ),
+            "brooksville": dict(
+                name="Call 811 Before You Dig",
+                tagline="On rural land, the lines 811 marks are only half the story.",
+                meta_title="Call 811 Before You Dig a Fence in Brooksville | {brand}",
+                meta="Fencing acreage in Brooksville or Spring Hill? How Sunshine 811 tickets work, how long they last, and the wells, septic and barn lines you have to find yourself.",
+                intro=["A long pasture or property-line fence can mean hundreds of post holes. Before any of them are dug, Florida's free Sunshine 811 service lets utilities mark their buried lines. On rural property, though, many of the lines that matter belong to you, and nobody will mark those unless you ask."],
+                glance=["Ticket at least 2 full business days ahead", "Free by phone or online", "Good for 30 calendar days", "24\" hand-dig zone around marks", "Wells, septic and barn power are yours to find"],
+                sections=[
+                    ("The basics of a locate ticket", [
+                        f'State law requires notice at least 2 full business days before digging, counting Monday through Friday and leaving out legal holidays ({_link(FL_556, "Chapter 556, Florida Statutes")}). You can call 811 or use {_link(SUNSHINE_HOME, "Sunshine 811 online")}. There\'s no charge.',
+                        "A ticket stays valid for 30 calendar days. Long rural jobs sometimes run in phases, so we watch the dates and renew before a ticket runs out.",
+                    ]),
+                    ("The lines that belong to you", [
+                        f'Utilities mark only what they own and maintain. Sunshine 811 lists the kinds of lines owners are responsible for, such as power to barns and sheds, electric fence feeds, well water, septic and irrigation ({_link(SUNSHINE_PRIVATE, "Sunshine 811")}). On acreage those can run a long way from the house.',
+                        "Before we lay out a fence line, walk it with us and point out the well, pump, septic tank and drainfield, any buried power to outbuildings and water lines to troughs. If you don't know where something runs, a private locator can find it for a fee, which costs far less than a repair.",
+                    ]),
+                    ("Long fence lines and phased work", [
+                        "On a big parcel the marks may be spread out, and grass and rain wear paint down over a few weeks. We flag post locations once the marks are in and check them again before the crew digs. If a stretch of fence has to wait, it waits for a fresh ticket.",
+                    ]),
+                    ("Rock, roots and hand digging", [
+                        "Ground around Brooksville can change from sand to clay or rock over a short distance, and hard spots tempt people to push harder with machines. Florida's tolerance zone is 24 inches on each side of a marked line. Inside it, holes are dug by hand or with soft-digging methods, however slow the ground is.",
+                    ]),
+                ],
+                faqs=[
+                    ("Does 811 mark my well or septic lines?", "No. Those belong to you. Show us where they are, or have a private locator mark them."),
+                    ("Who files the ticket on a fence job?", "The company doing the digging. When we build your fence, we file it and wait for the marks."),
+                    ("Can I skip 811 for a few hand-dug posts?", "Florida's homeowner exemption only covers digging up to 10 inches. Fence posts go deeper, so call first."),
+                ],
+                related=[R_HORSE, R_SPLIT, R_GATES],
+            ),
+        },
+    ),
+    "fence-guides/how-long-do-fences-last-florida": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="What to expect from wood, vinyl, aluminum and chain link in Florida weather.",
+        sites={
+            "lutz": dict(
+                name="How Long Do Fences Last in Florida?",
+                tagline="Sun, rain, sprinklers and sand all take their toll. Here's what lasts.",
+                meta_title="How Long Does a Fence Last in Florida? | {brand}",
+                meta="How long wood, vinyl, aluminum and chain link fences last in Lutz and Pasco, what wears them out, and the build choices that add years.",
+                intro=["Florida is hard on fences. Strong sun fades and dries, heavy summer rain and sprinklers keep the bottom wet, and storms push on every panel. How long yours lasts depends mostly on the material, then on how it was built. Here are the ranges we see in practice, and what moves a fence to the long end of them."],
+                glance=["Wood: often 10 to 15 years", "Vinyl: 20 years or more", "Aluminum: decades, no rust", "Chain link: long-lived if galvanized or coated", "Posts and drainage matter most"],
+                sections=[
+                    ("Typical lifespans by material", [
+                        "<strong>Pressure-treated wood</strong> commonly lasts 10 to 15 years here, sometimes longer with care, and boards often outlast the posts if the posts weren't rated for ground contact. <strong>Vinyl</strong> usually goes 20 years or more without rotting. Its weak points are impact damage and sagging rails on long spans. <strong>Aluminum</strong> doesn't rust or rot, and with a good powder coat it can last for decades. <strong>Chain link</strong> lasts well when the wire is galvanized or vinyl-coated, and its first sign of age is usually rust at the ties and bottom wire.",
+                        "These are ranges from experience, not guarantees. A fence in full sun with sprinklers hitting it every morning will age faster than the same fence in light shade.",
+                    ]),
+                    ("What wears fences out around Lutz", [
+                        "Sprinklers are the big one. A wood fence sprayed daily stays damp at the bottom, which is where rot starts. Lake lots add humidity and the occasional high water. Sandy soil drains well but holds posts loosely if they aren't set deep enough, so leaning shows up before rot does. Oaks drop limbs in storms and lift posts with their roots over time.",
+                    ]),
+                    ("Build choices that add years", [
+                        "The parts you can't see make the difference. Posts set deep in concrete that sheds water away from the wood, ground-contact treated lumber for wood posts, a small gap between the boards and the ground, and stainless or coated fasteners all slow down the damage. For gates, a stronger frame and good hinges keep them from sagging.",
+                    ]),
+                    ("Small habits that help", [
+                        "Aim sprinkler heads away from the fence. Keep mulch and soil from piling against the boards. Seal or stain wood every few years. Rinse vinyl and aluminum now and then. Our <a href=\"fence-care.html\">fence care guide</a> covers the rest.",
+                    ]),
+                    ("Repair or replace?", [
+                        "A few loose boards or one leaning post is a repair. When posts are rotting along a whole run, or you're replacing pieces every season, replacement usually costs less over time. We'll tell you honestly which one you're looking at.",
+                    ]),
+                ],
+                faqs=[
+                    ("Which fence lasts longest in Florida?", "Aluminum and vinyl, since neither rots. Aluminum also handles impacts better, while vinyl gives full privacy."),
+                    ("Does cedar last longer than pressure-treated pine?", "Not usually in ground contact. Even cedar fences often use treated posts for that reason."),
+                    ("Can I make my old wood fence last longer?", "Yes. Fix drainage and sprinkler spray, reset loose posts and seal the boards. That buys years if the posts are still sound."),
+                ],
+                related=[R_CARE, R_REPLACE, R_VINYL],
+            ),
+            "carrollwood": dict(
+                name="How Long Do Fences Last in Florida?",
+                tagline="If your fence came with the house, it may be closer to the end than you think.",
+                meta_title="How Long Does a Fence Last? A Carrollwood Guide | {brand}",
+                meta="How long wood, vinyl, aluminum and chain link fences last in Carrollwood and Northdale, the signs an older fence is near the end, and how to make a new one last.",
+                intro=["Plenty of Carrollwood homes still have the fence that was there when they were bought, and some of those fences are well past their best years. Knowing how long each material usually lasts helps you decide whether to keep patching or plan for something new."],
+                glance=["Treated wood: about 10 to 15 years", "Vinyl and aluminum: 20 years or more", "Shade and roots age fences differently", "Posts fail before boards", "Plan replacement before storm season"],
+                sections=[
+                    ("What each material usually gives you", [
+                        "Here's what we typically see in Tampa conditions. <strong>Pressure-treated pine</strong> lasts around 10 to 15 years, and the posts at ground level usually go first. <strong>Vinyl</strong> doesn't rot and commonly lasts 20 years or more, though it can crack from hard impacts. <strong>Aluminum</strong> won't rust and keeps its finish for many years. <strong>Chain link</strong> lasts a long time if it's galvanized or coated, until rust works into the ties and the bottom wire.",
+                        "Those numbers shift with care, sun and water. Treat them as a guide, not a promise.",
+                    ]),
+                    ("Signs an older fence is near the end", [
+                        "Push on a few posts. If they rock at the base or the wood is soft at the ground line, the posts are failing. Other signs include boards splitting faster than you can replace them, gates that need lifting to latch, panels that lean after every storm and fasteners rusting out. One sign is a repair. Several along the same run usually mean replacement.",
+                    ]),
+                    ("Mature trees: shade, moisture and roots", [
+                        "Carrollwood's big oaks are part of its appeal, but they shorten fence life. Heavy shade keeps wood damp so it grows mildew and rots sooner. Roots lift and tilt posts as they grow, and falling limbs break panels in storms. When we replace a fence under trees, we set posts around major roots rather than through them, and we often suggest vinyl or aluminum where wood keeps rotting.",
+                    ]),
+                    ("Getting more years from a new fence", [
+                        "Ask how deep the posts will go, whether wood posts are rated for ground contact, and how the concrete is finished so water runs off. Keep sprinklers off the fence and leave a gap under the boards. Our <a href=\"fence-care.html\">fence care guide</a> covers yearly upkeep.",
+                    ]),
+                    ("Timing a replacement", [
+                        "If the fence is clearly near the end, try to replace it before hurricane season, not after a storm when every crew in town is booked. Replacing it on your schedule also gives you time to clear HOA approval.",
+                    ]),
+                ],
+                faqs=[
+                    ("My fence is 15 years old. Should I replace it?", "Not automatically. Check the posts first. If they're solid, repairs and sealing may give you years more."),
+                    ("Is vinyl worth it over wood?", "If you plan to stay a long time and want low upkeep, it usually is. Wood costs less up front and is easier to repair."),
+                    ("Can you replace just the worst sections?", "Yes, if the rest is sound and the new sections can match. We'll tell you if they won't."),
+                ],
+                related=[R_REPLACE, R_REPAIR, R_CARE],
             ),
         },
     ),

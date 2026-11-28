@@ -63,8 +63,8 @@ duplicate itself. Suggested homes in brackets.
 
 | Guide | Slug | Home |
 |---|---|---|
-| Call 811 before you dig (Sunshine 811) | /fence-guides/call-811-before-you-dig/ | Lutz, Brooksville |
-| How long fences last in Florida | /fence-guides/how-long-do-fences-last-florida/ | Lutz, Carrollwood |
+| Call 811 before you dig (Sunshine 811) | /fence-guides/call-811-before-you-dig/ | Lutz, Brooksville. LIVE Nov 27 |
+| How long fences last in Florida | /fence-guides/how-long-do-fences-last-florida/ | Lutz, Carrollwood. LIVE Nov 27 |
 | Vinyl vs. aluminum | /fence-guides/vinyl-vs-aluminum/ | North Tampa |
 | Vinyl vs. wood in Florida humidity | /fence-guides/vinyl-vs-wood-florida/ | Carrollwood |
 | Pressure-treated pine vs. cedar | /fence-guides/pressure-treated-vs-cedar/ | Brooksville |

@@ -77,7 +77,7 @@ def core_pages(out_dir):
     """Every page on disk except town pages (fence-company-<town>-fl/) and articles, which are per-site."""
     articles = {f"{slug}/index.html" for slug in ARTICLES}
     return {str(p.relative_to(out_dir)) for p in out_dir.rglob("*.html")
-            if p.relative_to(out_dir).parts[0] not in ("generator", "assets", ".git")
+            if p.relative_to(out_dir).parts[0] not in ("generator", "assets", ".git", ".claude")
             and not p.relative_to(out_dir).parts[0].startswith("fence-company-")
             and str(p.relative_to(out_dir)) not in articles}
 
