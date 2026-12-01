@@ -5,7 +5,7 @@ slug -> shared fields, then content module name -> that site's copy.
 
 Facts checked Nov 2026: horse heights from UGA Extension B1192, sheep and goat height from
 UC ANR, private lines from Sunshine 811, 811 notice, ticket life, tolerance zone and
-the 10-inch homeowner exemption from Fla. Stat. ch. 556 (2026), Tampa cart sizes from the city's cart cleaning
+the 10-inch homeowner exemption from Fla. Stat. ch. 556 (2026), concrete strength gain from the Portland Cement Association, Tampa cart sizes from the city's cart cleaning
 program. Never add code numbers or permit rules here without a source.
 """
 
@@ -15,6 +15,7 @@ SUNSHINE_811 = "https://sunshine811.com/news-blog/april-is-safe-digging-month-kn
 FL_556 = "https://www.flsenate.gov/Laws/Statutes/2026/Chapter556/All"
 SUNSHINE_HOME = "https://www.sunshine811.com/"
 SUNSHINE_PRIVATE = "https://www.sunshine811.com/private-facilities"
+PCA_CURING = "https://www.cement.org/learn/concrete-technology/concrete-construction/curing-in-construction"
 TAMPA_CARTS = "https://www.fox13news.com/news/tampa-solid-waste-department-starts-trash-recycling-bin-cleaning-service"
 
 
@@ -557,6 +558,87 @@ ARTICLES = {
                     ("Can you replace just the worst sections?", "Yes, if the rest is sound and the new sections can match. We'll tell you if they won't."),
                 ],
                 related=[R_REPLACE, R_REPAIR, R_CARE],
+            ),
+        },
+    ),
+    "fence-guides/after-fence-installation-checklist": dict(
+        kicker="Fence Guides", photo="fence-gates.webp",
+        photo_alt="Wood fence and gate along a Florida backyard",
+        blurb="What to check on a new fence, and how to treat it while the concrete cures.",
+        sites={
+            "starkey": dict(
+                name="After Your Fence Is Installed: What to Check",
+                tagline="A short walk-through on day one, and a little patience while the concrete cures.",
+                meta_title="New Fence Checklist: What to Check After Installation | {brand}",
+                meta="A homeowner checklist for a new fence in Starkey Ranch, Odessa and Trinity: walking the line, testing gates, giving the concrete time to cure, and what to watch after the first big rain.",
+                intro=["The crew has packed up and the new fence is standing. Before you move on, take fifteen minutes to walk it, and go easy on it for the first couple of weeks. Concrete hardens quickly, but it keeps getting stronger for weeks after the posts are set, and how you treat the fence early on matters."],
+                glance=["Walk the whole fence line", "Test every gate and latch", "Go easy on gates for the first week", "Don't push, lean or hang things on posts", "Check again after the first heavy rain"],
+                sections=[
+                    ("Give the concrete time", [
+                        f'Concrete feels hard within hours, but it isn\'t at full strength. Most of its strength gain happens over the first month ({_link(PCA_CURING, "Portland Cement Association")}). A post that\'s pushed, pulled or swung on while the footing is young can loosen in the hole, and it won\'t tighten up again on its own.',
+                        "For the first week, open and close gates gently and only as much as you need to. Don't let kids swing on them, and don't prop them wide open in the wind. Keep heavier stress for later: hammocks, dog tie-outs, ladders leaning on the fence and planters hung from the rails. Your crew will tell you if your job needs longer.",
+                    ]),
+                    ("Walk the line", [
+                        "Look down the fence from each end. The top should follow a clean line, whether it's level or stepped down a slope, and the posts should look straight up and down. Check that the gaps between pickets or panels are even, that the bottom clears the ground the way you agreed, and that the fence sits where it was planned along your property line or HOA setback.",
+                        "Look closely for screws or nails standing proud, sharp edges on cut metal, and scratches in powder-coated aluminum. Small touch-ups are easy to sort out now.",
+                    ]),
+                    ("Test every gate", [
+                        "Open each gate fully, then let it go from different positions. It should swing without dragging on the ground and latch on the first try. If you have a pool, the pool gate should close and latch on its own from any open position. Check it before anyone uses the pool, and see our <a href=\"pool-fence-inspection-florida.html\">pool inspection guide</a> for what an inspector looks at.",
+                        "If a gate rubs or a latch misses, don't adjust the hinges yourself. Call us, because adjustments by others aren't covered by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
+                    ]),
+                    ("New-build yards and HOA details", [
+                        "Many Starkey Ranch-area homes are new, and the yard may still be settling from construction. Fresh sod, recently graded soil and new irrigation all shift a little over the first months. Check that sprinkler heads near the fence weren't knocked out of line, and turn any that spray the fence, especially wood.",
+                        "Keep a copy of your HOA approval with your closing papers. If your community does a final look at new fences, the approval and our invoice are usually what they ask for.",
+                    ]),
+                    ("After the first heavy rain", [
+                        "Walk the fence again after the first big summer storm. Look for posts that lean, soil washed out at the base of a post, or water pooling along the fence. Settling in fresh soil isn't unusual, and it's easier to deal with when it's caught early.",
+                    ]),
+                    ("Wood fences: wait before you stain", [
+                        "New pressure-treated wood is often still damp from treatment. Sealing it too soon can trap that moisture. A common test is to sprinkle water on a board: if it beads up, the wood isn't ready, and if it soaks in, it's dry enough to stain. Ask us if you're unsure, or have us stain it for you.",
+                    ]),
+                ],
+                faqs=[
+                    ("How long should I wait before using the gate normally?", "Use it gently for the first week. After that, normal daily use is fine."),
+                    ("Can I put my dog out right away?", "Usually, yes. Check the gaps and the gate latch first, and supervise the first few times."),
+                    ("What should I do if something isn't right?", "Take a photo and contact us with your address. We'll look at it and tell you what's covered."),
+                ],
+                related=[R_GATES, R_CARE, R_HOA_GUIDE],
+            ),
+            "southtampa": dict(
+                name="After Your Fence Is Installed: What to Check",
+                tagline="What to look at on day one, and how to treat the fence for its first few weeks.",
+                meta_title="New Fence Checklist for South Tampa Homes | {brand}",
+                meta="What South Tampa homeowners should check after a new fence goes in: gates and latches, the line along tight lot boundaries, curing concrete, sidewalk-side details and when to stain.",
+                intro=["A new fence looks finished the moment the crew leaves, but the footings under it are still curing. A short inspection now catches small problems while they're easy to fix, and a few weeks of gentle use helps the posts stay solid for years."],
+                glance=["Check the line along tight lot boundaries", "Make sure gates latch on the first try", "Keep loads off posts while concrete cures", "Look at the sidewalk side too", "Hold off on stain until wood dries"],
+                sections=[
+                    ("Treat the posts gently at first", [
+                        f'Concrete sets fast but keeps strengthening, with most of its strength gained over the first month ({_link(PCA_CURING, "Portland Cement Association")}). Until then, avoid putting big loads on the posts. That means no pushing on posts to test them, no ladders leaning on the fence, and no heavy planters, hooks or shade sails attached to it yet.',
+                        "Gates need the most patience, because they put the most strain on a single post. For the first week, open and close them gently, latch them rather than letting them slam, and don't leave them swinging open in the wind.",
+                    ]),
+                    ("Check the line on a tight lot", [
+                        "On narrow South Tampa lots, a few inches matter. Make sure the fence sits where we planned it along the property line, leaves the access you need beside the house, and keeps meters, the AC unit and any alley gate clear. Look at the posts from each end of the run to confirm they're straight and the top line is clean.",
+                    ]),
+                    ("Gates and latches", [
+                        "Test every gate from fully open and half open. It should swing freely, clear the ground and pavers, and latch without being lifted or pushed. If you have a pool, the pool gate must close and latch on its own every time. Check it before anyone swims, and read our <a href=\"pool-fence-inspection-florida.html\">pool inspection guide</a>.",
+                        "If anything is off, call us rather than adjusting hardware yourself. Work by others isn't covered by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
+                    ]),
+                    ("The street-facing side", [
+                        "Front fences in South Tampa are seen from the sidewalk every day. Walk the outside of the fence too. Look for even pickets, clean post caps, no concrete splashed on the pickets, and the finished side facing out where that was agreed. In a historic district, keep the approval paperwork in case anyone asks.",
+                    ]),
+                    ("Salt air, sprinklers and the first storm", [
+                        "Near the bay, rinse aluminum and vinyl now and then to wash off salt. Point sprinkler heads away from wood fences, because constant wetting at the bottom is where rot starts. After the first heavy rain, look for posts that have shifted or soil that's washed out at the base.",
+                    ]),
+                    ("When to stain a new wood fence", [
+                        "Pressure-treated boards often arrive damp and need time to dry before they'll take stain. Try sprinkling a little water on the wood. If it beads, wait. If it soaks in, it's ready. We can check it for you, or handle the staining ourselves.",
+                    ]),
+                ],
+                faqs=[
+                    ("Should I push on the posts to see if they're solid?", "Not in the first few weeks. A hard shove on a young footing can loosen it. If a post looks off, call us instead."),
+                    ("When can I hang planters or lights on the fence?", "Give the concrete a few weeks first, and ask us about the load. Some fences aren't built to carry much weight."),
+                    ("What if a gate starts to sag?", "Call us. A sagging gate is usually a hinge or post issue we can fix, and it may be covered."),
+                ],
+                related=[R_GATES, R_CARE, R_REPAIR],
             ),
         },
     ),
