@@ -65,9 +65,9 @@ duplicate itself. Suggested homes in brackets.
 |---|---|---|
 | Call 811 before you dig (Sunshine 811) | /fence-guides/call-811-before-you-dig/ | Lutz, Brooksville. LIVE Nov 27 |
 | How long fences last in Florida | /fence-guides/how-long-do-fences-last-florida/ | Lutz, Carrollwood. LIVE Nov 27 |
-| Vinyl vs. aluminum | /fence-guides/vinyl-vs-aluminum/ | North Tampa |
+| Vinyl vs. aluminum | /fence-guides/vinyl-vs-aluminum/ | North Tampa. LIVE Dec 1 |
 | Vinyl vs. wood in Florida humidity | /fence-guides/vinyl-vs-wood-florida/ | Carrollwood |
-| Pressure-treated pine vs. cedar | /fence-guides/pressure-treated-vs-cedar/ | Brooksville |
+| Pressure-treated pine vs. cedar | /fence-guides/pressure-treated-vs-cedar/ | Brooksville. LIVE Dec 1 |
 | Will a vinyl privacy fence survive hurricane winds? | /fence-guides/vinyl-fence-hurricane-winds/ | Westchase, South Tampa |
 | Fencing near ponds, preserves and conservation easements | /fence-guides/fence-near-pond-or-preserve/ | North Tampa, Starkey |
 | Good neighbor fence tips and Florida boundary basics | /fence-guides/good-neighbor-fence-tips/ | Westchase |

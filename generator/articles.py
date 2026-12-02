@@ -16,6 +16,7 @@ FL_556 = "https://www.flsenate.gov/Laws/Statutes/2026/Chapter556/All"
 SUNSHINE_HOME = "https://www.sunshine811.com/"
 SUNSHINE_PRIVATE = "https://www.sunshine811.com/private-facilities"
 PCA_CURING = "https://www.cement.org/learn/concrete-technology/concrete-construction/curing-in-construction"
+POOL_LAW = "https://www.flsenate.gov/Laws/Statutes/2025/515.29"
 TAMPA_CARTS = "https://www.fox13news.com/news/tampa-solid-waste-department-starts-trash-recycling-bin-cleaning-service"
 
 
@@ -639,6 +640,83 @@ ARTICLES = {
                     ("What if a gate starts to sag?", "Call us. A sagging gate is usually a hinge or post issue we can fix, and it may be covered."),
                 ],
                 related=[R_GATES, R_CARE, R_REPAIR],
+            ),
+        },
+    ),
+    "fence-guides/vinyl-vs-aluminum": dict(
+        kicker="Fence Guides", photo="hurricane-fence-repair.webp",
+        photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
+        blurb="Privacy or a view? How the two low-upkeep fences compare.",
+        sites={
+            "northtampa": dict(
+                name="Vinyl vs. Aluminum Fencing",
+                tagline="Both skip the painting and the rot. The real choice is what you want to see.",
+                meta_title="Vinyl vs. Aluminum Fence: Which Fits Your North Tampa Yard? | {brand}",
+                meta="Vinyl or aluminum for a North Tampa home? How they compare on privacy, pond and preserve views, pools, HOA rules, wind, upkeep and cost.",
+                intro=["Vinyl and aluminum are the two fences North Tampa homeowners ask about most, and for good reason: neither one rots, rusts or needs paint. Beyond that they're very different. Vinyl is a wall you can't see through, and aluminum is an outline you can. Start with that, and the rest of the decision usually falls into place."],
+                glance=["Vinyl: full privacy", "Aluminum: open views", "Both handle Florida weather", "Pools and HOAs often favor aluminum", "Vinyl usually costs a bit less per foot"],
+                sections=[
+                    ("Privacy versus view", [
+                        "If you want to block out a neighbor's yard, a busy road or a two-story house that overlooks your patio, vinyl is the answer. A solid privacy panel hides almost everything. If your yard faces a pond, a conservation area or a golf course, aluminum keeps that view while still giving you a secure edge.",
+                        "Some homes use both: vinyl along the sides where neighbors are close, and aluminum across the back where the view is.",
+                    ]),
+                    ("Ponds, preserves and HOA rules", [
+                        "Many New Tampa and North Tampa communities are built around retention ponds and preserves, and plenty of their HOAs ask for open fencing on lots that face the water. Check your community's guidelines before you choose. If solid fences are limited to certain lot lines, our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> explains what to send with your application.",
+                    ]),
+                    ("Pools", [
+                        f'Either material can be part of a pool barrier. Florida requires a residential pool barrier to be at least 4 feet high on the outside ({_link(POOL_LAW, "s. 515.29")}), with gates that close and latch on their own. Aluminum is the more common pool fence here because it lets you see the pool from the house, which matters when kids are swimming. Vinyl works too, if you value privacy around the pool more than sightlines.',
+                    ]),
+                    ("Wind and weather", [
+                        "Aluminum lets wind pass between the pickets, so it puts less load on the posts during a storm. A solid vinyl panel catches the wind like a sail, which is why post depth, concrete and reinforced rails matter so much with vinyl. Neither will survive a direct hit from a falling tree, but both shrug off heat, humidity and summer rain far better than wood.",
+                    ]),
+                    ("Upkeep and cost", [
+                        "Both need little more than an occasional rinse. White vinyl can show mildew in shady spots and is easy to wash. Powder-coated aluminum can be touched up if it gets scratched. On price, a 6-foot vinyl privacy fence and a 4- or 5-foot aluminum fence often land in a similar range, but height, gates and style change the numbers a lot, so compare quotes on the same layout.",
+                    ]),
+                ],
+                faqs=[
+                    ("Which lasts longer?", "Both commonly last 20 years or more. Aluminum handles knocks from mowers and balls a little better, while vinyl can crack from a hard hit."),
+                    ("Will aluminum keep my dog in?", "For most dogs, yes. For small dogs and puppies, ask about puppy picket panels with tighter gaps at the bottom."),
+                    ("Can I mix vinyl and aluminum on one property?", "Yes, if your HOA allows it. It's a common way to get privacy on the sides and a view out the back."),
+                ],
+                related=[R_VINYL, R_ALUMINUM, R_HOA_GUIDE],
+            ),
+        },
+    ),
+    "fence-guides/pressure-treated-vs-cedar": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="Which wood makes sense for a fence in Hernando County, and where each one fits.",
+        sites={
+            "brooksville": dict(
+                name="Pressure-Treated Pine vs. Cedar",
+                tagline="Both make a good wood fence. They just spend your money in different places.",
+                meta_title="Pressure-Treated Pine vs. Cedar Fence in Brooksville | {brand}",
+                meta="Choosing between pressure-treated pine and cedar for a fence in Brooksville, Spring Hill or rural Hernando County: cost, rot and termites, looks, long runs and upkeep.",
+                intro=["If you've settled on a wood fence, the next question is usually pine or cedar. Pressure-treated pine is the workhorse of Florida fencing. Cedar costs more and looks it. Here's how they compare out here, where fences run long and the ground stays damp half the year."],
+                glance=["Treated pine: lower cost, built for ground contact", "Cedar: nicer grain, less shrinking and warping", "Posts are usually treated either way", "Long rural runs favor pine", "Both need sealing to last"],
+                sections=[
+                    ("What each wood is", [
+                        "<strong>Pressure-treated pine</strong> is southern yellow pine that has had preservative forced deep into the wood to resist rot and termites. It's strong, widely available and the most affordable wood fence. <strong>Cedar</strong> gets its resistance naturally, mostly from the heartwood. It's lighter, smells great, and tends to stay straighter as it dries.",
+                    ]),
+                    ("Where it touches the ground", [
+                        "The bottom of the posts is where wood fences fail in Florida. For that reason, we normally set treated posts rated for ground contact, even on a cedar fence. Cedar boards and rails then sit above the ground where they dry out between rains. It's the best of both: a cedar look with a post that's built for wet sand.",
+                    ]),
+                    ("Long runs and acreage", [
+                        "On a big Hernando County parcel, a fence can run hundreds of feet, and the price difference adds up fast. Treated pine is usually the practical choice for long property lines, pastures and back fences. Many owners put cedar where it's seen up close, around the house, the patio or the front entry, and use pine everywhere else.",
+                    ]),
+                    ("Looks and movement", [
+                        "Fresh treated pine often has a green or brown tint and arrives wet, so expect some shrinking, twisting and gaps as it dries over the first months. Cedar starts a warm reddish color, moves less and weathers to a silver gray if left alone. Either can be stained to the color you want once it's dry enough.",
+                    ]),
+                    ("Upkeep", [
+                        "Neither wood is maintenance-free. Sealing or staining every few years slows graying, cracking and mildew on both. Keep sprinklers off the boards and soil away from the bottom. Our <a href=\"fence-care.html\">fence care guide</a> covers the routine.",
+                    ]),
+                ],
+                faqs=[
+                    ("Which one lasts longer here?", "With treated posts under both, the boards on either can last many years. In direct ground contact, treated pine usually outlasts cedar."),
+                    ("Is cedar worth the extra cost?", "If the fence is close to the house and you care about the look, often yes. For long runs, most people choose pine."),
+                    ("Will termites go after cedar?", "Cedar heartwood resists them better than untreated pine, but treated pine is specifically protected. That's another reason we use treated posts."),
+                ],
+                related=[R_WOOD, R_PRIVACY, R_CARE],
             ),
         },
     ),
