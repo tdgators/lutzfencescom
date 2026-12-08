@@ -8,7 +8,7 @@ sites aren't near-duplicates), and run: python3 build_all.py --site <domain>
 Town-page wording can use {town}, {state}, {state_full}, {brand}, {region} placeholders."""
 from pathlib import Path
 
-from content import wesleychapel, springhill  # newer sites keep towns + copy beside their wording
+from content import wesleychapel, springhill, brandon, valrico  # newer sites keep towns + copy beside their wording
 
 REPOS = Path(__file__).resolve().parent.parent.parent  # ~/Repos
 
@@ -424,5 +424,39 @@ SITES = {
         ),
         towns=springhill.TOWNS,
         copy=springhill.COPY,
+    ),
+
+    # ------------------------------------------------------------------ brandonfencing.com (FL47)
+    "brandonfencing.com": dict(
+        out_dir=REPOS / "brandonfencingcom",
+        content="brandon",
+        site=dict(
+            name="Brandon Fencing", full_brand="76 FENCE Tampa", brand_sub="Brandon &amp; Seffner",
+            phone="813-669-4555", phone_tel="+18136694555", city="Brandon", region="East Hillsborough",
+            domain="brandonfencing.com",
+            google="https://www.google.com/maps/place/?q=place_id:ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_review="https://search.google.com/local/writereview?placeid=ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_office="Tampa",
+            map_embed="https://www.google.com/maps?q=Brandon,+FL&output=embed",
+        ),
+        towns=brandon.TOWNS,
+        copy=brandon.COPY,
+    ),
+
+    # ------------------------------------------------------------------ valricofence.com (FL47)
+    "valricofence.com": dict(
+        out_dir=REPOS / "valricofencecom",
+        content="valrico",
+        site=dict(
+            name="Valrico Fence", full_brand="76 FENCE Tampa", brand_sub="Valrico, Bloomingdale &amp; Dover",
+            phone="813-669-4555", phone_tel="+18136694555", city="Valrico", region="East Hillsborough",
+            domain="valricofence.com",
+            google="https://www.google.com/maps/place/?q=place_id:ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_review="https://search.google.com/local/writereview?placeid=ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_office="Tampa",
+            map_embed="https://www.google.com/maps?q=Valrico,+FL&output=embed",
+        ),
+        towns=valrico.TOWNS,
+        copy=valrico.COPY,
     ),
 }
