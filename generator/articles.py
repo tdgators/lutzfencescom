@@ -26,6 +26,7 @@ FL_723_035 = "https://www.flsenate.gov/Laws/Statutes/2026/723.035"
 FHWA_NOISE = "https://www.fhwa.dot.gov/environment/noise/noise_barriers/design_construction/keepdown.cfm"
 FL_588_12 = "https://www.flsenate.gov/Laws/Statutes/2026/588.12"
 FL_588_24 = "https://www.flsenate.gov/Laws/Statutes/2026/588.24"
+NHC_SEASON = "https://www.nhc.noaa.gov/climo/"
 FC_CRZ = "https://www.fcgov.com/forestry/files/critical-root-zone-diagrams.pdf"
 
 
@@ -53,9 +54,91 @@ R_FINANCING = ("Financing", "financing.html", "Payment plans through Wisetack.")
 R_REPLACE = ("Fence Replacement", "fence-replacement.html", "Removal, haul-away and a new fence.")
 R_CARE = ("Fence Care &amp; Easy Fixes", "fence-care.html", "Keep your fence in shape, and fix the small things.")
 R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and mesh options for horses and livestock.")
+R_PICKET = ("Picket Fence", "picket-fence.html", "The classic front-yard fence.")
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/front-yard-fence-ideas": dict(
+        kicker="Fence Guides", photo="driveway-gates.webp",
+        photo_alt="Modern Florida home at dusk with a horizontal fence and driveway gate",
+        blurb="Front-yard fences that suit South Tampa homes, and what to check first.",
+        sites={
+            "southtampa": dict(
+                name="Front-Yard Fence Ideas for South Tampa Homes",
+                tagline="A front fence is part of how the house greets the street. Keep it low, open and well made.",
+                meta_title="Front-Yard Fence Ideas for South Tampa Homes | {brand}",
+                meta="Front-yard fence ideas for South Tampa bungalows, Mediterranean revivals and new builds: picket, aluminum and horizontal styles, gates and walkways, and checking city rules before you build.",
+                intro=["South Tampa has some of the most walkable streets in the city, and front yards here are seen up close every day. A front fence can frame a garden, keep a dog or a toddler from reaching the sidewalk, and give an older home a finished look. It works best when it's low, partly open, and chosen to match the house."],
+                glance=["Match the fence to the house style", "Keep it low and partly open", "Plan the gate around the front walk", "Leave room for plants on both sides", "Check city rules before you build"],
+                sections=[
+                    ("Start with the style of the house", [
+                        "Bungalows and older cottages look natural with a white or painted wood picket, or a simple aluminum picket in black. Mediterranean and Spanish-style homes often suit black aluminum or steel with a clean top rail, sometimes paired with low stucco piers. Newer modern homes look sharp with a low horizontal fence in wood or a slatted aluminum style.",
+                        "If you aren't sure, look at the trim and railings already on the house. A fence that repeats their color and shape almost always looks right.",
+                    ]),
+                    ("Keep it low and open", [
+                        "Front fences that you can see through feel welcoming and keep the house visible from the street, which many homeowners like for safety too. Front yards often have lower height limits than backyards, and the details depend on your address and zoning, so this is one place to check the rules before choosing a design.",
+                        "For privacy in front, a low fence with plantings behind it often does more than a taller fence would, and it looks better from the sidewalk.",
+                    ]),
+                    ("The gate and the front walk", [
+                        "Line the gate up with the front walk or the steps, so the path from the sidewalk to the door is straight. A gate a little wider than the walk feels generous, and a latch that's easy to open from both sides makes it practical for deliveries and guests.",
+                        "If you want to keep a dog in, choose a self-closing gate and make sure the latch catches every time. If the front fence is part of a pool barrier, it has to meet Florida's pool barrier rules, and we build it to them.",
+                    ]),
+                    ("Leave room to plant", [
+                        "Front fences look best with something growing along them. Set the fence back far enough from the sidewalk to plant on the street side if you'd like, and leave space behind it for shrubs or flowers. Keep sprinkler heads aimed away from wood so the bottom of the fence stays dry.",
+                    ]),
+                    ("Check the rules first", [
+                        "Inside Tampa city limits, front-yard fences have their own rules on height and placement, and corner lots and driveways can have visibility requirements. Some streets are also in historic districts with their own review. We check what applies to your address and handle any permit that's needed before anything is built.",
+                    ]),
+                ],
+                faqs=[
+                    ("How tall can a front-yard fence be in South Tampa?", "It depends on your address, zoning and the fence design, and front yards usually allow less height than backyards. We check the current rules for your property before we quote."),
+                    ("What's the most popular front fence style here?", "White wood picket on bungalows and black aluminum on Mediterranean and newer homes are the most common requests."),
+                    ("Can a front fence keep my dog in?", "Yes, with a self-closing gate and a latch that catches every time. For small dogs, puppy picket panels close the gaps near the ground."),
+                ],
+                related=[R_PICKET, R_ALUMINUM, R_GATES],
+            ),
+        },
+    ),
+    "fence-guides/best-time-to-install-fence": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="How the seasons, the HOA calendar and a new build affect when to put in a fence.",
+        sites={
+            "starkey": dict(
+                name="The Best Time of Year to Install a Fence",
+                tagline="You can build a fence here any month. Planning around the calendar just makes it easier.",
+                meta_title="Best Time of Year to Install a Fence in Starkey Ranch | {brand}",
+                meta="When to install a fence in Starkey Ranch, Odessa and Trinity: hurricane season, summer rain, HOA approval time, new-build move-ins and pool timing.",
+                intro=["Fences go in all year round in the Tampa Bay area. There's no frozen ground to wait out. But the calendar still matters: hurricane season, summer storms, how long your HOA takes to approve a request, and where you are in moving into a new home all affect when it's easiest to get your fence built. Here's how we'd plan it."],
+                glance=["Fences go in year-round here", "Aim to finish before peak storm season", "Summer storms can shift a day", "Add HOA review time to your plan", "New build? Plan around sod and pool"],
+                sections=[
+                    ("Fall through spring: the easy stretch", [
+                        "The drier months from late fall into spring are usually the simplest time to build. Afternoon storms are less frequent, yards are easier to work in, and the ground is firm. If you have the flexibility, it's a good time to start the conversation, get your HOA approval and get on the schedule.",
+                    ]),
+                    ("Hurricane season", [
+                        f'The Atlantic hurricane season runs from June 1 through November 30 ({_link(NHC_SEASON, "National Hurricane Center")}). If you\'re replacing an old, leaning fence, it\'s better to do it before the stormiest part of the season than to wait for a storm to take it down. After a big storm, a lot of homeowners need fence work at the same time.',
+                    ]),
+                    ("Summer: still a fine time to build", [
+                        "Plenty of fences go in during the summer. Afternoon thunderstorms are common, so crews start early and work around them. Sometimes a storm moves an install day. You get an install date in writing, and if weather moves it, we call you and give you as much notice as we can.",
+                    ]),
+                    ("Count the HOA approval time", [
+                        "In Starkey Ranch and most nearby communities, the association has to approve a fence before it goes in. Review times vary, so check how often your committee meets and what it needs. Add that time to your plan. If you want the fence by a certain date, like before a new puppy comes home or a family event, start the approval early.",
+                        "Our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> covers what to include so the request isn't sent back.",
+                    ]),
+                    ("Moving into a new home", [
+                        "If you're building or just closed on a new home, think about the order of the yard work. Irrigation and sod are often in place before you move in. A pool usually comes before the final pool barrier fence, because the pool and its inspection affect where the barrier goes. Tell us what's planned and we'll fit the fence in at the right point.",
+                        "Many new owners want the fence before they move a dog in. Getting the HOA request in soon after closing keeps that wait short.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can you install a fence in the rainy season?", "Yes. Crews work around afternoon storms. Occasionally weather moves an install day, and we call you if it does."),
+                    ("How far ahead should I plan?", "Start with your HOA's review time, then add a little room for scheduling. Starting early helps if you need the fence by a certain date."),
+                    ("Should I wait until after hurricane season to replace my fence?", "If the old fence is weak or leaning, it's usually better to replace it before peak storm season rather than after a storm."),
+                ],
+                related=[R_REPLACE, R_HOA_GUIDE, R_DOG],
+            ),
+        },
+    ),
     "fence-guides/vinyl-vs-wood-florida": dict(
         kicker="Fence Guides", photo="hurricane-fence-repair.webp",
         photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
