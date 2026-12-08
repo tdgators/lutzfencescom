@@ -58,6 +58,90 @@ R_PICKET = ("Picket Fence", "picket-fence.html", "The classic front-yard fence."
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/new-construction-home-fence": dict(
+        kicker="Fence Guides", photo="pool-fence.webp",
+        photo_alt="Black aluminum pool fence around a lit backyard pool at dusk",
+        blurb="Planning the first fence on a brand-new North Tampa home, from closing day to the last post.",
+        sites={
+            "northtampa": dict(
+                name="Your First Fence on a New-Construction Home",
+                tagline="A new house comes with a bare yard. A little planning makes the first fence the only one you need.",
+                meta_title="Fencing a New-Construction Home in New Tampa | {brand}",
+                meta="Planning a fence for a new-construction home in K-Bar Ranch, Cross Creek and the rest of New Tampa: your survey, easements, drainage swales, utility boxes, HOA review and where the fence fits with a pool.",
+                intro=["Neighborhoods like K-Bar Ranch are still adding new homes, and most of them close with no fence at all. That's actually a good place to start. There's no old fence to tear out, and you get to decide exactly where the fence runs and how the gates work. The trick is knowing what's already on the lot before the first post goes in."],
+                glance=["Your survey shows the lot lines", "Easements may limit where a fence sits", "Don't block the drainage swale", "Leave room around utility boxes", "Order the work with the pool and sod"],
+                sections=[
+                    ("Start with your closing survey", [
+                        "The survey in your closing papers shows the lot lines, the house and any easements. It's the map we build the layout from. On a new lot the corner markers may still be visible, which makes it easy to confirm the lines before anything is set.",
+                        "If the survey and what you see in the yard don't seem to match, it's worth sorting out before the fence goes in. Moving a fence later costs far more than checking first.",
+                    ]),
+                    ("Easements and drainage", [
+                        "New lots often have drainage or utility easements along the back or sides. A fence may be allowed in an easement, but the utility or the HOA may need access, and a fence there could have to come out if they dig. Your survey and HOA rules tell you what applies.",
+                        "Many new lots also have a shallow swale that carries rainwater toward the street or a pond. A fence across it should let water flow freely, so we leave a gap under the bottom rail where it crosses. Changing the grading can also affect your builder's warranty, so we work with the yard as it was graded.",
+                    ]),
+                    ("Utility boxes and meters", [
+                        "Look for green power or cable boxes, meters and pull boxes near the lot lines. Utility crews need room to reach them, so we keep the fence clear and add a gate if the box ends up inside the yard. We also have the utility lines marked before we dig.",
+                    ]),
+                    ("HOA review comes first", [
+                        "New Tampa associations review fence requests before anything is built, and newer sections sometimes have stricter style lists than older ones. Your builder may also have rules until the neighborhood is turned over to the homeowners. We give you a layout and product details to submit, and our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> covers what to send.",
+                    ]),
+                    ("Getting the order right", [
+                        "If a pool is coming, tell us at the start. The pool and its barrier have to work together, and the final barrier usually goes in once the pool's location is set. We can build the rest of the fence first and close the pool side later, or do it all at once.",
+                        "Sod and irrigation are usually in place at closing. We note where the sprinkler lines run so posts miss them, and we clean up so the new lawn isn't left torn up.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can I put my fence right on the property line?", "Often you can build close to it, but HOA rules and easements may set the fence back. We lay it out from your survey and your approved plan."),
+                    ("Do I need my builder's OK?", "If the builder still runs the HOA in your section, they may review the request. Check your documents, and we'll provide what they ask for."),
+                    ("Should I wait until the pool is done?", "Not always. We can build most of the fence now and finish the pool barrier once the pool is in."),
+                ],
+                related=[R_HOA_GUIDE, R_ALUMINUM, R_DOG],
+            ),
+        },
+    ),
+    "fence-guides/how-to-choose-a-fence-contractor": dict(
+        kicker="Fence Guides", photo="fence-gates.webp",
+        photo_alt="Wood fence and gate along a Florida backyard",
+        blurb="What to ask, and what to look for in a written proposal, before you hire a fence company.",
+        sites={
+            "lutz": dict(
+                name="How to Choose a Fence Contractor",
+                tagline="The right fence company is easy to spot once you know what to ask.",
+                meta_title="How to Choose a Fence Contractor in Lutz, FL | {brand}",
+                meta="How to compare fence companies in Lutz and Land O' Lakes: licensing and insurance, written proposals, post depth and concrete, removal, permits, HOA paperwork, warranty and payment terms.",
+                intro=["Most people only hire a fence company once or twice, so it's hard to know what a good one looks like. Prices can differ quite a bit between quotes, and it isn't always clear why. These are the questions we'd ask if we were the ones hiring, and the things we put in our own proposals so you can compare."],
+                glance=["Check licensing and insurance", "Get every quote in writing", "Ask how the posts are set", "Know who handles permits and the HOA", "Read the warranty before you sign"],
+                sections=[
+                    ("Licensing and insurance", [
+                        "Ask which counties the company is licensed in and ask for a certificate of insurance. A crew working in your yard should be covered if someone gets hurt or something gets damaged. We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we'll send the certificate if you ask.",
+                    ]),
+                    ("A written proposal you can compare", [
+                        "A good proposal lists the material, the height, the total length, each gate and its width, and the hardware. It should also say whether removing the old fence and hauling it away is included. Two quotes for \"a six-foot privacy fence\" can be very different jobs once those details are written down.",
+                        "If something you discussed isn't on paper, ask for it to be added before you sign.",
+                    ]),
+                    ("How the posts go in", [
+                        "Posts are what keep a fence standing in a summer storm. Ask how deep they're set, whether they go in concrete, and how far apart they'll be. Ask what the gate posts are like too, since gates take the most strain. Lutz has a mix of sandy soil and low, wet spots, and a good installer will tell you how they handle both.",
+                    ]),
+                    ("Permits, the HOA and digging", [
+                        "Ask who pulls the permit, if one is needed, and who prepares the HOA paperwork. Ask whether they call in a utility locate before digging, which Florida law requires. Our guide to <a href=\"fence-guides/call-811-before-you-dig.html\">calling 811 before you dig</a> explains how that works.",
+                    ]),
+                    ("Warranty, schedule and payment", [
+                        "Get the warranty in writing and read what it covers, for how long, and what voids it. Ask how the schedule works. We give you an install date in writing, and if weather moves it, we call you and give you as much notice as we can.",
+                        "Ask how payments are split and what's due when. If you'd like to spread the cost out, ask whether financing is offered.",
+                    ]),
+                    ("Reviews and real work", [
+                        "Read recent reviews and look for how the company handled a problem, not just the five-star ones. Ask for photos of fences they've built nearby, or the street of one you can drive by. A company that's proud of its work is happy to show it.",
+                    ]),
+                ],
+                faqs=[
+                    ("Why are fence quotes so different?", "Usually the scope is different: post depth and spacing, gate hardware, material grade, or whether removal is included. Compare the written details, not just the total."),
+                    ("Should I pay a deposit?", "Many companies ask for one to order material. Make sure the amount and the payment schedule are written in the contract."),
+                    ("What should a fence warranty cover?", "Ask about both the workmanship and the materials, how long each lasts, and what you'd need to do to keep it valid."),
+                ],
+                related=[R_REPLACE, R_FINANCING, R_REPAIR],
+            ),
+        },
+    ),
     "fence-guides/front-yard-fence-ideas": dict(
         kicker="Fence Guides", photo="driveway-gates.webp",
         photo_alt="Modern Florida home at dusk with a horizontal fence and driveway gate",
