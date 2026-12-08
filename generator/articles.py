@@ -23,6 +23,9 @@ OSU_ROOTS = "https://extension.oregonstate.edu/catalog/em-8994-protecting-trees-
 NRCS_HBRACE = "https://efotg.sc.egov.usda.gov/references/Public/ME/how_to_build_an_H_brace.pdf"
 FL_723_002 = "https://www.flsenate.gov/Laws/Statutes/2026/723.002"
 FL_723_035 = "https://www.flsenate.gov/Laws/Statutes/2026/723.035"
+FHWA_NOISE = "https://www.fhwa.dot.gov/environment/noise/noise_barriers/design_construction/keepdown.cfm"
+FL_588_12 = "https://www.flsenate.gov/Laws/Statutes/2026/588.12"
+FL_588_24 = "https://www.flsenate.gov/Laws/Statutes/2026/588.24"
 FC_CRZ = "https://www.fcgov.com/forestry/files/critical-root-zone-diagrams.pdf"
 
 
@@ -53,6 +56,89 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/privacy-fence-busy-road": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="What a privacy fence does for a yard that backs up to traffic, and what it doesn't.",
+        sites={
+            "brandon": dict(
+                name="Privacy Fences for Homes Near Busy Roads",
+                tagline="It will hide the traffic. It won't silence it. Here's how to get the most from it.",
+                meta_title="Privacy Fences Near Busy Roads in Brandon, FL | {brand}",
+                meta="A straight-talk Brandon guide to privacy fences for yards that back up to busy roads: what a fence does for view, headlights and noise, materials, height, gaps and where the line can go.",
+                intro=["A lot of Brandon backyards face a road that never really quiets down. A solid privacy fence is the most common fix we're asked for, and it does a lot: it hides the cars, blocks headlights at night, and makes the yard feel like yours again. It does less for noise than people hope. Here's what to expect, and how to get the most out of the fence you build."],
+                glance=["Great for view and headlights", "Modest help with noise", "Solid panels, no gaps", "Know where your line ends", "Plan for road grime and wind"],
+                sections=[
+                    ("What a privacy fence actually does", [
+                        "A full-height solid fence takes the traffic out of view from the patio and the ground floor. It blocks headlight sweep across the yard and the windows at night, and it keeps people on the sidewalk or road shoulder from looking in. For most families, that's the main thing they wanted.",
+                    ]),
+                    ("The honest answer about noise", [
+                        f'Highway sound walls are built to strict rules, and even they don\'t stop all traffic noise. The Federal Highway Administration says a wall starts to help once it\'s tall enough to break the line of sight between the road and the home, it has to be long with no openings, and gaps for driveways or streets ruin its effect ({_link(FHWA_NOISE, "FHWA")}).',
+                        "A backyard fence is much shorter and thinner than a sound wall, and the road is usually open at the ends. So expect it to take the edge off, not to make the yard quiet. Anyone who tells you otherwise is selling something.",
+                    ]),
+                    ("Getting the most out of it", [
+                        "Choose solid panels with no gaps between boards. Board-on-board wood or solid vinyl privacy panels work better than spaced pickets. Keep the bottom close to the ground, and run the fence the full length of the side facing the road, wrapping the corners where you can, so sound and light don't come around the ends.",
+                        "Landscaping on your side helps soften the rest. Shrubs and plantings won't block much noise either, but together with the fence they make the yard feel more closed in and private.",
+                    ]),
+                    ("Where the fence can go", [
+                        "The land along a road often includes a strip that belongs to the county or the road, not to you, even if you've been mowing it for years. Your survey shows where your lot ends. There may also be a utility easement along the back line. We check the survey and build on your side of the line.",
+                        "On corner lots and near driveways, visibility rules can limit fence height so drivers can see each other. We check what applies at your address and handle any permit that's needed.",
+                    ]),
+                    ("Living with a fence on a busy road", [
+                        "A solid fence facing a road catches wind, so posts and footings matter more here. Road dust and exhaust leave a film that shows most on white vinyl, so a darker color or wood stain can hide it better. A rinse with the hose a couple of times a year keeps any finish looking clean.",
+                    ]),
+                ],
+                faqs=[
+                    ("Will a privacy fence block road noise?", "Somewhat. A tall, solid fence with no gaps takes the edge off, but it won't make a yard next to a busy road quiet. It does block the view and headlights."),
+                    ("Wood or vinyl for a road-facing fence?", "Both work. Solid vinyl panels have no gaps and need little upkeep; board-on-board wood also closes gaps and can be stained a darker color that hides road grime."),
+                    ("Can I fence the strip between my yard and the road?", "Only if it's actually your property. That strip often belongs to the county. Your survey shows where your lot ends."),
+                ],
+                related=[R_PRIVACY, R_VINYL, R_WOOD],
+            ),
+        },
+    ),
+    "fence-guides/pasture-livestock-fence-basics": dict(
+        kicker="Fence Guides", photo="horse-pasture-fence.webp",
+        photo_alt="Black four-rail board fence in a green Florida pasture with a horse in the distance",
+        blurb="Choosing a pasture fence for the animals you keep, and keeping them off the road.",
+        sites={
+            "dadecity": dict(
+                name="Pasture and Livestock Fence Basics",
+                tagline="Start with the animals and the road out front. The fence follows from there.",
+                meta_title="Pasture &amp; Livestock Fence Basics in Dade City, FL | {brand}",
+                meta="A Dade City guide to pasture and livestock fencing: Florida's statewide livestock law, matching wire and boards to cattle, horses and goats, corners and gates, and walking the line.",
+                intro=["The country around Dade City still runs cattle, horses and goats, and plenty of newer owners are fencing their first few acres. A pasture fence has one main job: keep the animals where they belong. Here's what we think through on a property walk before recommending a fence."],
+                glance=["Florida has a statewide livestock law", "The animals decide the fence", "Corners and gates carry the load", "Mind the road frontage first", "Walk the line after storms"],
+                sections=[
+                    ("Florida's livestock law", [
+                        f'Florida has had a statewide livestock law since 1949, applying across the whole state ({_link(FL_588_12, "Fla. Stat. 588.12")}). An owner who intentionally, knowingly or negligently lets livestock run at large or stray onto public roads can be charged with a misdemeanor ({_link(FL_588_24, "Fla. Stat. 588.24")}).',
+                        "In practice, that makes road frontage the most important fence on the property. If you're fencing in stages, start with the lines along the road and the driveway gate.",
+                    ]),
+                    ("Let the animals pick the fence", [
+                        "Cattle lean and push, so they need tight wire and strong posts. Many owners use barbed wire or woven wire for cattle. Horses tend to run into or along a fence, so they do better with something they can see, like boards or a smooth, visible wire, and barbed wire isn't a good choice for them. Goats and sheep test every gap and climb, so woven wire with small openings is the usual answer.",
+                        "If you keep more than one kind of animal, or might later, build for the hardest one to hold. Changing a whole fence line later costs far more than building it right once.",
+                    ]),
+                    ("Corners, braces and gates", [
+                        "A wire fence is only as tight as its corners. Corner and end posts take the pull of every strand, so they're braced and set deeper than line posts. Gate posts carry the weight of the gate too. Most sagging pasture fences we see started with a corner or gate post that wasn't braced.",
+                        "Put gates where you'll actually move animals and equipment, often in a corner rather than the middle of a long run, and make drive gates wide enough for your trailer and tractor.",
+                    ]),
+                    ("The land itself", [
+                        "Rolling pasture, low wet spots and old fence rows all affect where posts go. Low ground stays soft in the rainy season, and old fence lines often hide buried wire and stumps. We walk the line with you before quoting so the plan fits the ground.",
+                        "Many addresses with a Dade City mailing label are outside city limits in unincorporated Pasco County. We check your address and handle any permit that's needed.",
+                    ]),
+                    ("Keep an eye on it", [
+                        "Walk the fence after big storms and when you move animals between pastures. Look for fallen limbs on the wire, posts starting to tip, slack strands and gaps under the bottom wire where the ground has washed out. Fixing a small gap today is easier than rounding up cattle on the road tomorrow.",
+                    ]),
+                ],
+                faqs=[
+                    ("Is barbed wire okay for horses?", "It's generally not recommended for horses. Boards or a smooth, visible wire are safer choices."),
+                    ("What fence holds goats?", "Woven wire with small openings, kept tight and close to the ground. Goats test gaps and climb, so we avoid anything they can step up on."),
+                    ("Can you fence part of the property now and the rest later?", "Yes. Start with the road frontage and main gate, and we'll plan corners and gate openings so the next phase ties in cleanly."),
+                ],
+                related=[R_SPLIT, R_GATES, R_REPAIR],
+            ),
+        },
+    ),
     "fence-guides/pond-preserve-lot-fence": dict(
         kicker="Fence Guides", photo="pool-fence.webp",
         photo_alt="Black aluminum pool fence around a lit backyard pool at dusk",
@@ -134,7 +220,7 @@ ARTICLES = {
                     ("What's the most affordable fence for a few acres?", "Wire field fence usually costs the least per foot for long runs. Board and split rail cost more but look more finished near the road or house."),
                     ("Do I need a survey for a long back-line fence?", "It's strongly recommended. If the corner markers can't be found, a surveyor can re-stake them before we build."),
                 ],
-                related=[R_HORSE, R_GATES, R_PRIVACY],
+                related=[R_SPLIT, R_GATES, R_PRIVACY],
             ),
         },
     ),
@@ -259,7 +345,7 @@ ARTICLES = {
                     ("Why does my farm gate keep sagging?", "Usually the hinge post is leaning, not the gate itself. A braced hinge post and adjustable hinges fix most sagging gates."),
                     ("Can you add a gate to an existing pasture fence?", "Yes. We cut it in, set and brace new gate posts, and tie the fence back in tight on both sides."),
                 ],
-                related=[R_GATES, R_HORSE, R_DRIVEWAY],
+                related=[R_GATES, R_SPLIT, R_DRIVEWAY],
             ),
         },
     ),
