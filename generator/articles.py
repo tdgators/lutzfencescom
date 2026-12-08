@@ -27,6 +27,10 @@ FHWA_NOISE = "https://www.fhwa.dot.gov/environment/noise/noise_barriers/design_c
 FL_588_12 = "https://www.flsenate.gov/Laws/Statutes/2026/588.12"
 FL_588_24 = "https://www.flsenate.gov/Laws/Statutes/2026/588.24"
 NHC_SEASON = "https://www.nhc.noaa.gov/climo/"
+FWC_TORTOISE = "https://myfwc.com/wildlifehabitats/wildlife/gopher-tortoise/"
+FWC_TORTOISE_PERMITS = "https://myfwc.com/license/wildlife/gopher-tortoise-permits/"
+FWC_GATOR = "https://myfwc.com/wildlifehabitats/wildlife/alligator/"
+FWC_GATOR_PDF = "https://myfwc.com/media/1660/livingwithalligators.pdf"
 FC_CRZ = "https://www.fcgov.com/forestry/files/critical-root-zone-diagrams.pdf"
 
 
@@ -58,6 +62,87 @@ R_PICKET = ("Picket Fence", "picket-fence.html", "The classic front-yard fence."
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/fence-next-to-preserve": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="Building a fence that backs onto woods or conservation land: wildlife, plants and upkeep.",
+        sites={
+            "northtampa": dict(
+                name="Building a Fence Along a Preserve or Conservation Area",
+                tagline="Backing onto the woods is part of the appeal. The fence just has to live next to them.",
+                meta_title="Fences Next to Preserves and Conservation Land in New Tampa | {brand}",
+                meta="Planning a fence that backs onto wooded preserve or conservation land in Tampa Palms, Hunter's Green and New Tampa: gopher tortoises, digging animals, vines and leaf litter, and a strip for upkeep.",
+                intro=["Many homes in Tampa Palms, Hunter's Green and the rest of New Tampa back onto wooded preserve or conservation land. It means shade, privacy and wildlife right behind the yard. It also means the fence line sits where the woods meet the lawn, and that edge brings a few things to plan for that a fence between two houses never sees."],
+                glance=["Look for gopher tortoise burrows", "Close the gap under the fence", "Keep vines and leaves off it", "Leave a strip to maintain it", "Don't clear past your line"],
+                sections=[
+                    ("Gopher tortoises", [
+                        f'Gopher tortoises live in yards as well as woods, and they dig wide, half-moon-shaped burrows in sandy ground. In Florida the tortoise is listed as Threatened, and both the tortoise and its burrow are protected by state law ({_link(FWC_TORTOISE, "FWC")}).',
+                        f'The FWC says any work within 25 feet of a burrow counts as disturbing it, and that needs an FWC permit first ({_link(FWC_TORTOISE_PERMITS, "FWC permits")}). If you\'ve seen a burrow near where the fence will go, tell us. We check the line before we dig and plan around anything we find.',
+                    ]),
+                    ("Animals that dig and squeeze under", [
+                        "Armadillos, raccoons and other animals that come out of the woods will use any gap under a fence. A fence set with the bottom close to the ground is harder to get under. For small dogs, puppy picket panels close the gaps between pickets near the ground on an aluminum fence.",
+                        "No fence keeps out every animal, and snakes go wherever they like. But a fence without gaps at the bottom keeps most visitors out of the yard and most pets in.",
+                    ]),
+                    ("Vines, leaves and shade", [
+                        "Vines from the woods grow onto a fence fast in the summer, and they hold moisture against it. Leaves pile up against the bottom, and heavy shade keeps wood damp for longer. Pull vines off while they're small, and rake leaves away from the base a few times a year.",
+                        "Aluminum and vinyl shrug off damp shade better than wood. If you prefer wood, a good sealer and a fence that's kept clear of the soil help it last.",
+                    ]),
+                    ("Leave room to take care of it", [
+                        "If the fence sits right against the trees, you can't reach the back side to trim, clean or repair it. Where your lot allows, set the fence a little inside the line so there's a strip you can mow and walk. Check your survey and HOA rules first, since some associations set where the fence must sit on lots backing onto conservation land.",
+                    ]),
+                    ("Your side of the line", [
+                        "The land behind many New Tampa lots belongs to the HOA, the CDD or a conservation easement, and it's usually meant to stay natural. Trim what hangs over your own yard, but don't clear brush or cut trees past your line without checking who owns the land. We build only on your side, to the layout on your survey.",
+                    ]),
+                ],
+                faqs=[
+                    ("Will a fence keep wildlife out of my yard?", "It keeps most larger animals out, especially with no gap at the bottom. Snakes and small animals can still get through, and birds and squirrels go over."),
+                    ("What if there's a gopher tortoise burrow near my fence line?", "Tell us before the install. Burrows are protected and work near them needs an FWC permit, so we plan the line around them."),
+                    ("Can I clear the woods behind my fence?", "Usually not. That land often belongs to the HOA or CDD or is under a conservation easement. Check before cutting anything past your line."),
+                ],
+                related=[R_ALUMINUM, R_DOG, R_HOA_GUIDE],
+            ),
+        },
+    ),
+    "fence-guides/pond-lot-safety-kids-dogs": dict(
+        kicker="Fence Guides", photo="dog-fence.webp",
+        photo_alt="Black aluminum puppy-picket fence along a green lawn",
+        blurb="Using your fence and gates to keep kids and dogs safe when the backyard faces a pond.",
+        sites={
+            "starkey": dict(
+                name="Pond Lots: Keeping Kids and Dogs Safe",
+                tagline="A pond view is a great thing to have. The fence is what keeps the water's edge out of reach.",
+                meta_title="Pond Lot Fences for Kids and Dogs in Starkey Ranch | {brand}",
+                meta="How Starkey Ranch, Odessa and Trinity families with pond lots use fences and gates to keep kids and dogs away from the water: self-closing gates, no gaps, alligator safety and daily habits.",
+                intro=["A lot of homes around Starkey Ranch look out over a pond. It's a lovely view, but every Florida pond can have alligators, snakes and steep banks, and a toddler or a curious dog can get to the edge faster than you'd think. A well-planned fence and gate turn the backyard into a place they can play while you keep the view."],
+                glance=["Close the yard on every side", "Self-closing, self-latching gates", "No gaps a small dog fits through", "Keep pets away from the water", "Never feed wildlife"],
+                sections=[
+                    ("Close the whole yard", [
+                        "A fence on just the pond side leaves the side yards open, and kids and dogs find the gap. For safety, the fence should close the yard on every side, with the house as one wall. Most pond lots use open aluminum on the water side to keep the view, and the HOA may require it.",
+                    ]),
+                    ("Gates that close on their own", [
+                        "Most of the time, a kid or a dog gets out because a gate was left open. Self-closing hinges and a latch that catches on its own keep the gate shut even when someone forgets. Put the latch high enough that small children can't reach it, and check every few months that it still closes firmly from any position.",
+                        "If the yard has a pool, the fence and gates may also be your pool barrier, and Florida has specific rules for those. Our <a href=\"pool-fence-inspection-florida.html\">pool inspection guide</a> covers them.",
+                    ]),
+                    ("Close the gaps", [
+                        "Small dogs can squeeze between standard pickets or under the bottom rail. Puppy picket panels add extra pickets near the ground, and keeping the bottom of the fence close to the grade stops digging and crawling. Gates should have the same spacing as the fence around them.",
+                    ]),
+                    ("Alligators and the water's edge", [
+                        f'The FWC\'s advice is to keep pets away from the water\'s edge and never to feed alligators ({_link(FWC_GATOR_PDF, "FWC Living with Alligators")}). Walk dogs on a leash near ponds, and don\'t let them swim or drink there. A fence helps, but adults watching is still the main protection.',
+                        f'If an alligator worries you, call the FWC Nuisance Alligator Hotline at 866-FWC-GATOR (866-392-4286) ({_link(FWC_GATOR, "FWC")}). Don\'t try to move it yourself.',
+                    ]),
+                    ("Habits that help", [
+                        "Teach kids that the pond gate is a grown-ups-only gate. Keep toys and balls inside the fence so nobody climbs over to get them. Don't leave ladders, chairs or planters next to the fence where they help someone climb it.",
+                    ]),
+                ],
+                faqs=[
+                    ("Will an aluminum fence keep an alligator out?", "A solid, well-set fence makes it much harder for wildlife to wander into the yard, but no fence is a guarantee. Keep watching kids and pets near water."),
+                    ("Can the gate face the pond?", "It can, if your HOA allows it. Many families choose a self-closing gate with a high latch so it stays shut."),
+                    ("Will my HOA let me fence the pond side?", "Most allow it with open fencing such as aluminum. We give you the layout and details to submit."),
+                ],
+                related=[R_ALUMINUM, R_DOG, R_GATES],
+            ),
+        },
+    ),
     "fence-guides/fix-sagging-gate": dict(
         kicker="Fence Guides", photo="fence-gates.webp",
         photo_alt="Wood fence and gate along a Florida backyard",
