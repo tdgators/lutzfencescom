@@ -203,6 +203,43 @@ def body_class():
     return f' class="{cls}"' if cls else ""
 
 
+# Office addresses for structured data (ZIPs checked against OpenStreetMap, Dec 2026).
+OFFICES = {
+    "Lutz": dict(streetAddress="2831 Allegra Way", addressLocality="Lutz", postalCode="33559"),
+    "Tampa": dict(streetAddress="8270 Woodland Center Blvd", addressLocality="Tampa", postalCode="33614"),
+}
+
+
+def business_schema():
+    """JSON-LD tying this site to the real office and Google Business Profile it belongs to.
+    Uses the office's real address (never a made-up address in the site's town) and no
+    self-published ratings. Rendered on the homepage and contact page only."""
+    import json
+    # Name, address and phone must agree with one real Google profile. The Lutz office's
+    # profile goes with the Lutz number; every site on the Tampa number points to the Tampa office.
+    office = "Lutz" if SITE["phone_tel"] == SITE["lutz_phone_tel"] else "Tampa"
+    off = OFFICES[office]
+    gbp = dict((name, url) for name, _addr, url in SITE["google_profiles"])[office]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "@id": f"https://{SITE['domain']}/#business",
+        "name": SITE["full_brand"],
+        "alternateName": SITE["name"],
+        "url": f"https://{SITE['domain']}/",
+        "telephone": SITE["phone_tel"],
+        "email": SITE["email"],
+        "logo": f"https://{SITE['domain']}/assets/images/logo.png",
+        "image": f"https://{SITE['domain']}/assets/images/logo.png",
+        "address": {"@type": "PostalAddress", **off, "addressRegion": "FL", "addressCountry": "US"},
+        "areaServed": [{"@type": "Place", "name": f"{t[0]}, FL"} for t in TOWNS],
+        "hasMap": gbp,
+        "sameAs": [gbp, SITE["fb"], SITE["ig"]],
+    }
+    js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{js}</script>\n'
+
+
 def page(title, description, path, content, canonical=None, noindex=False):
     canonical = canonical or f"https://{SITE['domain']}{pretty_url(path)}"
     head_meta = ('<meta name="robots" content="noindex">' if noindex
@@ -224,7 +261,7 @@ def page(title, description, path, content, canonical=None, noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="{THEME.get('fonts_href', DEFAULT_FONTS)}" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
-{theme_style()}</head>
+{business_schema() if path in ("index.html", "contact-us.html") else ""}{theme_style()}</head>
 <body{body_class()}>
 {header_html()}
 {content}
