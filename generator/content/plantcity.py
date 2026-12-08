@@ -59,7 +59,7 @@ LOCAL_SECTION = dict(
 )
 
 COPY = dict(
-    hero_lead="Privacy, farm, dog and pool fencing for Plant City and east Hillsborough, planned around the work each fence does and installed on the day we set.",
+    hero_lead="Privacy, farm, dog and pool fencing for Plant City and east Hillsborough, planned around the work each fence does and installed on the day we schedule.",
     why_local=("Owners Who Answer the Phone", "Tom &amp; Kate Donnelly own 76 FENCE Tampa, so a Plant City customer with a question reaches the people responsible for the job."),
     about_lead="Plant City Fences is how 76 FENCE Tampa, owned by Tom &amp; Kate Donnelly, works in east Hillsborough.",
     about_story=[
@@ -74,7 +74,7 @@ COPY = dict(
         "Fences in {town} take a beating from sun, rain, dogs and daily traffic. {brand} plans each one around the hardest use it will see, not the easiest.",
         "{brand} builds in {town} for owners who expect a fence to do a job: hold the dog, stop the calves, screen the neighbors or let the truck through without a fight.",
         "Whether it's a tired wood privacy fence in {town} or a brand-new pool enclosure, {brand} sizes the posts, gates and hardware for how hard the fence will be worked.",
-        "{brand} measures every {town} job on site, asks who and what will lean on the fence, and gives a firm install date before any digging starts.",
+        "{brand} measures every {town} job on site, asks who and what will lean on the fence, and gives you an install date before any digging starts.",
         "Out around {town}, plenty of fences have to keep animals in and equipment moving. {brand} lays out gates where you actually drive and corners that stay tight.",
         "For a {town} property, {brand} starts with the practical questions: what's inside, what's outside, and what has to pass through the gate.",
     ],
@@ -86,7 +86,7 @@ COPY = dict(
     town_permit=[
         "{town} is an incorporated city, so fence work inside its limits goes through the City of Plant City. Some addresses with a Plant City mailing label sit outside those limits in unincorporated Hillsborough County. We check your address and handle any permit that's needed.",
         "{town} lies in unincorporated Hillsborough County, so the county is the permitting authority there. Whether a permit is required depends on the fence and whether it encloses a pool; we check your address and handle any permit that's needed.",
-        "{town} sits inside Plant City's limits, so the City of Plant City handles fence permits there, and the community association may have its own say on style or color. We check your address and handle any permit that's needed.",
+        "{town} sits inside Plant City's limits, so the City of Plant City handles fence permits there, and the community association has its own say on style and color, so we help you get that approval too. We check your address and handle any permit that's needed.",
         "{town} is outside any city limits, which puts fence work under Hillsborough County. What's required depends on the project; we check your address and handle any permit that's needed.",
         "Fence work in {town} falls under Hillsborough County because the community isn't incorporated. We check your address and handle any permit that's needed, including pool barriers.",
         "{town} is an unincorporated part of Hillsborough County, so county rules apply rather than city ones. We check your address and handle any permit that's needed.",
@@ -193,7 +193,7 @@ CONTENT = {
         "hero": {
             "eyebrow": "Plant City Fences · 76 FENCE Tampa",
             "h1": "Fences Built to Take a Beating",
-            "lead": "Dogs that charge the boards, cattle that lean on the wire, trucks through the gate every morning. We plan around the hard use and show up on the day we promise.",
+            "lead": "Dogs that charge the boards, cattle that lean on the wire, trucks through the gate every morning. We plan around the hard use and show up on the day we schedule.",
             "cta": "Line Up a Free Quote",
             "badges": ["Farm, Field &amp; Backyard", "Gates for Trucks &amp; Tractors",
                        '<a href="warranty.html" style="color:inherit">Workmanship Backed 76 Weeks</a>', "Owner-Operated"],
@@ -206,7 +206,7 @@ CONTENT = {
             "items": [
                 ("Licensed, Insured, On Record", LICENSED),
                 ("Sized for Real Wear", "Gate posts, bracing and hardware are picked for how hard the fence gets used, not the lightest option that would pass."),
-                ("A Date You Can Plan Around", "You get an install date in writing, and if weather moves it, we call you instead of leaving you to wonder."),
+                ("A Date You Can Plan Around", "You get an install date in writing. If weather moves it, we call you, and we give you as much notice as we can."),
                 ("Workmanship Covered 76 Weeks", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> backs the installation; the manufacturer backs the materials."),
                 ("City Limits or County", "Part of Plant City is inside the city and part isn't. We check your address and handle any permit that's needed."),
                 ("Pay Over Time", "Bigger jobs can be split into monthly payments with <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),

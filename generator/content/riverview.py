@@ -24,8 +24,9 @@ community in the eastern part of the Riverview CDP (a former CDP, merged into Ri
 Progress Village is a CDP bordering Riverview on the west, with I-75 as its eastern edge. Gibsonton
 is a CDP bordered by Riverview to the north and east and Hillsborough Bay to the west; the Alafia
 runs through it and US 41 crosses its center. Apollo Beach is a CDP southwest of Riverview on Tampa
-Bay with an extensive canal system. Panther Trace is a master-planned community in Riverview off
-US 301 (real-estate listing sites; no official source)."""
+Bay with an extensive canal system. Panther Trace: Hillsborough County plat listings ("Panther Trace Ph 1B/C", "Panther Trace Phase 1
+Townhomes") and Florida Auditor General filings for Panther Trace I and II Community Development
+Districts (clubhouses on Bramfield Dr and Newgate Crest Dr, Riverview). Dec 2026."""
 from new_pages import POOL_LAW, POOL_FEATURES
 
 LAW = f'<a href="{POOL_LAW}" target="_blank" rel="noopener">Fla. Stat. 515.29</a>'
@@ -500,7 +501,7 @@ CONTENT = {
         "notes": {
             "riverview": "Riverview is a large unincorporated community in south Hillsborough County, with the Alafia River flowing through its northern part. Much of it is newer master-planned subdivisions with associations, alongside older streets and riverfront lots that often have none.",
             "boyette": "Boyette is a community in the eastern part of Riverview, named for the Boyette family and once counted as its own census area before being folded into Riverview. Many homes here sit in planned subdivisions with association review.",
-            "panther-trace": "Panther Trace is a master-planned community in Riverview off US 301, made up of several villages. Expect association guidelines for fence style, color and placement, especially on pond lots.",
+            "panther-trace": "Panther Trace is a planned community in Riverview with its own community development districts and association rules. Expect guidelines for fence style, color and placement, especially on pond lots.",
             "progress-village": "Progress Village is an unincorporated community just west of Riverview, with I-75 along its eastern edge. It mixes established homes with newer development, so some lots have an association and some don't.",
             "gibsonton": "Gibsonton is an unincorporated community between Riverview and Hillsborough Bay, with the Alafia River running through it and US 41 through its center. Lots range from older homes on larger parcels to newer subdivisions.",
             "apollo-beach": "Apollo Beach is an unincorporated community southwest of Riverview on Tampa Bay, known for its long network of canals. Waterfront lots often call for open aluminum fencing that keeps the view.",
