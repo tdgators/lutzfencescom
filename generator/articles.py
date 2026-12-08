@@ -53,6 +53,91 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/pond-preserve-lot-fence": dict(
+        kicker="Fence Guides", photo="pool-fence.webp",
+        photo_alt="Black aluminum pool fence around a lit backyard pool at dusk",
+        blurb="What to check before fencing a lot that backs up to water or a preserve.",
+        sites={
+            "wesleychapel": dict(
+                name="Fencing a Pond or Preserve Lot",
+                tagline="Check four things before the fence line is drawn: survey, easements, HOA and the ground.",
+                meta_title="Fencing a Pond or Preserve Lot in Wesley Chapel | {brand}",
+                meta="A Wesley Chapel checklist for fencing a pond or preserve lot: reading your survey, easements and common land, HOA rules for open fencing, wet ground, and keeping the view.",
+                intro=["Lots that back up to a pond or a preserve are some of the most popular in Wesley Chapel. They also take the most planning to fence. The back line may not be where you think it is, someone else may own or maintain the land behind it, and your HOA probably has rules for that side of the yard. Here's the order we work through it."],
+                glance=["Start with your survey", "Find any easements on the back line", "Check HOA rules for water-facing lots", "Plan for wet and soft ground", "Open fencing keeps the view"],
+                sections=[
+                    ("Step 1: Read the survey", [
+                        "Your property survey from closing shows where your lot actually ends. On pond lots, the line is often well short of the water, and the land between your yard and the pond belongs to someone else, such as the HOA or a Community Development District. Don't assume the mowed grass is yours.",
+                        "If you can't find your survey, check your closing papers or ask your title company. We use it to lay out the fence before anything is ordered.",
+                    ]),
+                    ("Step 2: Look for easements", [
+                        "Surveys and plats often show drainage, maintenance or conservation easements along the back of pond and preserve lots. An easement can limit what you build there, or give someone else the right to reach the pond with equipment. What's allowed depends on the wording of that easement and your community's rules.",
+                        "When an easement crosses the back of the lot, the usual answer is to keep the fence on your side of it. We mark it on the plan so everyone, including your HOA, can see where the fence stops.",
+                    ]),
+                    ("Step 3: Check the HOA rules", [
+                        "Many Wesley Chapel associations want open fencing on lots that face water or preserve, so neighbors keep their view across the pond. Solid privacy fencing may be limited to side lines between homes. Get your community's fence guidelines before choosing a style, and expect to submit a drawing for approval.",
+                        "Our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> covers what to include. We prepare the drawing and product details for you.",
+                    ]),
+                    ("Step 4: Plan for the ground", [
+                        "The ground near a pond can be soft, wet or sloped, and it changes with the rainy season. Posts there may need deeper holes, and the fence may need to step down the bank rather than follow every dip. We look at the slope and soil on the site visit and plan the posts for them.",
+                        "Leave room between the fence and the bank to mow and trim, and keep irrigation from soaking the base of the fence every day.",
+                    ]),
+                    ("Keeping the view, and the yard closed", [
+                        "Open aluminum is the usual choice for water-facing lines: it keeps the view, doesn't rot, and holds up to sprinklers and humidity. If you have a small dog, <a href=\"puppy-picket-fence.html\">puppy picket</a> panels close the gaps near the ground without changing the look much. If the fence is part of a pool barrier, it also has to meet Florida's pool barrier law, and we build the gates to match.",
+                        "Even with a fence, keep an eye on pets and kids near the water's edge.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can I fence all the way to the water?", "Usually not. The land near the pond is often owned by the HOA or a CDD, or covered by an easement. Your survey and community rules decide where the fence can go."),
+                    ("Do pond lots have to use aluminum?", "Many associations require open fencing on water-facing lots, and aluminum is the usual choice. Check your guidelines; we confirm before ordering."),
+                    ("Who handles the permit?", "Wesley Chapel is in unincorporated Pasco County. We check what your address needs and handle any permit that's needed."),
+                ],
+                related=[R_ALUMINUM, R_HOA_GUIDE, R_DOG],
+            ),
+        },
+    ),
+    "fence-guides/backyard-to-acreage-fence-plan": dict(
+        kicker="Fence Guides", photo="horse-pasture-fence.webp",
+        photo_alt="Black four-rail board fence in a green Florida pasture with a horse in the distance",
+        blurb="How to plan one fence layout for the yard near the house and the land beyond it.",
+        sites={
+            "valrico": dict(
+                name="Planning a Fence from Backyard to Acreage",
+                tagline="One property, several jobs for the fence. Plan them all together.",
+                meta_title="Planning a Fence from Backyard to Acreage in Valrico | {brand}",
+                meta="How Valrico-area owners plan fencing for a lot that's part yard and part acreage: dividing the property into zones, choosing materials for each, gates between them, and doing it in phases.",
+                intro=["Plenty of Valrico-area properties are two places in one: a patio, pool and lawn near the house, then open ground, pasture or woods toward the back. Fencing each part on its own, years apart, often leaves odd gaps, mismatched gates and a tractor that can't get through. Planning the whole property at once, even if you build it in stages, avoids that."],
+                glance=["Divide the property into zones", "Match each zone to its fence", "Plan gates between zones", "Find the true property corners", "Build in phases if you need to"],
+                sections=[
+                    ("Sketch the zones first", [
+                        "Walk the property and sketch what happens where. Near the house you might have a pool, a dog yard and a place where you want privacy from the neighbors. Farther out there may be pasture for animals, a garden, a storage area for a trailer or equipment, and a back line along woods or a road.",
+                        "Each of those areas asks something different of the fence. Writing them down first keeps you from paying for privacy where you only need a boundary, or putting light wire where an animal will lean on it.",
+                    ]),
+                    ("Match the fence to each zone", [
+                        f'Close to the house, privacy fencing in vinyl or wood, and aluminum around a pool, are the usual choices. A pool fence has its own legal requirements under Florida law ({_link(POOL_LAW, "Fla. Stat. 515.29")}). Farther out, wire field fence, split rail or board fence suits pasture and open ground at a lower cost per foot.',
+                        "Where the yard fence meets the field fence, plan a clean transition: a strong post where the two styles join, and heights that make sense side by side.",
+                    ]),
+                    ("Gates hold the plan together", [
+                        "Think about everything that has to move between zones: the mower, a truck and trailer, a tractor, animals, and you with a wheelbarrow. Put drive gates where the vehicle paths already run, and make them wide enough for the biggest thing that will use them. A walk gate near the house saves opening the big gate every time.",
+                    ]),
+                    ("Find the real property lines", [
+                        "On larger lots, the property line isn't always where the old fence or the tree line sits. Look for the corner markers from your survey, and if they can't be found, have a surveyor re-stake them before a long fence goes in. It's much cheaper than moving a fence later.",
+                        "Brush and small trees along the line usually need clearing before posts go in. We'll tell you what the fence line needs during the property walk.",
+                    ]),
+                    ("Build it in phases if you need to", [
+                        "You don't have to build everything at once. A common approach is to do the pool barrier and the yard first, then the pasture or back line later. Laying out the full plan now means the first phase leaves the right gate openings and corner posts for the next.",
+                        "Depending on the property, there may be an HOA, deed restrictions or neither. We check your address and handle any permit that's needed.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can you quote the yard and the acreage together?", "Yes. We walk the whole property and send one written quote that breaks out each section, so you can build it all at once or in phases."),
+                    ("What's the most affordable fence for a few acres?", "Wire field fence usually costs the least per foot for long runs. Board and split rail cost more but look more finished near the road or house."),
+                    ("Do I need a survey for a long back-line fence?", "It's strongly recommended. If the corner markers can't be found, a surveyor can re-stake them before we build."),
+                ],
+                related=[R_HORSE, R_GATES, R_PRIVACY],
+            ),
+        },
+    ),
     "fence-guides/leaning-fence-posts": dict(
         kicker="Fence Guides", photo="hurricane-fence-repair.webp",
         photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",

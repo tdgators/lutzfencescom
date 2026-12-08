@@ -22,7 +22,7 @@ TOWNS = [
 ]
 
 COPY = dict(
-    hero_lead="A clear plan, a written scope and a firm install date for Wesley Chapel fences — HOA paperwork included.",
+    hero_lead="A clear plan, a written scope and an install date in writing for Wesley Chapel fences — HOA paperwork included.",
     why_local=("Owner-Operated", "76 FENCE Tampa is owned and run by Tom &amp; Kate Donnelly, who answer for every Wesley Chapel job."),
     about_lead="Wesley Chapel Fencing is the Wesley Chapel and Wiregrass team of 76 FENCE Tampa.",
     about_story=["Wesley Chapel Fencing is part of 76 FENCE Tampa, owned by Tom &amp; Kate Donnelly."],
