@@ -53,6 +53,88 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/leaning-fence-posts": dict(
+        kicker="Fence Guides", photo="hurricane-fence-repair.webp",
+        photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
+        blurb="Why fence posts lean in sandy ground, and when a fix makes sense.",
+        sites={
+            "springhill": dict(
+                name="Why Fence Posts Lean, and What to Do About It",
+                tagline="A leaning post is telling you something. Here's how to read it.",
+                meta_title="Leaning Fence Posts in Spring Hill, FL | {brand}",
+                meta="Why fence posts lean in Spring Hill's sandy soil, how to tell a loose footing from a rotted post, when a repair works, and when the whole fence is due for replacement.",
+                intro=["Drive down almost any older street in Spring Hill and you'll see it: a fence that's started to tip, a section bowed out toward the neighbor, a gate that no longer meets its latch. A leaning post is one of the most common calls we get here. Sometimes it's a simple fix. Sometimes it's the first sign the whole fence is wearing out."],
+                glance=["Find out why it's leaning first", "Sand shifts when water moves it", "Rot starts right at the ground line", "Gates and wind add extra load", "One post is a repair; many is a pattern"],
+                sections=[
+                    ("Sandy ground gives posts less to hold onto", [
+                        "Much of Spring Hill sits on sandy soil. Sand drains fast, which is good for wood, but it doesn't grip a post the way heavier soil does. A post set too shallow, or with too little concrete around it, can start to rock after a few years of wind and rain. Heavy summer storms can also wash sand out from around the base, especially where a downspout or a low spot sends water along the fence.",
+                    ]),
+                    ("Rot at the ground line", [
+                        "On wood fences, the weak spot is usually right at the ground, where the post stays damp and air can't dry it. Push gently on the post near the bottom. If the wood is soft or crumbles, the post has rotted, and no amount of straightening will fix it. It has to be replaced.",
+                        "Sprinklers that hit the bottom of the fence every morning speed this up. Turning the heads away is one of the easiest things you can do for a wood fence.",
+                    ]),
+                    ("Gates and wind put extra strain on posts", [
+                        "A gate hangs its whole weight from one post, so gate posts lean before line posts do. A solid privacy fence also catches wind like a sail, and in a strong storm that force goes straight into the posts. A fence that's leaned in one direction along its whole length after a storm usually points to wind and footings, not just one bad post.",
+                    ]),
+                    ("Repair or replace?", [
+                        "If one or two posts are leaning and the rest of the fence is sound, resetting or replacing those posts is usually worth it. We dig out the old footing, set a new post properly, and tie the panels back in. If the gate post is the problem, fixing it often fixes the dragging gate too.",
+                        "If posts are leaning all along the line, the boards are gray and loose, or it's an older chain link fence that's rusted, repairs tend to chase one problem after another. At that point, replacing the fence is usually the better money. We take down the old one, haul it away and build the new one on posts set for the ground they're in.",
+                    ]),
+                    ("What you can do now", [
+                        "Don't push a leaning fence back upright and wedge it with bricks or wood. It can hide the problem and make the post harder to fix. Fill any washed-out spots at the base with soil, keep water moving away from the fence, and take a photo so you can see if it gets worse. Then give us a call, and we'll tell you honestly whether it needs a repair or a replacement.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can one leaning post be fixed without replacing the fence?", "Usually, yes. If the rest of the fence is in good shape, we reset or replace the post and reattach the fence."),
+                    ("Why is my gate post leaning but not the others?", "Gate posts carry the gate's weight and the strain of every swing. They need a bigger footing than line posts, and older fences often didn't get one."),
+                    ("Do you fix fences you didn't install?", "Yes. We repair most fence types in Spring Hill, no matter who built them."),
+                ],
+                related=[R_REPAIR, R_REPLACE, R_CARE],
+            ),
+        },
+    ),
+    "fence-guides/matching-fence-to-home": dict(
+        kicker="Fence Guides", photo="pool-fence.webp",
+        photo_alt="Black aluminum pool fence around a lit backyard pool at dusk",
+        blurb="Choosing a style, color and hardware that look right with the house.",
+        sites={
+            "fishhawk": dict(
+                name="Matching Your Fence to Your Home",
+                tagline="The best fence looks like it came with the house. Here's how to get there, and get it approved.",
+                meta_title="Matching a Fence to Your Home in FishHawk | {brand}",
+                meta="How FishHawk and Lithia homeowners choose a fence style, color and hardware that suit the house, the pond view and the neighbors, and how that ties into association review.",
+                intro=["In FishHawk, a fence is something people see every day: from the street, from the pond, from the neighbor's lanai. The houses are carefully designed, and a fence that ignores the design stands out. A fence that matches the house looks like it belongs there. Here's how we think through style, color and hardware before anything goes to the association."],
+                glance=["Start with the house, not the catalog", "Compare colors in daylight, outdoors", "Use open fencing where the view matters", "Details: caps, hinges and latches", "Plan the corners where fences meet"],
+                sections=[
+                    ("Start with the house", [
+                        "Look at the house before you look at fence samples. Notice its strongest lines: the roof, window trim, columns and paver edges. A simple, straight-topped fence usually suits a clean, modern exterior. Homes with more detail, such as arched windows or decorative columns, can carry a little more detail in the fence, like a decorative top or finial caps. When in doubt, simpler looks better longer.",
+                    ]),
+                    ("Color is judged outdoors", [
+                        "Fence colors look different on a showroom sample than they do next to stucco in afternoon sun. Hold samples against the house wall, the trim and the pavers, outside, at different times of day. Black and bronze aluminum tend to recede into landscaping. White and tan vinyl stand out more, so make sure they match the trim rather than fighting it.",
+                        "Your association may have an approved color list. We check it first and only show you colors that can be approved.",
+                    ]),
+                    ("Pond and preserve lots", [
+                        "If your yard backs up to a pond or preserve, the view is part of what you paid for. Open aluminum or steel picket fencing keeps it, while still enclosing a pool or a dog. Solid privacy fencing is usually saved for side yards between homes, where it makes more sense. On a sloping bank, a stepped or racked fence keeps the top line clean instead of following every dip in the ground.",
+                    ]),
+                    ("The details you see up close", [
+                        "Gate hardware is what you touch every day, so choose hinges and latches that work smoothly and match the fence color. Post caps should be consistent along the whole run. The finished side of the fence faces out toward the street and neighbors. Small things like straight gaps, matching screws and a level top line are what make a fence look custom.",
+                    ]),
+                    ("Where fences meet", [
+                        "Many FishHawk yards already have a neighbor's fence on one or two sides. Plan how the new fence meets it: matching heights where they join, a clean end post rather than a gap, and a color that doesn't clash where the two fences sit side by side. Talking to the neighbor first helps.",
+                    ]),
+                    ("Then the association", [
+                        "Once you've picked a style, color and layout, the association's architectural review usually has to approve it before installation. We put together the drawing and product details for the application, and our <a href=\"hoa-fence-approval-guide.html\">approval guide</a> explains what's usually included. You get an install date in writing once the approval is in hand.",
+                    ]),
+                ],
+                faqs=[
+                    ("Which fence color goes best with a stucco home?", "It depends on the stucco and trim. Black and bronze tend to blend into landscaping; white and tan stand out more. We check samples against your house outdoors and against your association's approved colors."),
+                    ("Can my fence match my neighbor's?", "Often, yes, if the association allows it. Matching the height and color where two fences meet looks cleaner."),
+                    ("Do you handle the association application?", "Yes. We prepare the drawing and product details your association asks for, and schedule the install after approval."),
+                ],
+                related=[R_ALUMINUM, R_VINYL, R_HOA_GUIDE],
+            ),
+        },
+    ),
     "fence-guides/farm-ranch-gates": dict(
         kicker="Fence Guides", photo="horse-pasture-fence.webp",
         photo_alt="Black four-rail board fence in a green Florida pasture with a horse in the distance",
