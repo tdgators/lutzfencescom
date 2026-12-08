@@ -65,6 +65,8 @@ THEME = dict(
         "--section-pad": "68px",
     },
     hero="split",
+    hero_image="hero/westchase-hero.webp",  # reused from westchase (AI scenery)
+    hero_video="westchase-hero.mp4",
     home_sections=[
         ("process", False), ("local", True), ("services", False), ("neighborhoods", True), ("why", False),
         ("reviews", True), ("warranty", False), ("pricing", True), ("faq", False),

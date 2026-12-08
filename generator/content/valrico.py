@@ -90,6 +90,8 @@ THEME = dict(
         "--section-pad": "76px",
     },
     hero="split",
+    hero_image="hero/brooksville-hero.webp",  # reused from brooksville (AI scenery)
+    hero_video="brooksville-hero.mp4",
     home_sections=[
         ("local", False), ("why", True), ("neighborhoods", False), ("process", True), ("services", False),
         ("reviews", True), ("budget", False), ("warranty", True), ("faq", False), ("areas", True),

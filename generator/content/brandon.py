@@ -85,6 +85,8 @@ THEME = dict(
         "--section-pad": "72px",
     },
     hero="split",
+    hero_image="hero/lutz-hero.webp",  # reused from lutz (AI scenery)
+    hero_video="lutz-hero.mp4",
     home_sections=[
         ("local", False), ("why", True), ("services", False), ("process", True), ("reviews", False),
         ("neighborhoods", True), ("budget", False), ("warranty", True), ("faq", False), ("areas", True),

@@ -82,6 +82,8 @@ THEME = dict(
         "--section-pad": "80px",
     },
     hero="split",
+    hero_image="hero/carrollwood-hero.webp",  # reused from carrollwood (AI scenery)
+    hero_video="carrollwood-hero.mp4",
     home_sections=[
         ("why", False), ("local", True), ("process", False), ("services", True), ("neighborhoods", False),
         ("reviews", True), ("budget", False), ("warranty", True), ("faq", False), ("areas", True),
