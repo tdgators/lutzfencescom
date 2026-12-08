@@ -2,6 +2,7 @@
 """Builds: homepage, about, service-areas, contact, faq, gallery, pricing, privacy-policy"""
 from pathlib import Path
 from data import SITE, TOWNS, COPY, CURRENT, THEME, T, MATERIALS, STYLES, COMMERCIAL, OTHER_SERVICES, FAQS, PRICING_TABLE, WARRANTY, HOA_GUIDE, FENCE_CARE, FINANCING, GOOGLE_REVIEWS
+from neighbors import neighbor_links
 from templates import write_page, write_404, page, page_hero, faq_accordion, mini_quote_form, contact_form_card, map_section, town_chips, cta_banner, fence_illustration, warranty_seal, warranty_callout
 
 
@@ -441,6 +442,7 @@ def build_service_areas():
         <h2>{T("areas.h2", "Proudly Serving the Following Communities")}</h2>
         <p>{T("areas.intro", "Don't see your city listed? Give us a call — we likely still serve your area.")}</p>
         {town_chips()}
+        {neighbor_links(SITE['domain'])}
       </div>
       <div>{map_section()}</div>
     </div>
