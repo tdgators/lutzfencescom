@@ -187,6 +187,48 @@ def write_page(out_root, path, html):
     target.write_text(html, encoding="utf-8")
 
 
+# Pages that were removed: old slug -> the closest current page. Both /<slug>/ and /<slug>.html
+# forward there, so old links and search results don't land on the 404 page.
+REMOVED_PAGES = {
+    "deck-railing": "/fence-materials/",  # wood/composite/aluminum railing to match the fence
+}
+
+
+def redirect_stub(url):
+    """Tiny page that forwards to `url` (GitHub Pages has no server-side redirects).
+    noindex + canonical tell search engines to index the target instead."""
+    full = f"https://{SITE['domain']}{url}"
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{full}">
+<meta http-equiv="refresh" content="0; url={url}">
+<script>location.replace("{url}" + location.search + location.hash);</script>
+</head><body><p>This page has moved to <a href="{url}">{full}</a>.</p></body></html>
+'''
+
+
+def write_legacy_redirects(out_root):
+    """Redirect stubs, never in the sitemap: /<slug>.html for every page written this build
+    (the sites' old flat addresses, which Google still shows), plus REMOVED_PAGES.
+    Call after every page is written. Returns the number of stubs."""
+    out_root = Path(out_root)
+    stubs = {url.strip("/") + ".html": url for url in WRITTEN_PAGES if url != "/"}
+    for slug, url in REMOVED_PAGES.items():
+        if url not in WRITTEN_PAGES:
+            raise SystemExit(f"REMOVED_PAGES: {slug} -> {url}, but {url} isn't built on {SITE['domain']}")
+        if f"/{slug}/" in WRITTEN_PAGES:
+            raise SystemExit(f"REMOVED_PAGES: /{slug}/ is a current page on {SITE['domain']}; drop it from REMOVED_PAGES")
+        stubs[f"{slug}.html"] = url
+        stubs[f"{slug}/index.html"] = url
+    for rel, url in stubs.items():
+        target = out_root / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(redirect_stub(url), encoding="utf-8")
+    return len(stubs)
+
+
 DEFAULT_FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
 
 

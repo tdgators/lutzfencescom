@@ -13,7 +13,7 @@ import build_new
 from articles import ARTICLES
 from data import CURRENT, THEME, use_site
 from sites import SITES
-from templates import WRITTEN_PAGES
+from templates import WRITTEN_PAGES, write_legacy_redirects
 
 ASSETS_SRC = Path(__file__).resolve().parent.parent / "assets"  # shared css/js/images (lutzfencescom repo)
 MEDIA_SRC = Path(__file__).resolve().parent / "media"  # per-site hero photo/video (Story Hero); each site gets only its own
@@ -69,17 +69,20 @@ def build_site(domain):
     build_new.build_articles()
     build_towns.build_towns()
     build_pdf.build_warranty_pdf()
+    stubs = write_legacy_redirects(out_dir)  # after every page, so each gets its old .html address
     build_sitemap.build_sitemap()
-    print(f"{domain}: built {len(WRITTEN_PAGES)} pages -> {out_dir}")
+    print(f"{domain}: built {len(WRITTEN_PAGES)} pages + {stubs} redirect stubs -> {out_dir}")
 
 
 def core_pages(out_dir):
-    """Every page on disk except town pages (fence-company-<town>-fl/) and articles, which are per-site."""
+    """Every page on disk except town pages (fence-company-<town>-fl/) and articles, which are per-site,
+    and the <slug>.html redirect stubs (pages are always .../index.html; stubs mirror them, articles included)."""
     articles = {f"{slug}/index.html" for slug in ARTICLES}
     return {str(p.relative_to(out_dir)) for p in out_dir.rglob("*.html")
             if p.relative_to(out_dir).parts[0] not in ("generator", "assets", ".git", ".claude")
             and not p.relative_to(out_dir).parts[0].startswith("fence-company-")
-            and str(p.relative_to(out_dir)) not in articles}
+            and str(p.relative_to(out_dir)) not in articles
+            and p.name in ("index.html", "404.html")}
 
 
 def check_core_pages():
