@@ -60,14 +60,14 @@ CONTENT = {
 
     "home": {
         "meta_title": "Westchase Fence | Fence Design & Installation in Westchase & Citrus Park — 76 FENCE Tampa",
-        "meta_description": "Fence design and installation for Westchase, Citrus Park, Town 'n' Country, and Egypt Lake-Leto. Association-ready proposals. Licensed and insured. Call 813-669-4555.",
+        "meta_description": "Fence design, installation, and replacement for Westchase, Citrus Park, Town 'n' Country, and Egypt Lake-Leto. Association-ready proposals. 813-669-4555.",
         "hero": {
             "eyebrow": "Westchase Fence · 76 FENCE Tampa",
             "h1": "Fences Designed to Get Approved",
-            "lead": "Vinyl, aluminum, and wood fencing for Westchase and northwest Tampa — planned around your association's standards and installed by an owner-run team.",
+            "lead": "Vinyl, aluminum, and wood fencing for Westchase and northwest Tampa, whether it's new or replacing the fence that came with the house. We plan it around your association's standards, take out and haul off the old fence, and install the approved design.",
             "cta": "Start Your Project",
-            "badges": ["Association-Ready Proposals", "Licensed &amp; Fully Insured",
-                       '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>'],
+            "badges": ["Association-Ready Proposals", "Tear-Out Itemized in Your Proposal",
+                       '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Licensed &amp; Fully Insured"],
         },
         "local": {
             "eyebrow": "Built for Westchase",
@@ -142,6 +142,7 @@ CONTENT = {
         "story": [
             "Westchase Fence is how 76 FENCE Tampa serves Westchase, Citrus Park, Town 'n' Country, and Egypt Lake-Leto. We're a locally owned 76 FENCE location run by Tom &amp; Kate Donnelly.",
             "In a planned community, a fence isn't just a fence — it's a modification your neighbors and your association will see. That's why we start every project with design and approval in mind, and why our proposals include the details reviewers need.",
+            "Many of our projects here are replacements. The fences that went in when the villages were built are wearing out, and a replacement still goes through review. We prepare the submission, remove the existing fence, cart it away, and build the approved design.",
             "The national 76 FENCE network gives us training and supplier relationships; being owner-run gives you accountability.",
         ],
         "owners_eyebrow": "Owners",

@@ -58,13 +58,13 @@ CONTENT = {
 
     "home": {
         "meta_title": "Starkey Fence | Backyard Fences for Starkey Ranch, Odessa & Trinity — 76 FENCE Tampa",
-        "meta_description": "Pet-friendly, pool-safe backyard fencing for Starkey Ranch, Odessa, Keystone, Cheval, and Trinity. HOA-ready designs. Licensed and insured. Free quotes — 813-669-4555.",
+        "meta_description": "Pet-friendly, pool-safe backyard fences, new or replacing the old one, for Starkey Ranch, Odessa, Keystone, Cheval, and Trinity. Free quotes — 813-669-4555.",
         "hero": {
             "eyebrow": "Starkey Fence · 76 FENCE Tampa",
             "h1": "A Safe Backyard for Kids, Dogs &amp; Pools",
-            "lead": "Backyard fencing for Starkey Ranch, Odessa, and Trinity families — built to your HOA's standards and installed by an owner-run local team.",
+            "lead": "Swapping out a wobbly builder fence or fencing the yard for the first time? We help Starkey Ranch, Odessa, and Trinity families make the backyard safe for kids and dogs: we pull out the old fence, cart it off, and install the new one to your HOA's standards.",
             "cta": "Get My Free Quote",
-            "badges": ["Pet-Friendly Options", "HOA-Ready Designs", '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>'],
+            "badges": ["Pet-Friendly Options", "We Clear Out the Old Fence", '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>'],
         },
         "neighborhoods": {
             "eyebrow": "Your Neighborhood",
@@ -134,6 +134,7 @@ CONTENT = {
         "story": [
             "Starkey Fence is part of 76 FENCE Tampa, a locally owned 76 FENCE location run by Tom &amp; Kate Donnelly. We build fences for families in Starkey Ranch, Odessa, Keystone, Cheval, and Trinity.",
             "Most of the fences we build out here have a simple job: give kids and dogs a safe place to play, keep the pool secure, and look good to the neighbors and the HOA. In Odessa and Keystone, it's often bigger properties with longer fence lines and wider gates.",
+            "A lot of our work here is replacing the fence that came with the house: builder fences with loose posts, or gaps a puppy can squeeze through. We take the old fence down, haul it away, and build the replacement, so one crew handles it from start to finish.",
             "The national 76 FENCE network gives us training and supplier relationships; being owner-run means there's always someone accountable for your project.",
         ],
         "owners_eyebrow": "Meet the Owners",
@@ -184,6 +185,8 @@ CONTENT = {
          "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers defects in our installation and assembly; materials carry the manufacturer's warranty."),
         ("Is my new-construction yard ready for a fence?",
          "Usually, once final grading and sod are done. We'll check property corners and any drainage easements before we lay out the fence line."),
+        ("Will you take away our old fence?",
+         "Yes. Many of the fences we put up around Starkey Ranch and Trinity replace an existing one, so tearing out the old fence and hauling it off is part of the job, and it shows up as its own line on your quote."),
         ("Do you offer financing?",
          "Yes — ask about financing when you get your quote."),
     ],

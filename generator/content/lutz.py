@@ -6,6 +6,14 @@ THEME = {"hero_image": "hero/lutz-hero.webp", "hero_video": "lutz-hero.mp4",
          "bands": [("hero/lutz-detail.webp", "White vinyl privacy fence with palm shadows on a sunny Florida lawn", "Built for Florida sun and storms", "Vinyl, aluminum, wood, and composite, installed to stand up to Lutz summers."), ("hero/lutz-dusk.webp", "Florida backyard at dusk with a white privacy fence, string lights, and a screened pool", "Your backyard, finished", "Privacy for evenings outside and a pool area that meets code. Start with a free estimate.")]}  # default look otherwise
 
 CONTENT = {
+    "home": {
+        "meta_description": "76 FENCE Lutz builds new fences and replaces old ones, tear-out and all, for homes and businesses in Lutz and Tampa Bay. Free estimates — call 813-669-4511.",
+        "hero": {
+            "lead": "New fences and fence replacements for homes and businesses across Lutz and Tampa Bay. When an old fence is past fixing, our family-owned team takes it down, clears the debris off your property and installs vinyl, wood, aluminum, chain link, composite or steel in its place.",
+            "badges": ["Licensed &amp; Fully Insured", "Old Fence Out, New Fence In",
+                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Family Owned &amp; Locally Operated"],
+        },
+    },
     "reviews": {"picks": ['jacqueline', 'gooch', 'elizabeth_h', 'angel', 'michael_c', 'kelsey'], "lead": "5-star Google reviews from customers of our Lutz and Tampa offices."},
     "financing": {"lead": "Pay for your new fence over time with Wisetack, with plans up to 24 months for Lutz and Tampa Bay homeowners."},
     "care": {"local": {"title": "Fence Care in Lutz &amp; Pasco", "paragraphs": [

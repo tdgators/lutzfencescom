@@ -80,11 +80,15 @@ SITES = {
             about_story=[
                 "76 FENCE Lutz brings the training, purchasing power, and manufacturer relationships of the national 76 FENCE network to a business that's owned and run right here in the Tampa Bay area. The 76 FENCE name is a nod to 1776 — American craftsmanship, straightforward dealing, and standing behind the work.",
                 "We install and repair fencing for homeowners, HOAs, and businesses across Lutz and the surrounding communities, and we handle the permitting process, the installation, and anything that needs fixing down the road.",
+                "Much of that work is replacement. When a fence has leaned, rotted or faded past saving, we take the old one down, cart it away and put up the new one, so you're not hiring one crew to tear out and another to build.",
             ],
             service_areas_meta="See every city and community 76 FENCE Lutz serves near Lutz, FL, including Land O' Lakes, Wesley Chapel, Odessa, New Port Richey, and more.",
             faq_lead="Answers to the questions we hear most from Lutz-area homeowners and businesses.",
             local_section=None,
-            local_faqs=[],
+            local_faqs=[
+                ("Can you take out my old fence before you put in the new one?",
+                 "Yes. Taking down the existing fence and getting rid of it is part of most of our jobs, and it's spelled out on your written estimate so you know exactly what's covered."),
+            ],
             town_intros=[
                 "When you're ready to add a fence in {town}, you want a contractor who shows up, pulls the right permits, and builds something that holds up to Florida weather for years to come. That's what {brand} does for homeowners and businesses across {town} every week.",
                 "Looking for a fence company near {town}, {state}? {brand} installs and repairs residential and commercial fencing throughout {town} and the surrounding {region} area, with free estimates and no pressure.",

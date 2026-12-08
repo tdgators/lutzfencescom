@@ -58,14 +58,14 @@ CONTENT = {
 
     "home": {
         "meta_title": "South Tampa Fence | Fences for Hyde Park, Palma Ceia & Davis Islands — 76 FENCE Tampa",
-        "meta_description": "Fence design and installation in South Tampa — Hyde Park, Palma Ceia, Davis Islands, Bayshore Beautiful, and nearby. City of Tampa permits handled. Licensed and insured. 813-669-4555.",
+        "meta_description": "Fence design, installation, and replacement for South Tampa homes in Hyde Park, Palma Ceia, Davis Islands, and nearby. City permits handled. 813-669-4555.",
         "hero": {
             "eyebrow": "South Tampa Fence · 76 FENCE Tampa",
             "h1": "Fences That Suit South Tampa Homes",
-            "lead": "Courtyard, pool, and privacy fencing designed around the architecture — from Hyde Park bungalows to bayside homes on Davis Islands.",
+            "lead": "Courtyard, pool, and privacy fencing designed around the architecture, new or in place of a tired fence that no longer does the house justice. We take the old one down, clear it off the lot, and build its successor, from Hyde Park bungalows to bayside homes on Davis Islands.",
             "cta": "Request an Estimate",
-            "badges": ["City of Tampa Permits Handled", "Licensed &amp; Fully Insured",
-                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>'],
+            "badges": ["City of Tampa Permits Handled", "Old Fence Taken Down &amp; Cleared Out",
+                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Fully Insured"],
         },
         "local": {
             "eyebrow": "the south tampa difference",
@@ -138,6 +138,7 @@ CONTENT = {
         "story": [
             "South Tampa Fence is part of 76 FENCE Tampa, a locally owned 76 FENCE location run by Tom &amp; Kate Donnelly. We serve Hyde Park, Palma Ceia, Davis Islands, Bayshore Beautiful, Ballast Point, Westshore, and Port Tampa.",
             "South Tampa's streets are full of homes with real character, set close together. A fence here has to give you privacy and security without fighting the architecture. We look at the house first, then recommend a style, height, and material that suit it — and we check permit and historic-district requirements before we design.",
+            "A good share of our work here is replacing a fence that has been patched for years on a character home. We dismantle the old fence, carry it out through the side yard or alley, and put up a new one that suits the house.",
             "Our place in the national 76 FENCE network brings training and supplier relationships; being owner-run means you work with the people accountable for the result.",
         ],
         "owners_eyebrow": "the owners",

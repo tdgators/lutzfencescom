@@ -71,14 +71,14 @@ CONTENT = {
     # ------------------------------------------------------------------ homepage
     "home": {
         "meta_title": "North Tampa Fencing | Fence Installation in New Tampa & Tampa Palms — 76 FENCE Tampa",
-        "meta_description": "HOA-ready fence design and installation in New Tampa, Tampa Palms, Hunter's Green, Temple Terrace, and North Tampa. Licensed and insured. Free in-home consultations — 813-669-4555.",
+        "meta_description": "HOA-ready fence design, installation, and replacement in New Tampa, Tampa Palms, Hunter's Green, and Temple Terrace. Licensed and insured. Call 813-669-4555.",
         "hero": {
             "eyebrow": "North Tampa Fencing by 76 FENCE Tampa",
             "h1": "Beautiful Fences for North Tampa Homes",
-            "lead": "Thoughtfully designed privacy, pool, and ornamental fencing for New Tampa's neighborhoods — approved by your HOA and built to last.",
+            "lead": "Thoughtfully designed privacy, pool, and ornamental fencing for New Tampa's neighborhoods, whether it's your first fence or the successor to one past its prime. We remove the original fence, take it off-site, and install a design your HOA approves.",
             "cta": "Book a Free Consultation",
-            "badges": ["HOA-Ready Designs", "Licensed &amp; Fully Insured",
-                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>'],
+            "badges": ["HOA-Ready Designs", "Existing Fence Removed &amp; Disposed Of",
+                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Fully Insured"],
         },
         "local": {
             "eyebrow": "Designed for your neighborhood",
@@ -162,6 +162,7 @@ CONTENT = {
         "story": [
             "North Tampa Fencing is how 76 FENCE Tampa serves New Tampa, Tampa Palms, Hunter's Green, Temple Terrace, and the neighborhoods nearby. We're a locally owned 76 FENCE location run by Tom &amp; Kate Donnelly.",
             "In North Tampa, a fence is part of how your home looks from the street and how it fits the community around it. So we start with design: the style your HOA will approve, the height that gives you privacy where you want it, and the material that suits your lot — including homes that back up to preserves, ponds, and golf courses.",
+            "Much of our North Tampa work is replacement: original fences from when these communities were built, now faded, cracked or leaning. We remove and dispose of the old fence, then install a new one that meets your HOA's current guidelines.",
             "Our membership in the national 76 FENCE network brings training and manufacturer relationships to a small, owner-run team. You get polished results and a direct line to the people responsible for them.",
         ],
         "owners_eyebrow": "Meet the owners",

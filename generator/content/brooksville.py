@@ -71,14 +71,14 @@ CONTENT = {
     # ------------------------------------------------------------------ homepage
     "home": {
         "meta_title": "Brooksville Fence Company | 76 FENCE Tampa — Hernando County Fencing",
-        "meta_description": "Fence installation in Brooksville, Spring Hill, and Hernando County: farm and split rail, privacy, pool, and security fencing. Licensed and insured. Free on-site estimates — call 813-669-4555.",
+        "meta_description": "New and replacement fencing in Brooksville, Spring Hill, and Hernando County: farm, split rail, privacy, pool, and security. Free estimates — 813-669-4555.",
         "hero": {
             "eyebrow": "Brooksville Fence · 76 FENCE Tampa",
             "h1": "Fences Built for Brooksville Land",
-            "lead": "From Spring Hill backyards to acreage along the Brooksville Ridge, we build privacy, farm, pool, and security fencing that fits the ground it stands on.",
+            "lead": "From Spring Hill backyards to acreage along the Brooksville Ridge, we put up new fences and replace worn-out ones: pulling sagging wire and rotted posts, hauling the old material off the property, and building privacy, farm, pool, and security fencing that fits the ground it stands on.",
             "cta": "Schedule a Free Estimate",
             "badges": ["Licensed &amp; Fully Insured", "Free On-Site Estimates",
-                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Owner-Operated"],
+                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Old Wire, Posts &amp; Boards Hauled Off"],
         },
         "local": {
             "eyebrow": "Know the Ground",
@@ -162,6 +162,7 @@ CONTENT = {
         "story": [
             "76 FENCE Tampa is a locally owned 76 FENCE location run by Tom &amp; Kate Donnelly. Brooksville Fence is how we serve Hernando County: the same team, the same standards, and the same warranty, focused on Brooksville, Spring Hill, and the towns around them.",
             "We started out building fences in the Tampa Bay suburbs, and a lot of what we build up here is different — longer runs, sloped ground, farm gates, and properties where the fence has to hold animals as well as look good. We plan each job on site, because a quote from a template can't see a hill or a buried rock.",
+            "Plenty of the work is replacement, too: sagging board fence, farm fence with rusted wire and rotted posts, or a backyard privacy fence leaning in sections. We pull the old fence, haul the material away, and build the new line.",
             "Being part of the national 76 FENCE network gives us manufacturer relationships and training we couldn't get on our own. Being owner-operated means you're never passed around — the people who quote your fence are the people who answer for it.",
         ],
         "owners_eyebrow": "Owners",
@@ -219,7 +220,7 @@ CONTENT = {
         ("Can you build a pool fence that meets code?",
          "Yes. We build aluminum and vinyl pool barriers with self-closing, self-latching gates to meet Florida's residential pool safety requirements."),
         ("Do you remove my old fence?",
-         "We can. Removing and hauling away an old fence is usually a small add-on to your quote, and we'll list it separately so you know what it costs."),
+         "We can. Tearing out and hauling away the old fence is something we do on a lot of Brooksville jobs. It's listed as its own line on your quote, so you can see exactly what it costs."),
         ("Do you repair fences you didn't install?",
          "Yes. We repair leaning posts, storm-damaged sections, broken gates, and sagging rails on most fence types, whoever built them."),
         ("Do you offer financing?",

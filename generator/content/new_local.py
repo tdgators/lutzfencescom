@@ -38,7 +38,7 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Replacing worn-out fences across Lutz, Land O' Lakes and Wesley Chapel.",
-            intro=["A lot of Lutz fences went in when the neighborhoods were new and are now leaning, rotting at the posts or bleached out. When a fence is past patching, we take the old one out and put the new one in, usually in a day or two."],
+            intro=["When a Lutz fence is past patching, we take the old one down, haul the panels and posts away and build the new fence in its place. A lot of fences here went in when the neighborhoods were new and are now leaning, rotting at the posts or bleached out."],
             local=("What we replace most around Lutz", [
                 "Twenty-year-old pressure-treated wood privacy fences are the most common, followed by first-generation vinyl that has yellowed or cracked. Many homeowners switch to vinyl or aluminum on replacement to get out of the staining and board-replacement cycle.",
             ])),
@@ -84,7 +84,7 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Replacing old fencing across Brooksville and Spring Hill.",
-            intro=["Sun, sand and decades of weather wear any fence out. When posts rot at the ground line or a privacy fence starts leaning in sections, we'll replace it with something built to last."],
+            intro=["We pull the old fence, rotted posts, sagging wire and leaning boards included, haul it off the property and build the new one. Sun, sand and decades of weather wear any fence out, and once posts rot at the ground line, patching only buys time."],
             local=("What wears out in Hernando County", [
                 "In Spring Hill, it's mostly original wood privacy fences on homes from the '80s and '90s. On rural land, it's sagging wire fence and rotted wood posts. Either way, new posts set properly in concrete or driven deep are what make the new fence outlast the old one.",
             ])),
@@ -130,7 +130,7 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Fence replacement for New Tampa, Tampa Palms and Temple Terrace.",
-            intro=["Many North Tampa neighborhoods were built in the '90s and 2000s, and their original fences are now leaning, faded or cracked. We replace them with fences that look new for years and match what your HOA approves today."],
+            intro=["Your original fence comes down and leaves the property with our crew, and a new one goes up that matches what your HOA approves today. Many North Tampa neighborhoods were built in the '90s and 2000s, and those first fences are now leaning, faded or cracked."],
             local=("Replacing in an HOA community", [
                 "HOA standards often change over time, so the fence that was approved twenty years ago may not be what's approved now. We check the current guidelines, prepare the application and handle the permit, then swap the fence in a day or two.",
             ])),
@@ -222,7 +222,7 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Fence replacement for Westchase, Citrus Park and Town 'n' Country.",
-            intro=["Many Westchase fences date back to when the neighborhoods were built and are due for replacement. We handle the HOA application, permit, removal and installation."],
+            intro=["The existing fence is removed and hauled off, and a new design goes in that meets your association's current standards, with the HOA application and permit handled first. Many Westchase fences date back to when the neighborhoods were built and are showing their age."],
             local=("Replacing to today's standard", [
                 "Community fence standards can change over the years, so a straight replacement may not match what's approved now. We confirm current guidelines before you order, so your new fence passes review the first time.",
             ])),
@@ -268,7 +268,7 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Fence replacement for Hyde Park, Palma Ceia and South Tampa.",
-            intro=["South Tampa's older homes often have fences that have been patched for years. When it's time to replace, we'll build a fence that fits the house and lasts in salt air and humidity."],
+            intro=["Out comes the old fence, carried through the side yard or alley, and in goes a new one that fits the house and lasts in salt air and humidity. South Tampa's older homes often have fences that have been patched for years."],
             local=("Salt air and humidity", [
                 "Near the bay, hardware rusts and wood weathers faster. On replacement, we recommend materials and fasteners that hold up to salt air, and we pay attention to drainage on low-lying lots so posts aren't sitting in water.",
             ])),
@@ -314,7 +314,7 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Fence replacement for Odessa, Trinity and the Starkey area.",
-            intro=["Builder-grade fences don't always last, and older Odessa and Trinity fences are aging out. We replace fences with stronger posts and better materials."],
+            intro=["We tear out the old fence, cart it away and put up a sturdier one with stronger posts and better materials. Builder-grade fences don't always last, and older Odessa and Trinity fences are aging out. Got a dog? Mention it at the estimate, and we'll plan how to keep your pup contained on the day the old fence comes out."],
             local=("Upgrading builder fences", [
                 "Builder-installed fences often have shallow posts and lightweight panels that start leaning within a few years. On replacement, we set posts properly and use heavier panels, so the fence stands up to Florida storms.",
             ])),
