@@ -53,20 +53,20 @@ LOCAL_SECTION = dict(
 )
 
 COPY = dict(
-    hero_lead="A plain-spoken guide to buying your first fence in Riverview: what has to happen first, what to ask, and how we keep the surprises out of it.",
+    hero_lead="New fences and replacements across Riverview: we tear out the old fence, haul it away and build the new one, with the approvals, the layout and the price explained up front.",
     why_local=("Owners Who Explain Every Step", "76 FENCE Tampa belongs to Tom &amp; Kate Donnelly. On a Riverview job, they make sure you understand the plan, the paperwork and the price before anything gets built."),
     about_lead="Riverview Fences is the South Hillsborough name of 76 FENCE Tampa, owned by Tom &amp; Kate Donnelly.",
     about_story=[
         "Riverview Fences is how 76 FENCE Tampa works with homeowners along the Alafia and south toward the bay. Tom &amp; Kate Donnelly own the business.",
-        "A lot of our work here is a family's very first fence, so we spend real time on the explaining.",
+        "Much of our work here is replacing a fence that has leaned, rotted or simply worn out: we tear the old one down, haul it off and build the new one in its place. The rest is often a family's very first fence, so we spend real time on the explaining either way.",
     ],
     service_areas_meta=f"Riverview Fences by 76 FENCE Tampa installs privacy, pool, dog and gate fencing for homeowners in {AREA_LIST}.",
-    faq_lead="Answers for Riverview homeowners buying a fence for the first time: approvals, surveys, permits, pools, pets and price.",
+    faq_lead="Answers for Riverview homeowners replacing an old fence or buying their first: tear-out, approvals, surveys, permits, pools, pets and price.",
     local_section=LOCAL_SECTION,
     local_faqs=[],
     town_intros=[
         "Buying your first fence in {town}? {brand} walks you through it in order: what your association needs, where the line sits, what's buried in the yard, and then the build.",
-        "Plenty of {town} homeowners call us with a new house and no idea where a fence project begins. {brand} lays out each step, then handles most of them for you.",
+        "Plenty of {town} calls start with an old fence that's leaning, rotting or falling apart. {brand} tears it down, hauls it away and builds the replacement, with each step laid out before work begins.",
         "In {town}, the fence itself is often the easy part. {brand} sorts out the approval, the layout and the locate first, so installation day goes the way you pictured it.",
         "Whether it's replacing a tired builder fence or enclosing a brand-new yard, {brand} gives {town} owners a written plan they can actually follow, start to finish.",
     ],
@@ -177,13 +177,13 @@ CONTENT = {
     # ------------------------------------------------------------------ homepage
     "home": {
         "meta_title": "Riverview Fences | Fence Company in Riverview, FL — 76 FENCE Tampa",
-        "meta_description": "First fences, builder-fence upgrades, pool barriers and dog fences for Riverview, Boyette, Gibsonton and Apollo Beach. Licensed and insured. Call 813-669-4555.",
+        "meta_description": "Fence replacement with tear-out and haul-away, first fences, pool barriers and dog fences for Riverview, Boyette, Gibsonton and Apollo Beach. Licensed and insured. Call 813-669-4555.",
         "hero": {
             "eyebrow": "Riverview Fences · 76 FENCE Tampa",
-            "h1": "Your First Fence, Done in the Right Order",
-            "lead": "New house, new yard, no idea where to begin? We take Riverview homeowners from association approval to the final gate latch, and explain every step along the way.",
-            "cta": "Plan My First Fence",
-            "badges": ["First-Time Buyers Welcome", "HOA Packets Prepared",
+            "h1": "Your New Fence, Done in the Right Order",
+            "lead": "Replacing a worn-out fence or putting up your first one? We tear down the old fence, haul it away and build the new one, from association approval to the final gate latch, and explain every step along the way.",
+            "cta": "Plan My Fence",
+            "badges": ["Old Fence Torn Out &amp; Hauled Away", "HOA Packets Prepared",
                        '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Owner-Run Company"],
         },
         "local": LOCAL_SECTION,
@@ -548,8 +548,8 @@ NEW_LOCAL = {
             "Because it stays see-through, puppy picket aluminum works well on Riverview lots that face a pond, preserve or common area, where associations often prefer open fencing. We check your guidelines first and make sure the gates get the same lower pickets.",
         ])),
     "fence-replacement": dict(
-        tagline="Replacing a builder-installed or worn-out fence in Riverview.",
-        intro=["Many Riverview homes came with a basic builder fence. A few years in, owners often want something taller, sturdier or better-looking, or the original is starting to lean."],
+        tagline="Tearing out a worn-out fence and building the new one in Riverview.",
+        intro=["Replacement is one of the most common fence jobs in Riverview. Whether it's an older wood fence that has rotted at the posts or a builder fence that has started to lean, we tear the old one down, haul it away and build the new fence in its place."],
         local=("Upgrading a builder fence", [
             "Replacement is a chance to change materials, add a gate or fix a layout that never worked. Most associations will want to review the change, so we prepare the application. Tear-out and haul-away are listed separately on your quote.",
         ])),
