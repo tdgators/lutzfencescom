@@ -112,11 +112,11 @@ THEME = dict(
 LICENSED = "76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, carrying general liability and workers' compensation coverage."
 
 CONTENT = {
-    "labels": {"estimate": "Plan My First Fence", "glance": "Before You Decide", "or_call": "or reach us at", "read_more": "Keep going &rarr;",
+    "labels": {"estimate": "Plan My Fence", "glance": "Before You Decide", "or_call": "or reach us at", "read_more": "Keep going &rarr;",
                "related_materials": "Compare These Materials Too", "related_styles": "Styles to Weigh Against It",
                "related_commercial": "Related Community &amp; Business Work", "related_other": "Other Help We Offer",
                "related_new": "Next on Your Reading List", "page_faq": "First-Timer Questions",
-               "modal_title": "Plan Your First Fence With Us"},
+               "modal_title": "Plan Your Fence With Us"},
     "trust": [
         ("Licensed &amp; Fully Insured", "Hillsborough, Pasco, and Hernando counties"),
         ("Every Step Explained", "Approval, layout, locate, install"),

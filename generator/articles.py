@@ -18,6 +18,9 @@ SUNSHINE_PRIVATE = "https://www.sunshine811.com/private-facilities"
 PCA_CURING = "https://www.cement.org/learn/concrete-technology/concrete-construction/curing-in-construction"
 POOL_LAW = "https://www.flsenate.gov/Laws/Statutes/2025/515.29"
 TAMPA_CARTS = "https://www.fox13news.com/news/tampa-solid-waste-department-starts-trash-recycling-bin-cleaning-service"
+TT_TREES = "https://www.templeterrace.gov/300/Arborist-Tree-Programs"
+OSU_ROOTS = "https://extension.oregonstate.edu/catalog/em-8994-protecting-trees-construction-development-sites"
+FC_CRZ = "https://www.fcgov.com/forestry/files/critical-root-zone-diagrams.pdf"
 
 
 def _link(url, text):
@@ -47,6 +50,94 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/replacing-builder-fence": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="What happens when the fence that came with the house is torn out and rebuilt.",
+        sites={
+            "riverview": dict(
+                name="Replacing a Builder Fence: What to Expect",
+                tagline="The fence that came with the house did its job. Here's how the swap to a new one works.",
+                meta_title="Replacing a Builder Fence in Riverview, FL | {brand}",
+                meta="What Riverview homeowners can expect when replacing the fence that came with the house: signs it's time, HOA approval, neighbors, tear-out and haul-away, and install day.",
+                intro=["A lot of Riverview homes were built in the last twenty years, and many still have the fence the builder or first owner put up. That fence was usually chosen to finish the lot quickly, not to last as long as the house. When it starts leaning, rotting or rattling in the wind, the answer is usually not another repair. It's tearing it out and building a new one, and that's a big part of the work we do in Riverview."],
+                glance=["Know when repair stops making sense", "Get HOA approval before anything comes down", "Talk to neighbors on shared lines", "Tear-out and haul-away are part of the job", "Plan for dogs and pools on install day"],
+                sections=[
+                    ("Signs it's time to replace, not repair", [
+                        "One broken board is a repair. A fence where several posts lean, rot shows at the ground line, or panels flex when you push them is near the end of its life. Fixing one section at a time tends to cost more over a few years than replacing the whole run once, and the patched fence never quite looks right.",
+                        "If you're not sure, ask us to look at it. We'll tell you honestly whether a repair buys you real time or just puts off a replacement.",
+                    ]),
+                    ("Start with your HOA", [
+                        "Most Riverview neighborhoods have an association, and many have their own rules for fence style, color, height and where a fence can sit on the lot. Pond lots and corner lots often have extra limits. A replacement usually needs approval just like a first fence, even if you're swapping like for like.",
+                        "We give you the layout and product details your HOA asks for, and our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> walks through what to send. Nothing comes down until the approval is in hand.",
+                    ]),
+                    ("Shared fences and the neighbors", [
+                        "Builder fences often run along the line between two yards, so your neighbor has been looking at the same fence for years. Let them know before the work starts. Some neighbors want to share the cost, and most just want to know when their side of the yard will be open.",
+                        "If anyone is unsure where the property line is, your survey from closing is the place to start. We build to the layout you approve.",
+                    ]),
+                    ("Tear-out and haul-away", [
+                        "Removing the old fence is part of the job, not something you have to arrange. We pull the panels and posts, break out the old concrete footings, and haul all of it away. Old footings are often in the way of the new post spacing, so they come out rather than being left in the ground.",
+                        "Your proposal lists removal as its own line, so you can see what it costs. Once the old fence is gone, the new posts go in on the layout your HOA approved.",
+                    ]),
+                    ("Install day, dogs and pools", [
+                        "You get an install date in writing. If weather moves it, we call you and give you as much notice as we can. Between tear-out and the new fence being finished, part of the yard will be open, so plan ahead if you have a dog that can't be left loose outside.",
+                        "If the fence is part of your pool barrier, tell us up front. We plan the order of the work around it, and the finished gate has to close and latch on its own. Our <a href=\"pool-fence-inspection-florida.html\">pool inspection guide</a> covers what an inspector checks.",
+                    ]),
+                    ("Picking the new fence", [
+                        "This is the chance to choose a fence for how you use the yard now: more privacy, a better gate for the mower or trailer, or a material with less upkeep. Vinyl and aluminum skip the staining that wood needs, and a well-built wood fence is still a good choice where the HOA prefers it. Whatever you pick, we'll show you samples that match your HOA's list.",
+                    ]),
+                ],
+                faqs=[
+                    ("Do I have to remove the old fence myself?", "No. Tear-out and haul-away are part of the job, and the cost is listed on your proposal."),
+                    ("Does a like-for-like replacement need HOA approval?", "Usually, yes. Most associations want to see any fence work, even a swap. Check your rules, and we'll give you the paperwork they ask for."),
+                    ("Will you need a permit?", "Most Riverview homes are in unincorporated Hillsborough County. We check what your address needs and handle the permit."),
+                ],
+                related=[R_REPLACE, R_HOA_GUIDE, R_VINYL],
+            ),
+        },
+    ),
+    "fence-guides/fence-near-oak-trees": dict(
+        kicker="Fence Guides", photo="fence-gates.webp",
+        photo_alt="Wood fence and gate along a Florida backyard",
+        blurb="How to replace a tired fence without hurting the big trees around it.",
+        sites={
+            "templeterrace": dict(
+                name="Replacing a Fence Around Old Oaks and Roots",
+                tagline="A new fence can refresh the whole yard. The trees just need a little planning.",
+                meta_title="Replacing a Fence Near Oak Trees in Temple Terrace | {brand}",
+                meta="How Temple Terrace homeowners can replace an old fence near large oaks: why fences fail near trees, protecting roots, moving post spots, and the city's tree permit rules.",
+                intro=["Temple Terrace is known for its tree canopy, and many yards here have oaks that are older than the houses. Those trees are a big part of why the neighborhoods look the way they do. They are also hard on fences. If yours is leaning, heaved or stained green, a new fence can bring the look of the yard back, as long as it's built with the trees in mind."],
+                glance=["Roots and shade are hard on old fences", "Avoid cutting large roots", "Move a post instead of fighting a root", "Plan for falling limbs", "Check city tree rules before trimming"],
+                sections=[
+                    ("Why fences near big trees wear out", [
+                        "As roots grow, they push posts out of line and lift sections of fence. Deep shade keeps wood damp, so boards grow mildew and rot faster than they would in the sun. Fallen limbs crack pickets and bend rails. Sometimes the tree has grown right into the old fence line.",
+                        "None of that means you can't have a good fence under an oak. It means the new one should be laid out differently from the one that failed.",
+                    ]),
+                    ("Treat the roots as part of the tree", [
+                        f'Big structural roots hold the tree up. Oregon State University Extension notes that roots over about four inches across are likely to be structural, and cutting them can affect the tree\'s stability ({_link(OSU_ROOTS, "OSU Extension")}). A common rule of thumb protects a zone around the trunk of one foot for every inch of trunk diameter ({_link(FC_CRZ, "City of Fort Collins Forestry")}).',
+                        "That doesn't mean no fence can go near the tree. It means we dig post holes carefully near the trunk, and when we hit a large root, we shift the post rather than cut through it.",
+                    ]),
+                    ("Laying out the new fence", [
+                        "Fence panels and rails can span a little farther or a little shorter than standard, so there's usually room to move a post a foot or so to miss a root. Where a trunk sits on the line, the fence can jog around it with room to grow, rather than being built tight against the bark.",
+                        "Taking out the old fence is part of the job. We pull the old posts and footings, but where a footing is wrapped in roots, it can be gentler on the tree to cut the post off at the ground and set the new one beside it.",
+                    ]),
+                    ("Choosing a material for a shady yard", [
+                        "Vinyl and aluminum don't rot, so they hold up well in damp shade and only need an occasional wash. If you prefer wood, plan to clean and seal it more often than a fence in full sun, and keep sprinklers from spraying the bottom boards. Under heavy limbs, a fence with panels that are easy to replace one at a time saves trouble after a storm.",
+                    ]),
+                    ("Temple Terrace tree rules", [
+                        f'The City of Temple Terrace requires permits to prune large limbs and to remove protected and grand trees. On residential land, a protected tree generally means a protected species over ten inches in diameter at chest height, and a grand tree is 24 inches or more. The city\'s definition of removing a tree includes damaging it ({_link(TT_TREES, "City of Temple Terrace")}).',
+                        "The City Arborist offers free inspections before tree work. If your fence plan involves trimming limbs or taking out a tree, ask the city first. We plan the fence so it works around the trees you keep.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can you build a fence right up against a tree?", "We don't recommend it. A fence tight against the trunk gets pushed as the tree grows. We leave space and jog the fence around it."),
+                    ("What if a root is right where a post needs to go?", "We move the post. Panels and rails can be adjusted a little, so we rarely need to cut a large root."),
+                    ("Do I need a permit to trim a tree over my fence line?", "The city requires permits for pruning large limbs and removing protected trees. Ask the City Arborist for a free inspection before any tree work."),
+                ],
+                related=[R_REPLACE, R_VINYL, R_ALUMINUM],
+            ),
+        },
+    ),
     "fence-guides/choosing-commercial-fence": dict(
         kicker="Fence Guides", photo="commercial-fence.webp",
         photo_alt="Black chain link fence and rolling gate around a Florida warehouse lot",
