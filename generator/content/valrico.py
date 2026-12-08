@@ -447,7 +447,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Protect wood privacy and board fence from the weather.", "meta": "Fence staining in Valrico.", "intro": ["Stain and sealer slow the graying and checking that sun and rain cause on wood fencing."], "sections": [], "glance": ["Stain or sealer"]},
         "artificial-grass": {"tagline": "Turf for dog runs and shady spots.", "meta": "Artificial grass installation in Valrico.", "intro": ["Synthetic turf for dog runs, side yards and patches where grass won't take, with no mowing or watering."], "sections": [], "glance": ["No mowing"]},
         "diy-fence": {"tagline": "Support for owners building their own runs.", "meta": "DIY fence help in Valrico.", "intro": ["Materials at contractor pricing, post holes dug and layout visits for owners who want to build some or all of the fence themselves."], "sections": [], "glance": ["Contractor pricing"]},
-        "deck-railing": {"tagline": "Railing to match the fence.", "meta": "Railing installation in Valrico.", "intro": ["Aluminum, composite and wood railing for decks, porches and lanais."], "sections": [], "glance": ["Matches your fence"]},
         "retaining-walls": {"tagline": "Hold soil in place and steer runoff.", "meta": "Retaining walls in Valrico.", "intro": ["Retaining walls level a slope and manage runoff so a fence line has stable ground."], "sections": [], "glance": ["Runoff control"]},
     },
 

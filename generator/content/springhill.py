@@ -439,7 +439,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Give a wood fence a few more good years.", "meta": "Fence staining and sealing in Spring Hill.", "intro": ["Staining or sealing a wood fence protects it from sun and moisture and brings back some of its color."], "sections": [], "glance": ["Stain or sealer"]},
         "artificial-grass": {"tagline": "Green all year, no mowing.", "meta": "Artificial grass installation in Spring Hill.", "intro": ["Artificial turf keeps a dog run or small yard green without watering or mowing, and it won't turn to mud."], "sections": [], "glance": ["Pet-friendly"]},
         "diy-fence": {"tagline": "Building it yourself? We can help.", "meta": "DIY fence help in Spring Hill.", "intro": ["Contractor-priced materials, post-hole digging, and planning visits for homeowners who want to do some of the work."], "sections": [], "glance": ["Contractor pricing"]},
-        "deck-railing": {"tagline": "Railing that matches your fence.", "meta": "Deck and porch railing installation in Spring Hill.", "intro": ["Aluminum, composite, and wood railing for decks, porches, and steps."], "sections": [], "glance": ["Matches your fence"]},
         "retaining-walls": {"tagline": "Hold the ground in place.", "meta": "Retaining walls in Spring Hill.", "intro": ["A retaining wall holds back soil on a slope and helps control runoff, giving your fence firm ground to stand on."], "sections": [], "glance": ["Slope and runoff control"]},
     },
 

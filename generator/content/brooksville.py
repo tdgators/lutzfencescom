@@ -447,13 +447,6 @@ CONTENT = {
             "sections": [("Why post holes matter", ["On rocky or sloped Brooksville ground, the post holes are often the hardest part of the job. Having us dig them can save you a lot of time."])],
             "glance": ["Materials at contractor pricing", "Post-hole digging only", "Paid planning visits"],
         },
-        "deck-railing": {
-            "tagline": "Railing that matches your fence.",
-            "meta": "Deck and porch railing installation in Brooksville and Hernando County in wood, composite, and aluminum.",
-            "intro": ["We install and repair deck and porch railing in wood, composite, and aluminum, often alongside a new fence so the look matches."],
-            "sections": [],
-            "glance": ["Wood, composite, aluminum", "Matches your fence", "Repairs too"],
-        },
         "retaining-walls": {
             "tagline": "Level the ground before you fence it.",
             "meta": "Retaining wall installation in Brooksville and Hernando County for sloped yards and drainage problems.",

@@ -299,7 +299,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Keep wood looking finished.", "meta": "Fence staining in northwest Tampa.", "intro": ["Staining and sealing protect wood fences from sun and humidity."], "sections": [], "glance": ["Cleaning &amp; prep", "Stain or sealer"]},
         "artificial-grass": {"tagline": "Low-maintenance turf.", "meta": "Artificial grass installation in Westchase.", "intro": ["Synthetic turf for pet areas, play spaces, and pool surrounds — check your neighborhood's rules first."], "sections": [], "glance": ["No mowing", "Pet-friendly"]},
         "diy-fence": {"tagline": "Support for DIY projects.", "meta": "DIY fence help in northwest Tampa.", "intro": ["Materials at contractor pricing, post-hole digging, and paid planning consultations."], "sections": [], "glance": ["Contractor pricing", "Planning help"]},
-        "deck-railing": {"tagline": "Railing to match.", "meta": "Railing installation in northwest Tampa.", "intro": ["Aluminum, composite, and wood railing coordinated with your fence."], "sections": [], "glance": ["Aluminum, composite, wood"]},
         "retaining-walls": {"tagline": "Grade and drainage control.", "meta": "Retaining walls in northwest Tampa.", "intro": ["Retaining walls manage slopes and drainage and create level ground for fencing."], "sections": [], "glance": ["Drainage control"]},
     },
 

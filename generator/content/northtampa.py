@@ -425,13 +425,6 @@ CONTENT = {
             "sections": [],
             "glance": ["Contractor-priced materials", "Post-hole digging", "Planning consultations"],
         },
-        "deck-railing": {
-            "tagline": "Railings that complement your outdoor living space.",
-            "meta": "Deck and balcony railing installation in North Tampa in aluminum, composite, and wood.",
-            "intro": ["We install railing for decks, balconies, and porches in aluminum, composite, and wood, often coordinated with a new fence."],
-            "sections": [],
-            "glance": ["Aluminum, composite, wood", "Coordinated with your fence", "Repairs available"],
-        },
         "retaining-walls": {
             "tagline": "Shape and level your yard.",
             "meta": "Retaining wall installation in North Tampa for grade changes and drainage.",

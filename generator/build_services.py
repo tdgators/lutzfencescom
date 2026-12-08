@@ -301,7 +301,7 @@ def build_commercial():
 def build_other_services():
     other_kind = {
         "fence-repair": "wood", "fence-staining": "wood", "artificial-grass": "split-rail",
-        "diy-fence": "picket", "deck-railing": "composite", "retaining-walls": "split-rail",
+        "diy-fence": "picket", "retaining-walls": "split-rail",
     }
     for o in OTHER_SERVICES:
         if guide_layout():

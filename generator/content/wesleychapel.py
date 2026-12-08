@@ -352,7 +352,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Protect a wood fence from sun and sprinklers.", "meta": "Fence staining in Wesley Chapel.", "intro": ["Stain and sealer slow the damage Florida sun and irrigation do to wood fencing."], "sections": [], "glance": ["Stain or sealer"]},
         "artificial-grass": {"tagline": "A green yard without mowing.", "meta": "Artificial grass installation in Wesley Chapel.", "intro": ["Synthetic turf for dog runs and side yards where grass won't grow, with no mowing or watering."], "sections": [], "glance": ["No mowing"]},
         "diy-fence": {"tagline": "Help for homeowners who build their own.", "meta": "DIY fence help in Wesley Chapel.", "intro": ["Materials at contractor pricing, post-hole digging and planning visits for do-it-yourself projects."], "sections": [], "glance": ["Contractor pricing"]},
-        "deck-railing": {"tagline": "Railing that matches the fence.", "meta": "Railing installation in Wesley Chapel.", "intro": ["Aluminum, composite and wood railing for decks, porches and lanais."], "sections": [], "glance": ["Matches your fence"]},
         "retaining-walls": {"tagline": "Hold back soil and manage runoff.", "meta": "Retaining walls in Wesley Chapel.", "intro": ["Retaining walls level sloped areas and control runoff, giving a fence firm ground to stand on."], "sections": [], "glance": ["Runoff control"]},
     },
 

@@ -329,7 +329,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Protect a new or newer wood fence.", "meta": "Fence staining and sealing in Carrollwood.", "intro": ["Sealing or staining keeps wood from graying and rotting early in Florida's climate."], "sections": [], "glance": ["Cleaning &amp; prep", "Stain or sealer"]},
         "artificial-grass": {"tagline": "A green yard without the mowing.", "meta": "Artificial grass installation in Carrollwood.", "intro": ["Synthetic turf stays green with no watering or mowing — great for shady yards under big oaks where grass struggles."], "sections": [], "glance": ["No mowing", "Good for shady yards"]},
         "diy-fence": {"tagline": "Help for do-it-yourselfers.", "meta": "DIY fence help in Carrollwood.", "intro": ["We offer materials at contractor pricing, post-hole digging, and paid planning consultations."], "sections": [], "glance": ["Contractor pricing", "Post-hole digging"]},
-        "deck-railing": {"tagline": "Railings that match your new fence.", "meta": "Deck railing installation in Carrollwood.", "intro": ["We install railing in wood, composite, and aluminum, often alongside a fence replacement."], "sections": [], "glance": ["Wood, composite, aluminum"]},
         "retaining-walls": {"tagline": "Level ground for your fence.", "meta": "Retaining walls in Carrollwood.", "intro": ["Retaining walls manage grade changes and drainage, and give a fence stable ground."], "sections": [], "glance": ["Grade &amp; drainage control"]},
     },
 

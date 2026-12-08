@@ -56,6 +56,95 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/vinyl-vs-wood-florida": dict(
+        kicker="Fence Guides", photo="hurricane-fence-repair.webp",
+        photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
+        blurb="How vinyl and wood handle humidity, shade and sprinklers, and what each asks of you.",
+        sites={
+            "carrollwood": dict(
+                name="Vinyl vs. Wood in Florida Humidity",
+                tagline="Both make a good privacy fence. They age very differently in a damp, shady yard.",
+                meta_title="Vinyl vs. Wood Fence in Carrollwood's Humidity | {brand}",
+                meta="Vinyl or wood for a Carrollwood privacy fence? How each handles humidity, shade, mildew, heat and sprinklers, what upkeep each needs, and how repairs differ.",
+                intro=["When Carrollwood homeowners replace an old wood fence, the first question is usually whether to go back to wood or switch to vinyl. Both make a solid privacy fence. The difference is how they handle our damp air, big shade trees and daily sprinklers, and how much time you want to spend on upkeep. Here's how we explain it on a visit."],
+                glance=["Wood looks warm; vinyl looks crisp", "Humidity works on wood all year", "Vinyl gets mildew but washes clean", "Wood repairs are board by board", "Check your HOA's material list"],
+                sections=[
+                    ("How each one looks", [
+                        "Wood has a natural grain and warmth that suits many of Carrollwood's older ranch and two-story homes. It can be stained to match trim or left to weather to a soft gray. Vinyl has a smooth, uniform finish in white, tan or similar colors, and it keeps that look without paint or stain. Neither is the right answer for every house, so look at the house first.",
+                    ]),
+                    ("What humidity does to wood", [
+                        "Wood takes on moisture from humid air, rain and sprinklers, then dries out in the sun. Over the years that cycle makes boards cup, twist and split, and fasteners work loose. In shady corners the wood stays damp longer, so mildew and rot start sooner, especially at the bottom of the boards and the base of the posts.",
+                        "Sealing or staining slows this down, and keeping sprinklers off the fence helps a lot. A wood fence in Carrollwood can look good for a long time, but it needs that regular care.",
+                    ]),
+                    ("What humidity does to vinyl", [
+                        "Vinyl doesn't absorb water, so it won't rot, cup or split from moisture. What it does get, on shady sides and near sprinklers, is a green or gray film of mildew and dirt. It looks bad but washes off with a garden hose, a soft brush and mild soap.",
+                        "Vinyl also expands a little in the heat. A properly installed fence leaves room for that in the rails and posts, which is one reason vinyl should be installed by someone who has done it many times.",
+                    ]),
+                    ("Under big oaks and near the lake", [
+                        "Heavy shade and lakefront lots are where the difference shows most. Wood under a dense canopy or near the water rarely dries out, so it needs more frequent cleaning and sealing. Vinyl handles those spots better, though you'll rinse it more often than a fence in full sun.",
+                        "Falling limbs can crack a vinyl panel or break wood pickets. Either way, it's usually a section repair rather than a new fence.",
+                    ]),
+                    ("Repairs and upkeep over the years", [
+                        "Wood is easy to fix a piece at a time: a cracked picket or a loose rail can be replaced in minutes, and stain evens out the color. Vinyl is repaired by the panel or rail, and older vinyl may be slightly different in color from new parts.",
+                        "For upkeep, wood needs cleaning and a fresh coat of stain or sealer every few years. Vinyl needs a wash once or twice a year. Our <a href=\"fence-care.html\">fence care guide</a> covers both.",
+                    ]),
+                    ("Before you decide", [
+                        "If you're in Carrollwood Village or another neighborhood with an association, check which materials and colors are allowed. Then think about how long you plan to stay and how much upkeep you want. We bring samples of both so you can see them next to your house.",
+                    ]),
+                ],
+                faqs=[
+                    ("Is vinyl or wood better in a shady yard?", "Vinyl usually holds up better in heavy shade because it can't rot. It will need rinsing more often to keep mildew off."),
+                    ("Will a vinyl fence turn green?", "The surface can collect mildew in shade or near sprinklers. It washes off with a hose, soft brush and mild soap."),
+                    ("Can I replace my wood fence with vinyl on the same line?", "Usually, yes. We remove the old fence and footings, haul them away and set new posts for the vinyl. Check your HOA's material list first."),
+                ],
+                related=[R_VINYL, R_WOOD, R_REPLACE],
+            ),
+        },
+    ),
+    "fence-guides/good-neighbor-fence": dict(
+        kicker="Fence Guides", photo="fence-replacement.webp",
+        photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
+        blurb="How to build a new fence without starting a feud next door.",
+        sites={
+            "westchase": dict(
+                name="Good-Neighbor Fence Tips",
+                tagline="A new fence goes better when the neighbors hear about it from you first.",
+                meta_title="Good-Neighbor Fence Tips for Westchase Homes | {brand}",
+                meta="How Westchase homeowners can plan a new fence that keeps the peace next door: talking first, the property line, which side faces out, shared costs, access during the work and tying into existing fences.",
+                intro=["In Westchase, houses sit close together and most fences run right along the line between two yards. That means your new fence is also your neighbor's new view. A few conversations and a little planning before the work starts can save a lot of tension afterward. Here's what we suggest."],
+                glance=["Talk to the neighbors first", "Confirm the line with your survey", "Plan which side faces out", "Put any cost sharing in writing", "Ask before working from their yard"],
+                sections=[
+                    ("Talk before you submit anything", [
+                        "Let the neighbors know you're planning a fence before you send your request to the association. Tell them the style, height and roughly when the work will happen. Most neighbors are fine with it. Some will want to share the cost, and some will have a dog, a gate or a sprinkler line you'll want to know about.",
+                    ]),
+                    ("Know where the line is", [
+                        "Your survey shows the property line. Building the fence just inside your own line keeps it clearly yours and avoids arguments later. If there's an old fence, don't assume it sits on the line; older fences are often off by a little.",
+                        "If you and the neighbor disagree about where the line is, sort that out before anything is built. A surveyor can stake the corners.",
+                    ]),
+                    ("Which side faces out", [
+                        "Most wood and many vinyl fences have a finished side and a side that shows the posts and rails. Many associations require the finished side to face out toward neighbors and the street, and it's the friendlier choice anyway. Check your community's guidelines when you prepare your <a href=\"hoa-fence-approval-guide.html\">approval request</a>.",
+                        "Board-on-board and many vinyl privacy styles look nearly the same from both sides, which avoids the question entirely.",
+                    ]),
+                    ("If you're sharing the cost", [
+                        "When a neighbor offers to split the cost of a fence on the shared line, agree on the details in writing: who pays what, who owns it, who maintains it, and what happens if one of you sells. It doesn't need to be formal. A short signed note or email that both of you keep is far better than a handshake you remember differently in five years.",
+                    ]),
+                    ("During the work", [
+                        "Taking out an old fence and setting new posts sometimes means a crew needs to step into the neighbor's yard. Ask the neighbor ahead of time, and let them know when the old fence will come down so they can keep pets inside. We keep the work tidy on both sides and haul away the old fence.",
+                        "If your new fence will meet a neighbor's existing fence, don't attach to their posts without asking. A separate end post next to theirs usually looks cleaner and keeps each fence independent.",
+                    ]),
+                    ("After it's up", [
+                        "Ask the neighbor to walk the finished fence with you. Point their sprinklers away from it if they're hitting it, and agree on how you'll handle trimming plants along the line. A fence that both households are happy with is one that lasts.",
+                    ]),
+                ],
+                faqs=[
+                    ("Does my neighbor have to pay for half the fence?", "Not unless they agree to. If they offer, put the arrangement in writing, including who maintains it."),
+                    ("Can the ugly side face my yard?", "Many associations require the finished side to face out. Board-on-board and many vinyl styles look good on both sides, which avoids the issue."),
+                    ("Can you build if the neighbor's old fence is on the line?", "Yes. We can build a new fence just inside your line, or replace a shared fence if both owners agree. We'll go over the options on site."),
+                ],
+                related=[R_PRIVACY, R_HOA_GUIDE, R_REPLACE],
+            ),
+        },
+    ),
     "fence-guides/privacy-fence-busy-road": dict(
         kicker="Fence Guides", photo="fence-replacement.webp",
         photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",

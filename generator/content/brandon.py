@@ -442,7 +442,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Buy a wood fence more years.", "meta": "Fence staining and sealing in Brandon.", "intro": ["Stain or sealer slows the damage sun and sprinkler water do to wood, and brings some color back."], "sections": [], "glance": ["Stain or sealer"]},
         "artificial-grass": {"tagline": "No mud, no mowing.", "meta": "Artificial grass installation in Brandon.", "intro": ["Synthetic turf for dog runs and shady side yards where grass gives up."], "sections": [], "glance": ["Pet-friendly"]},
         "diy-fence": {"tagline": "Do the labor, skip the guesswork.", "meta": "DIY fence help in Brandon.", "intro": ["Contractor-priced materials, post-hole digging and layout visits for homeowners building their own fence."], "sections": [], "glance": ["Contractor pricing"]},
-        "deck-railing": {"tagline": "Railing to match the fence.", "meta": "Deck and porch railing installation in Brandon.", "intro": ["We build railing for decks, porches, steps and lanais in aluminum, composite or wood, usually chosen to match the fence below."], "sections": [], "glance": ["Matches your fence"]},
         "retaining-walls": {"tagline": "Level the ground the fence sits on.", "meta": "Retaining walls in Brandon.", "intro": ["Retaining walls hold back soil on a grade and manage runoff, so the fence above has stable footing."], "sections": [], "glance": ["Grade and runoff control"]},
     },
 

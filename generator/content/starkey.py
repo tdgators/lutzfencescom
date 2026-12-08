@@ -293,7 +293,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Keep your wood fence looking new.", "meta": "Fence staining in Odessa.", "intro": ["Sealing and staining protect wood fences from Florida sun and humidity."], "sections": [], "glance": ["Stain or sealer"]},
         "artificial-grass": {"tagline": "Mud-free play and pet areas.", "meta": "Artificial grass installation in Starkey Ranch.", "intro": ["Synthetic turf gives kids and pets a clean, green place to play without mowing or watering."], "sections": [], "glance": ["Pet- and kid-friendly"]},
         "diy-fence": {"tagline": "Doing it yourself? We can help.", "meta": "DIY fence help in Odessa.", "intro": ["Materials at contractor pricing, post-hole digging, and planning consultations."], "sections": [], "glance": ["Contractor pricing"]},
-        "deck-railing": {"tagline": "Railing to match your fence.", "meta": "Railing installation in Starkey Ranch.", "intro": ["Aluminum, composite, and wood railing for decks and porches."], "sections": [], "glance": ["Matches your fence"]},
         "retaining-walls": {"tagline": "Level ground for your backyard.", "meta": "Retaining walls in Odessa.", "intro": ["Retaining walls manage slopes and drainage, giving your fence and yard stable ground."], "sections": [], "glance": ["Drainage control"]},
     },
 

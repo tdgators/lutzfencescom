@@ -128,8 +128,6 @@ OTHER_SERVICES = [
          body=["We install synthetic turf for backyards, pet areas, and pool decks — a great pairing with a new fence if you want a clean, low-maintenance yard without watering restrictions, brown patches, or weekly mowing."]),
     dict(slug="diy-fence", name="DIY Fence Help", tagline="Materials only, post-hole digging, or a paid consultation — your call.",
          body=["Building your own fence? We offer three ways to help without taking the whole project off your hands: material-only purchases at contractor pricing, post-hole digging as a standalone service, and a paid on-site consultation where we help you plan layout, materials, and permitting before you start."]),
-    dict(slug="deck-railing", name="Deck & Railing Installation", tagline="Wood, composite, and aluminum railing to match your fence.",
-         body=["We install and repair deck railing in wood, composite, and aluminum — often alongside a new fence project so the materials and finish match across your whole property."]),
     dict(slug="retaining-walls", name="Retaining Wall Installation", tagline="Manage grade changes and drainage before we fence the yard.",
          body=["For yards with slope or drainage issues, we build retaining walls in block or timber to manage grade changes, often as a first step before fence installation so posts are set on stable, properly graded ground."]),
 ]

@@ -1,222 +1,218 @@
 {
  "/": {
-  "hash": "3c668a2288ec90480fb3d2236d2b6fe466d5c589db0ab93d8c9e998c85ff872a",
+  "hash": "636ad5a40f6d6355050d03a21599d303d4a2e21b39ca87f2752c39b4f015d4c3",
   "lastmod": "2026-12-07"
  },
  "/about-us/": {
-  "hash": "30716f8cab1564a2004af63cd541a555dab98dee45b7e598cea256a075b0a709",
+  "hash": "9a38b0d7c7ca2d803d94d19504a5c89d7289c4507c1e6285abb26583677fd52c",
   "lastmod": "2026-12-07"
  },
  "/aluminum-fence/": {
-  "hash": "0c1622492f8e4cc6fe334a8d533adbc672aeb50e5b64d6e5bfaf1264c04dfefb",
-  "lastmod": "2026-11-18"
+  "hash": "f0dc6c0a9484471ef154905ac5d1de7936550eeb9702eb9ea57e603d7f986689",
+  "lastmod": "2026-12-07"
  },
  "/artificial-grass/": {
-  "hash": "5e0317acc0d880782f0091d41efefa0136b0a0aee7b4d0eb1eac270e62709062",
-  "lastmod": "2026-11-18"
+  "hash": "c248892eb483fdf3769ba0dc8d560c4d71e95d9c23e41ffac706126851310309",
+  "lastmod": "2026-12-07"
  },
  "/chain-link-fence/": {
-  "hash": "34c6a4a6ba70b479581ab3c14b2da4fa6d173016c3e3eee169e9afd8352dbb79",
-  "lastmod": "2026-11-18"
+  "hash": "415e097d92dbc64dc2ec4ca5bc373a3fd7b72281cbdfab7ba3110fbb29c182c7",
+  "lastmod": "2026-12-07"
  },
  "/commercial-fencing/": {
-  "hash": "0adf2074adb56cef9230454b0b4cd99ba2ce941b959c8dd0a02a5fcb69ee24c2",
-  "lastmod": "2026-11-18"
+  "hash": "62fec77551766c9ef12bda01fbfe9a7495e09473a44bce229000c927df1b1a8b",
+  "lastmod": "2026-12-07"
  },
  "/composite-fence/": {
-  "hash": "063e83f70e13953bde30014b4f7495bf289cc5b51a339334399d3f57d0c10d11",
-  "lastmod": "2026-11-18"
+  "hash": "efe8ae8805565777647a30e0d02bc678584205ad4805928275c81fe60190ded5",
+  "lastmod": "2026-12-07"
  },
  "/contact-us/": {
-  "hash": "20613320ff71f1280fa69428bca53fefa7c029241dcfa008d0642603f370e088",
-  "lastmod": "2026-11-18"
- },
- "/deck-railing/": {
-  "hash": "67104b072e7356909ae72405b5cbb703d548766a8dfce2f0d2626946f1184f85",
-  "lastmod": "2026-11-18"
+  "hash": "574869d6704ef73a24272d9d77b64995942e477d9a72168aeca72d0864ef1eab",
+  "lastmod": "2026-12-07"
  },
  "/diy-fence/": {
-  "hash": "ac58f7031ed452fcd09936c2e55af5fd361eb41c2d8afe17b67dfbb99e6dca09",
-  "lastmod": "2026-11-18"
+  "hash": "eb89693418c3a771aa7aa38b89d513b0bd52030c92cd1156453db915a73c82b4",
+  "lastmod": "2026-12-07"
  },
  "/dog-fence/": {
-  "hash": "66ce642e4eec4659b4bf53accf61946e32a52c7722880c8560b3868ab4a73bcf",
-  "lastmod": "2026-11-18"
+  "hash": "55f5368ea6ab57a658494f30bdb4c5468d8f397a3e2edc75ecf1e8e65e3effb6",
+  "lastmod": "2026-12-07"
  },
  "/driveway-gates/": {
-  "hash": "6db72513243f9be3b9562f3085b1e7589848531429c092506bd1316f7a7d8945",
-  "lastmod": "2026-11-18"
+  "hash": "4a96125ccd2a079846a73a92a7d2a743db969a51f4e5c509a75df5ca5ecf4e4b",
+  "lastmod": "2026-12-07"
  },
  "/dumpster-enclosures/": {
-  "hash": "a0d1c2ff08b17bfdd9d8ab86546e6eb8692b9d2489f58d76a4bc60d554a49dc7",
-  "lastmod": "2026-11-18"
+  "hash": "8c14ada87b88e093f65cf944225f1e2d97976ba21384d843a2b58135e004a24b",
+  "lastmod": "2026-12-07"
  },
  "/faq/": {
-  "hash": "d8153ee7f3148f9f5ac55736cfba6b1cab6e21cd379e61f3e239406ba0f2368e",
-  "lastmod": "2026-11-18"
+  "hash": "5ab45d54afb33eedd783be685e0e5aac92dfe165ebcfcf00f2ba72e533db6492",
+  "lastmod": "2026-12-07"
  },
  "/fence-care/": {
-  "hash": "55bfb403b141e488931752979d1203262dc7a30798ec3a1246f0aad214719a22",
-  "lastmod": "2026-11-18"
+  "hash": "62e36f832c5b9178bf6b08d8a1319c9053b5d6b57092c9d9c74575d8cbbbaa52",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-ballast-point-fl/": {
-  "hash": "ed48d29208421f2156628baebd96c2773b414d27169cafa114f6d88169700c92",
-  "lastmod": "2026-11-18"
+  "hash": "6d0b1b179bf6ecdfbc720ed3937d7fa363baa85dc7c0aa23c124863e1b75657a",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-bayshore-beautiful-fl/": {
-  "hash": "f26f687504f191546b7def7535395e1b75726f756b9789cb7f6ce1803b206b3a",
-  "lastmod": "2026-11-18"
+  "hash": "6847ce896369949eaa4aba9059aa3093cc24229b39b7f3d1a6b4f0cb7eb12c7f",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-davis-islands-fl/": {
-  "hash": "777c200f76c4ac7d656d6bd815a32a9f12082f0418e0d441fe178b2cd3b387e6",
-  "lastmod": "2026-11-18"
+  "hash": "ebe868f2c7bc301943ebb5ab78d569494fe491757287b28914702605847c0c66",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-hyde-park-fl/": {
-  "hash": "e8bd023d8d06f53c2ad0f5cd4b17ae16d282d4332495ebb057793378584621e6",
-  "lastmod": "2026-11-18"
+  "hash": "d9c9e333e6f52cfedd1f712b968c799f5111a1ade983958d873f170f535b5e5c",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-palma-ceia-fl/": {
-  "hash": "745527ab15e2522435a5826014ff96488c0f21e8dbbb78d291cb3bb5c343bef6",
-  "lastmod": "2026-11-18"
+  "hash": "3c57e182b5822a564bdffc1f1a6a4c9b1c85c155df4ae75d334f5d2849078556",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-port-tampa-fl/": {
-  "hash": "f0a2230533fbbf078aec25e1611c80e569c185d8f9a635d77bdaeab6caa3aa47",
-  "lastmod": "2026-11-18"
+  "hash": "1672387602dd0d1422563819e3852ebb38c381340cf5f392e4f0fefb2fd12662",
+  "lastmod": "2026-12-07"
  },
  "/fence-company-westshore-fl/": {
-  "hash": "a46dfcee2fefa4015cba5a4718c1be70a493e1ede95b8906048b006f3c16432b",
-  "lastmod": "2026-11-18"
+  "hash": "3f9c36006df2b168660a3007b03a1606070c583098de281fba26f99fa181ab33",
+  "lastmod": "2026-12-07"
  },
  "/fence-gallery/": {
-  "hash": "de2e79728626e5bdf900907541a79e529b8018ddac5cd635028b51b333453ac0",
-  "lastmod": "2026-11-18"
+  "hash": "359b022412de6a9c4a492ef89653d9cb5cf54ea1c306de05005f1255118467d2",
+  "lastmod": "2026-12-07"
  },
  "/fence-gates/": {
-  "hash": "ffdec2d1e8df376c4f897a507d5f39abb93476f6417540d201bc98d34b83e360",
-  "lastmod": "2026-11-18"
+  "hash": "a42b13e8925579e7edf26ddb9104ff5f6b333660b8d156cc65d6e01b3564e048",
+  "lastmod": "2026-12-07"
  },
  "/fence-guides/": {
-  "hash": "c44d89f2ba5e640fd18c3332d41c16a59d332f393afb87c8ab991b77c28e4f1c",
-  "lastmod": "2026-11-27"
+  "hash": "ffb6a8065c9d2eb4adff01e59113f6a90e7278be327f70793d0f6e93926ef5ed",
+  "lastmod": "2026-12-07"
  },
  "/fence-guides/after-fence-installation-checklist/": {
-  "hash": "260fddeb3eecc6aa9471fea997357ccdefb09e16fec60c3b9499af246aad3e42",
-  "lastmod": "2026-11-27"
+  "hash": "e53c634b38332c8d8609c91315ad43113493e3b514e28f467f3f02996f3b3df6",
+  "lastmod": "2026-12-07"
  },
  "/fence-guides/garbage-bin-enclosures/": {
-  "hash": "9e8fb23d8abee250175cb1d743b0676a14d9c6b2161d6415430a73b367819685",
-  "lastmod": "2026-11-18"
+  "hash": "a77894ad3124ac849778fccaad958bb1d23f6ea34c3b17da00ba7eb9b9eee924",
+  "lastmod": "2026-12-07"
  },
  "/fence-materials/": {
-  "hash": "f443da537ef3f48787cc0091bf9a4c383a5733058b6cdb260eab47e13ab544de",
-  "lastmod": "2026-11-18"
+  "hash": "466fbdc592c077e5e30b0794965c7ba81972d08faaf78bbacc642397cf97b2a2",
+  "lastmod": "2026-12-07"
  },
  "/fence-pricing/": {
-  "hash": "2515ce9b93db1c79540b47b10ed7b2fb8dfb218cb09f3fb1d8cfc93db41c4382",
-  "lastmod": "2026-11-18"
+  "hash": "2be64f45821412b941f1a12cc3d6bc2479f5d1847b3b2c97059f5bc5c3fb51be",
+  "lastmod": "2026-12-07"
  },
  "/fence-repair/": {
-  "hash": "0871908f2068feab1b4243cebc889e63f92189b566793459e618fa87e21d90e2",
-  "lastmod": "2026-11-18"
+  "hash": "6e8194bae9abe5ddfd5ed9a4c4e15d96754053bd17ff9a527c346f6f0000811b",
+  "lastmod": "2026-12-07"
  },
  "/fence-replacement/": {
-  "hash": "763380e55cc38298428995717d20d06c56ec43541cf0d1543cc43b4d4ed55e5e",
+  "hash": "64a79c074f354ee6d00571a4486090883b749790144305339dd797dda4c79602",
   "lastmod": "2026-12-07"
  },
  "/fence-staining/": {
-  "hash": "7919e8aab9448588bd045a330246b740766683b26daa340f623229135beb5e33",
-  "lastmod": "2026-11-18"
+  "hash": "4f5e9fd6097207e16d2fce975c5c18a5c619cac8794e6e2630438c539968f748",
+  "lastmod": "2026-12-07"
  },
  "/fence-styles/": {
-  "hash": "54b26ae74096f644895adc1250468769c4c7a107df3768ff44554743eac01825",
-  "lastmod": "2026-11-18"
+  "hash": "c43b7b684965f6323d66db5a0ef7749a9ba653ec39e19ece8a6f416cbe85f47d",
+  "lastmod": "2026-12-07"
  },
  "/financing/": {
-  "hash": "f16595d237617d3c35395e555ff754f692e19fb69d2ea6467d188ddf221322ac",
-  "lastmod": "2026-11-18"
+  "hash": "daf5325e5779a0a908de7580ce876dcc1c5e6714fea8c5e76c7f540b3d3b799b",
+  "lastmod": "2026-12-07"
  },
  "/hoa-fence-approval-guide/": {
-  "hash": "cd27c4e7b00c115836972eb7ff6810ff6a99451d962fa79281376748cf97d14b",
-  "lastmod": "2026-11-18"
+  "hash": "1a9a6e65a05cf624fd8251c96292ef300a32b975681c8158fb645e9aca02eee1",
+  "lastmod": "2026-12-07"
  },
  "/hoa-fencing/": {
-  "hash": "25d8db29a2f70c74799f0e576a6e1563b932036131768bdbd710de95ad4d95ce",
-  "lastmod": "2026-11-18"
+  "hash": "71a157d5e72d129669944e6fddc8f05d9687ff046b2f3be40574a8b32baca4cc",
+  "lastmod": "2026-12-07"
  },
  "/horizontal-fence/": {
-  "hash": "22b41513c2d170c3d385ba641d11dc4625a2351da951aaed6bc762d15854e1d6",
-  "lastmod": "2026-11-18"
+  "hash": "4e592b3a231a0953afacab19d2c325f7a95f4f2462ca19ac42daa5b902bf33dc",
+  "lastmod": "2026-12-07"
  },
  "/hurricane-fence-repair/": {
-  "hash": "a6ed95810bbe057d6469da7e299c3dafada69aad48ba1543efec8e076c6eae23",
-  "lastmod": "2026-11-18"
+  "hash": "1181cc00afe79020f4d46b3b0420fb8c5d89606136ef05da276b9f8b735de2a8",
+  "lastmod": "2026-12-07"
  },
  "/industrial-fencing/": {
-  "hash": "42cc7e3d3416e50d7e2209057f65f7e87f8d24fade22673a682af6b1762fbbdf",
-  "lastmod": "2026-11-18"
+  "hash": "7884cdf3a3734d44943add39167c17cef1512717ce48a086c74b538bf4504bbe",
+  "lastmod": "2026-12-07"
  },
  "/picket-fence/": {
-  "hash": "56524a69ba0a11bb897a1396af0eddab452924728cb888a714cb6b5c23907eb6",
-  "lastmod": "2026-11-18"
+  "hash": "5420bd741c0a2ca5b5ac5d8f89b764a66e0817f38ea6f9889f92a518f1548009",
+  "lastmod": "2026-12-07"
  },
  "/pool-fence-inspection-florida/": {
-  "hash": "7f87000d6aafa194d153ece5d43137c884c7843f35ad3374b214d6a09afc6b28",
-  "lastmod": "2026-11-18"
+  "hash": "5200e22a21988ffc2f6ed23dc84a39a7dcccb1aabb23a05fba52a61d4fc5bc5d",
+  "lastmod": "2026-12-07"
  },
  "/pool-fence/": {
-  "hash": "3f44f0e537ec13120f6114eaf346439b633e98ff889da9cd27d4e40d75a2ae5e",
-  "lastmod": "2026-11-18"
+  "hash": "cad24661e7499785dad52c13fe55749107ea962c2a50042d71aec8944015283b",
+  "lastmod": "2026-12-07"
  },
  "/privacy-fence/": {
-  "hash": "5a216f56110a80d67d5563efd0ee0c1be7ca3d688fb57b3897ba110c947b89b9",
-  "lastmod": "2026-11-18"
+  "hash": "123bf7efa12298d0a342340f4445f4a60cb58498041e0a0c9d83d1e9793ab7f9",
+  "lastmod": "2026-12-07"
  },
  "/privacy-policy/": {
-  "hash": "7ba9bffb3da6c8571ec68acfa6a26d408f8b32499f755b7c7f138fbda0100bdd",
-  "lastmod": "2026-11-18"
+  "hash": "4377efe6fc008558116018f076479c767ebe18fcdb1ece580d265b876f8beaff",
+  "lastmod": "2026-12-07"
  },
  "/puppy-picket-fence/": {
-  "hash": "fbf531c1e15c5f1e8fe7c2b849d8745067f2deac720c199e7cd64c6946fd4607",
-  "lastmod": "2026-11-18"
+  "hash": "a7d29b73c2262c0882c51a3f44bf41cf5046a724df549100d3b3305b6bc7bc4a",
+  "lastmod": "2026-12-07"
  },
  "/retaining-walls/": {
-  "hash": "a2f6967402aa5f25774b4b0333258333587e1cde9550718c15df83acb69084fa",
-  "lastmod": "2026-11-18"
+  "hash": "751999b8bac89ae8cb5a6847d3b61df65f2f1dc1271b1ca22d8f97c1261e0f08",
+  "lastmod": "2026-12-07"
  },
  "/reviews/": {
-  "hash": "ad2d4eb2b8a62052133cd876de51333f0cd77293710a3a1fd461929388fc9e32",
-  "lastmod": "2026-11-18"
+  "hash": "82046dcc563fa716c1eaff5d7147c371dd2fc1e1c897d90248e0fe6573808a1b",
+  "lastmod": "2026-12-07"
  },
  "/security-fencing/": {
-  "hash": "b755e1b10f9d419b638f404107aba201d373627a846aad65f696ceabf78c716e",
-  "lastmod": "2026-11-18"
+  "hash": "9a706ecc53e48c43443f9e275535c498832357bc15ab3688118d3ec4e1c8ef04",
+  "lastmod": "2026-12-07"
  },
  "/semi-privacy-fence/": {
-  "hash": "0339d4c028a354b5408a9754318735a5a315ce0c41a09ca12dbe658d4b6da2ef",
-  "lastmod": "2026-11-18"
+  "hash": "59cb1fd508469842f5ed08567f897e0604fae5b054c0287882c3f39ef92688c4",
+  "lastmod": "2026-12-07"
  },
  "/service-areas/": {
-  "hash": "a731a85591ac28f16e2486f57a3cd2bf5fbeb4fdfba29ca0b48252057170666b",
-  "lastmod": "2026-11-18"
+  "hash": "9302414e02a7718714858a30ccbad4a9b028dd2c758e23ed660bcb76edad9110",
+  "lastmod": "2026-12-07"
  },
  "/split-rail-fence/": {
-  "hash": "effa98fff4c5733430620027a55b5e0bb0c3227cc8deac80fa2e927ef36ca8f6",
-  "lastmod": "2026-11-18"
+  "hash": "09da63217763e3a0150740474d4f0ed38bd4f04ef7804857ebef66d6e5f8263c",
+  "lastmod": "2026-12-07"
  },
  "/steel-wrought-iron-fence/": {
-  "hash": "8f7063bcbef06b229c8732a01f812e676ba3fc74487b5720384de016deec29e4",
-  "lastmod": "2026-11-18"
+  "hash": "e4c32035cb1fa3dc1967e8eb2d0a552be4df3a0a849412e7150c235289bc0df3",
+  "lastmod": "2026-12-07"
  },
  "/vinyl-fence/": {
-  "hash": "847e8483b0822f60559b8af26c6b28ebc9c226e341e70e5d70d8e21da5f79cb5",
-  "lastmod": "2026-11-18"
+  "hash": "46660b39d46dee223f3543326ca70cf5549d6ca523977fa3e7c76fe1afc7986a",
+  "lastmod": "2026-12-07"
  },
  "/warranty/": {
-  "hash": "f39a3212acdefcf725f3684e72b5cc0aaf70a22f4e101d52b17b1cb5ca38ccf8",
-  "lastmod": "2026-11-18"
+  "hash": "bd9be4b435ec130732d5c4b12005f79efa00daa41250e23f97c7cc6f861870b9",
+  "lastmod": "2026-12-07"
  },
  "/wood-fence/": {
-  "hash": "51a120d6c6ce875cc976bb58ad5273411e92c4885e82964c97a4483081115f6f",
-  "lastmod": "2026-11-18"
+  "hash": "6da8232d8294e02aaeac04155fa80d89342c5996aaf447bc40702af8191e9f57",
+  "lastmod": "2026-12-07"
  }
 }

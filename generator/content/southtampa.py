@@ -292,7 +292,6 @@ CONTENT = {
         "fence-staining": {"tagline": "Protect and refresh wood fences.", "meta": "Fence staining in South Tampa.", "intro": ["Cleaning and sealing or staining keeps wood fences looking their best in humid, salty air."], "sections": [], "glance": ["Cleaning &amp; prep", "Stain or sealer"]},
         "artificial-grass": {"tagline": "Green space without the upkeep.", "meta": "Artificial grass installation in South Tampa.", "intro": ["Synthetic turf suits small South Tampa yards, courtyards, and pet areas."], "sections": [], "glance": ["Small-yard friendly"]},
         "diy-fence": {"tagline": "Help for DIY projects.", "meta": "DIY fence help in South Tampa.", "intro": ["Contractor-priced materials, post-hole digging, and planning consultations — including permit guidance."], "sections": [], "glance": ["Planning help"]},
-        "deck-railing": {"tagline": "Railings for porches and decks.", "meta": "Railing installation in South Tampa.", "intro": ["Porch and deck railing in aluminum, composite, and wood."], "sections": [], "glance": ["Porch &amp; deck railing"]},
         "retaining-walls": {"tagline": "Shape the ground.", "meta": "Retaining walls in South Tampa.", "intro": ["Retaining walls manage grade and drainage on sloped or raised lots."], "sections": [], "glance": ["Drainage control"]},
     },
 
