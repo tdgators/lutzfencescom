@@ -20,6 +20,9 @@ POOL_LAW = "https://www.flsenate.gov/Laws/Statutes/2025/515.29"
 TAMPA_CARTS = "https://www.fox13news.com/news/tampa-solid-waste-department-starts-trash-recycling-bin-cleaning-service"
 TT_TREES = "https://www.templeterrace.gov/300/Arborist-Tree-Programs"
 OSU_ROOTS = "https://extension.oregonstate.edu/catalog/em-8994-protecting-trees-construction-development-sites"
+NRCS_HBRACE = "https://efotg.sc.egov.usda.gov/references/Public/ME/how_to_build_an_H_brace.pdf"
+FL_723_002 = "https://www.flsenate.gov/Laws/Statutes/2026/723.002"
+FL_723_035 = "https://www.flsenate.gov/Laws/Statutes/2026/723.035"
 FC_CRZ = "https://www.fcgov.com/forestry/files/critical-root-zone-diagrams.pdf"
 
 
@@ -50,6 +53,90 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/farm-ranch-gates": dict(
+        kicker="Fence Guides", photo="horse-pasture-fence.webp",
+        photo_alt="Black four-rail board fence in a green Florida pasture with a horse in the distance",
+        blurb="How to size, place and hang a farm gate so it still swings right years from now.",
+        sites={
+            "plantcity": dict(
+                name="Farm and Ranch Gates That Hold Up",
+                tagline="A farm gate gets more use than any other part of the fence. Build it for that.",
+                meta_title="Farm &amp; Ranch Gates in Plant City, FL | {brand}",
+                meta="A Plant City guide to farm and ranch gates: sizing for trucks and equipment, where to put them, bracing the hinge post, latches, and keeping a long gate from sagging.",
+                intro=["On a farm or a few acres around Plant City, the fence line mostly just stands there. The gate is what gets worked: opened from the truck seat, pushed by cattle, left swinging in the wind and dragged through sand. When a farm fence gives trouble, it's usually the gate or the post it hangs on. Here's how we plan one so it keeps closing square."],
+                glance=["Measure your widest equipment", "Put gates where you actually drive", "Brace the hinge post, every time", "Pick a latch you can work from the truck", "Keep the bottom clear of the ground"],
+                sections=[
+                    ("Size it for the biggest thing coming through", [
+                        "Measure the widest piece of equipment that will use the gate: the tractor with its implement, the hay trailer, or the cattle trailer behind the truck. Then add room to spare, because nobody pulls a trailer through a gate dead center every time. A gate that's just wide enough gets clipped, and a clipped gate starts to sag.",
+                        "Where people and animals also walk through, a separate walk gate next to the drive gate saves opening the big one for every trip.",
+                    ]),
+                    ("Put it where the traffic already goes", [
+                        "Look at the ruts. Trucks and tractors already have a path, and a gate set to one side of it means a tight turn every day. Set drive gates back from the road far enough that a truck and trailer can pull completely off the pavement before anyone gets out to open it.",
+                        "For stock, a gate in a corner of the pasture is easier to work than one in the middle of a long run, because animals drift along the fence toward it rather than piling up.",
+                    ]),
+                    ("The hinge post carries the load", [
+                        f'A long gate hangs its whole weight off one post and pulls on it every time it swings. On wire and pasture fences, the usual fix is an H-brace: a second post set in line with a horizontal brace and a tensioned diagonal wire, so the two posts share the load ({_link(NRCS_HBRACE, "USDA NRCS")}). A single post on its own, however deep, tends to lean over time.',
+                        "On board, vinyl or ornamental fences, the gate post gets a heavier size and more concrete than the line posts. Either way, this is the part of the job we don't cut corners on.",
+                    ]),
+                    ("Latches, chains and hinges", [
+                        "Pick a latch you can work from where you'll be standing. A chain with a slot is simple and cattle have a hard time working it loose. Spring latches and two-way latches are quicker for gates you open many times a day. Horses and goats learn to work some latches, so ask about one they can't figure out.",
+                        "Adjustable hinges let you take out small amounts of sag later without rehanging the gate. Leave enough clearance at the bottom that the gate doesn't drag across sand or grass as it opens.",
+                    ]),
+                    ("Keep it working", [
+                        "Walk out to the gates after heavy rain. Look for a hinge post that has started to tip, a gap opening at the latch, or a bottom corner starting to drag. Catching those early is a hinge adjustment. Waiting turns it into a new post.",
+                        "Inside Plant City limits, permits go through the city; outside, through Hillsborough County. We check your address and handle any permit that's needed.",
+                    ]),
+                ],
+                faqs=[
+                    ("How wide should a farm gate be?", "Wide enough for your widest equipment plus room to spare. Measure the tractor and implement or the trailer, and tell us what will use it."),
+                    ("Why does my farm gate keep sagging?", "Usually the hinge post is leaning, not the gate itself. A braced hinge post and adjustable hinges fix most sagging gates."),
+                    ("Can you add a gate to an existing pasture fence?", "Yes. We cut it in, set and brace new gate posts, and tie the fence back in tight on both sides."),
+                ],
+                related=[R_GATES, R_HORSE, R_DRIVEWAY],
+            ),
+        },
+    ),
+    "fence-guides/fences-55-plus-communities": dict(
+        kicker="Fence Guides", photo="dog-fence.webp",
+        photo_alt="Black aluminum puppy-picket fence along a green lawn",
+        blurb="Checking the rules and choosing a fence that's easy to live with.",
+        sites={
+            "zephyrhills": dict(
+                name="Fences in 55+ and Manufactured-Home Communities",
+                tagline="Find out what your community allows, then choose a fence that's easy to live with.",
+                meta_title="Fences in 55+ &amp; Manufactured-Home Communities | Zephyrhills | {brand}",
+                meta="A Zephyrhills guide to fences in 55+ and manufactured-home communities: finding the park or association rules, owned vs. leased lots, and fence details that make daily life easier.",
+                intro=["Zephyrhills has a lot of 55+ neighborhoods and manufactured-home communities, and they don't all play by the same rules. Some allow a small fenced yard behind the home, some allow only certain styles, and some don't allow fences at all. Before you pick a style, find out which rules apply to your lot. Then build something that's easy to use every day."],
+                glance=["Find the rules first, in writing", "Know whether you own or lease the lot", "Small pet yards are a common request", "Choose easy latches and wide gates", "Away part of the year? We plan around it"],
+                sections=[
+                    ("Own or lease? It changes whose rules apply", [
+                        f'If you own your home but lease the lot it sits on, in a park with ten or more lots offered for rent, Florida treats that as a mobile home park tenancy under Chapter 723 ({_link(FL_723_002, "Fla. Stat. 723.002")}). The park\'s rules and regulations have to be posted in the recreation hall or another conspicuous place in the park ({_link(FL_723_035, "Fla. Stat. 723.035")}), so that\'s the first place to look.',
+                        "If you own the land too, as in many 55+ subdivisions, the association's covenants and architectural rules usually decide what's allowed. Either way, get the fence rules in writing before we draw anything.",
+                    ]),
+                    ("What to ask the office or board", [
+                        "Ask whether fences are allowed on your lot, and where: behind the home only, along the side, or not at all. Ask about height limits, approved materials and colors, and how far a fence must stay from the street, the neighbor's home and any utility access. Some communities also want to know who will do the work and see proof of insurance.",
+                        "If a written approval is required, we provide the drawing and product details they ask for. Our <a href=\"hoa-fence-approval-guide.html\">approval guide</a> walks through a typical request.",
+                    ]),
+                    ("The small pet yard", [
+                        "The most common fence we're asked about in these communities is a small yard off the back door, so a dog can go out without a leash. A short run of aluminum or vinyl with a gate, sized to the space the rules allow, usually does it. For small dogs, <a href=\"puppy-picket-fence.html\">puppy picket</a> panels close the gaps near the ground.",
+                    ]),
+                    ("Details that make daily life easier", [
+                        "Choose a latch you can open easily with one hand, at a comfortable height, and a gate wide enough for a walker, a wheelchair or a garden cart if you'll need it. A gate that closes on its own keeps a pet from slipping out when your hands are full. Pool gates are different and must meet Florida's pool barrier rules, so tell us if a pool is involved.",
+                        "Vinyl and aluminum skip the painting and staining that wood needs, which is one less chore. Keep the area along the fence easy to mow and trim, and leave room for anyone who needs to reach meters or utility connections.",
+                    ]),
+                    ("Away part of the year?", [
+                        "Many Zephyrhills residents spend summers up north. Tell us your dates. We can schedule the visit and approvals while you're here, and keep you updated with photos if the install happens after you leave. You get an install date in writing, and if weather moves it, we call you and give you as much notice as we can.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can I put a fence around a manufactured home?", "It depends on your community's rules. Many allow a small fenced area, some limit styles and heights, and some don't allow fences. Ask the office for the written rules first."),
+                    ("I lease my lot. Who approves a fence?", "The park's rules apply. Ask the park office, and get any approval in writing before work starts."),
+                    ("Do you handle the permit too?", "Yes. Depending on your address, the City of Zephyrhills or Pasco County handles permits. We check your address and handle any permit that's needed."),
+                ],
+                related=[R_DOG, R_ALUMINUM, R_HOA_GUIDE],
+            ),
+        },
+    ),
     "fence-guides/replacing-builder-fence": dict(
         kicker="Fence Guides", photo="fence-replacement.webp",
         photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
