@@ -8,7 +8,7 @@ sites aren't near-duplicates), and run: python3 build_all.py --site <domain>
 Town-page wording can use {town}, {state}, {state_full}, {brand}, {region} placeholders."""
 from pathlib import Path
 
-from content import wesleychapel, springhill, brandon, valrico  # newer sites keep towns + copy beside their wording
+from content import wesleychapel, springhill, brandon, valrico, zephyrhills, dadecity  # newer sites keep towns + copy beside their wording
 
 REPOS = Path(__file__).resolve().parent.parent.parent  # ~/Repos
 
@@ -121,8 +121,8 @@ SITES = {
         towns=[
             ("Brooksville", "brooksville"), ("Weeki Wachee", "weeki-wachee"),  # Spring Hill -> springhillfences.com
             ("Ridge Manor", "ridge-manor"), ("Nobleton", "nobleton"), ("Masaryktown", "masaryktown"),
-            ("Hernando Beach", "hernando-beach"), ("Dade City", "dade-city"), ("San Antonio", "san-antonio"),
-            ("Shady Hills", "shady-hills"),
+            ("Hernando Beach", "hernando-beach"), ("Shady Hills", "shady-hills"),
+            # Dade City, San Antonio -> dadecityfencing.com
         ],
         copy=dict(
             hero_lead="Fence installation for Brooksville's acreage, hills, and neighborhoods — privacy, farm, pool, and security fencing in vinyl, wood, aluminum, chain link, and steel, installed and backed by the 76 FENCE Tampa team.",
@@ -458,5 +458,33 @@ SITES = {
         ),
         towns=valrico.TOWNS,
         copy=valrico.COPY,
+    ),
+
+    # ------------------------------------------------------------------ zephyrhillsfencing.com (FL40/FL42)
+    "zephyrhillsfencing.com": dict(
+        out_dir=REPOS / "zephyrhillsfencingcom",
+        content="zephyrhills",
+        site=dict(
+            name="Zephyrhills Fencing", full_brand="76 FENCE Tampa", brand_sub="Zephyrhills &amp; East Pasco",
+            phone="813-669-4555", phone_tel="+18136694555", city="Zephyrhills", region="East Pasco",
+            domain="zephyrhillsfencing.com",
+            map_embed="https://www.google.com/maps?q=Zephyrhills,+FL&output=embed",
+        ),
+        towns=zephyrhills.TOWNS,
+        copy=zephyrhills.COPY,
+    ),
+
+    # ------------------------------------------------------------------ dadecityfencing.com (FL40/FL42)
+    "dadecityfencing.com": dict(
+        out_dir=REPOS / "dadecityfencingcom",
+        content="dadecity",
+        site=dict(
+            name="Dade City Fencing", full_brand="76 FENCE Tampa", brand_sub="Dade City &amp; San Antonio",
+            phone="813-669-4555", phone_tel="+18136694555", city="Dade City", region="East Pasco",
+            domain="dadecityfencing.com",
+            map_embed="https://www.google.com/maps?q=Dade+City,+FL&output=embed",
+        ),
+        towns=dadecity.TOWNS,
+        copy=dadecity.COPY,
     ),
 }
