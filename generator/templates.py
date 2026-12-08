@@ -224,7 +224,7 @@ def business_schema():
         "@context": "https://schema.org",
         "@type": "HomeAndConstructionBusiness",
         "@id": f"https://{SITE['domain']}/#business",
-        "name": SITE["full_brand"],
+        "name": "76 FENCE Tampa",  # the official business name, on every site
         "alternateName": SITE["name"],
         "url": f"https://{SITE['domain']}/",
         "telephone": SITE["phone_tel"],
@@ -234,14 +234,140 @@ def business_schema():
         "address": {"@type": "PostalAddress", **off, "addressRegion": "FL", "addressCountry": "US"},
         "areaServed": [{"@type": "Place", "name": f"{t[0]}, FL"} for t in TOWNS],
         "hasMap": gbp,
-        "sameAs": [gbp, SITE["fb"], SITE["ig"]],
+        "sameAs": [gbp, "https://76fence.com/tampa", SITE["fb"], SITE["ig"]],
     }
     js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     return f'<script type="application/ld+json">{js}</script>\n'
 
 
+# ---------------------------------------------------------------- SEARCH METADATA
+# Pages that describe a service we sell; they get Service structured data.
+SERVICE_SLUGS = {
+    "vinyl-fence", "wood-fence", "aluminum-fence", "chain-link-fence", "composite-fence",
+    "steel-wrought-iron-fence", "privacy-fence", "semi-privacy-fence", "horizontal-fence",
+    "picket-fence", "split-rail-fence", "industrial-fencing", "security-fencing", "hoa-fencing",
+    "dumpster-enclosures", "commercial-fencing", "fence-repair", "fence-staining",
+    "artificial-grass", "retaining-walls", "pool-fence", "fence-gates", "driveway-gates",
+    "dog-fence", "puppy-picket-fence", "fence-replacement", "hurricane-fence-repair",
+    "horse-pasture-fence",
+}
+_PHOTO = re.compile(r'<img[^>]*src="/?(assets/images/(?:pages|materials|jobs|gallery)/[^"]+\.(?:webp|jpe?g|png))"[^>]*?(?:alt="([^"]*)")?[^>]*>')
+_CRUMBS = re.compile(r'<div class="breadcrumbs">(.*?)</div>', re.S)
+
+
+def _plain(s):
+    return re.sub(r"<[^>]+>", "", s).replace("&amp;", "&").replace("&rsquo;", "'").replace("&mdash;", "—").strip()
+
+
+def tune_title(title):
+    """Keep titles near Google's ~60-character display: drop the trailing brand first,
+    then a trailing '| site name' segment, as long as a meaningful title is left."""
+    brand = SITE["full_brand"]
+    for sep in (" — ", " | ", " - "):
+        if len(_plain(title)) > 60 and title.endswith(sep + brand):
+            title = title[: -len(sep + brand)]
+    if len(_plain(title)) > 60 and " | " in title:
+        head = title.rpartition(" | ")[0]
+        if len(_plain(head)) >= 25:
+            title = head
+    return title
+
+
+def tune_description(desc, noindex=False):
+    """Aim for 110-160 characters: pad short ones with a useful line, trim long ones
+    at a sentence or word boundary."""
+    if noindex:
+        return desc
+    plain_len = len(_plain(desc))
+    if plain_len < 110:
+        for extra in (f" Written quotes, HOA paperwork and permits handled. Call {SITE['phone']}.",
+                      f" Licensed in {SITE['licensed_in']} and fully insured.",
+                      f" Call {SITE['phone']} for a written quote."):
+            if plain_len + len(extra) <= 160:
+                return desc.rstrip() + extra
+        return desc
+    if plain_len <= 160:
+        return desc
+    # Too long: keep whole sentences while they fit.
+    sentences = re.split(r"(?<=[.!?])\s+", desc)
+    out = ""
+    for sent in sentences:
+        cand = (out + " " + sent).strip()
+        if len(_plain(cand)) > 160:
+            break
+        out = cand
+    if len(_plain(out)) >= 70:
+        return out
+    cut = desc[:157]
+    # Prefer ending at a comma or colon so the cut falls between phrases.
+    for sep in (", ", ": ", " — ", " "):
+        if sep in cut[60:]:
+            cut = cut[: cut.rindex(sep)]
+            break
+    for word in (" and", " or", " the", " a", " with", " for", " in", " to"):
+        if cut.endswith(word):
+            cut = cut[: -len(word)]
+    return cut.rstrip(",;:—- ") + "…"
+
+
+def social_and_schema(title, description, path, content, canonical, noindex):
+    """Open Graph / Twitter tags with the page's own photo, plus BreadcrumbList and
+    Service JSON-LD where they apply."""
+    import json
+    base = f"https://{SITE['domain']}"
+    m = _PHOTO.search(content)
+    img = f"{base}/{m.group(1)}" if m else f"{base}/assets/images/logo.png"
+    img_alt = (m.group(2) if m and m.group(2) else SITE["full_brand"])
+    tags = [
+        f'<meta property="og:url" content="{canonical}">',
+        f'<meta property="og:site_name" content="{SITE["name"]}">',
+        '<meta property="og:locale" content="en_US">',
+        f'<meta property="og:image" content="{img}">',
+        f'<meta property="og:image:alt" content="{img_alt}">',
+        f'<meta name="twitter:card" content="{"summary_large_image" if m else "summary"}">',
+        f'<meta name="twitter:title" content="{title}">',
+        f'<meta name="twitter:description" content="{description}">',
+        f'<meta name="twitter:image" content="{img}">',
+    ]
+    if noindex:
+        return "\n".join(tags) + "\n"
+    blocks = []
+    cm = _CRUMBS.search(content)
+    if cm:
+        items = []
+        for i, part in enumerate(re.split(r"\s*&rsaquo;\s*", cm.group(1))):
+            href = re.search(r'href="([^"]+)"', part)
+            item = {"@type": "ListItem", "position": i + 1, "name": _plain(part)}
+            if href:
+                h = href.group(1)
+                item["item"] = base + (pretty_url(h) if h.endswith(".html") else h)
+            else:
+                item["item"] = canonical
+            items.append(item)
+        blocks.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
+    slug = path[:-5] if path.endswith(".html") else path
+    if slug in SERVICE_SLUGS:
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", content, re.S)
+        blocks.append({
+            "@context": "https://schema.org", "@type": "Service",
+            "name": _plain(h1.group(1)) if h1 else _plain(title),
+            "description": _plain(description),
+            "url": canonical,
+            "image": img,
+            "provider": {"@id": f"{base}/#business", "@type": "HomeAndConstructionBusiness",
+                         "name": "76 FENCE Tampa", "url": f"{base}/", "telephone": SITE["phone_tel"]},
+            "areaServed": [{"@type": "Place", "name": f"{t[0]}, FL"} for t in TOWNS],
+        })
+    for b in blocks:
+        js = json.dumps(b, ensure_ascii=False).replace("</", "<\\/")
+        tags.append(f'<script type="application/ld+json">{js}</script>')
+    return "\n".join(tags) + "\n"
+
+
 def page(title, description, path, content, canonical=None, noindex=False):
     canonical = canonical or f"https://{SITE['domain']}{pretty_url(path)}"
+    title = tune_title(title)
+    description = tune_description(description, noindex)
     head_meta = ('<meta name="robots" content="noindex">' if noindex
                  else f'<link rel="canonical" href="{canonical}">')
     return f'''<!doctype html>
@@ -256,9 +382,8 @@ def page(title, description, path, content, canonical=None, noindex=False):
 <link rel="apple-touch-icon" href="assets/images/logo.png">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
-<meta property="og:image" content="https://{SITE['domain']}/assets/images/logo.png">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+{social_and_schema(title, description, path, content, canonical, noindex)}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="{THEME.get('fonts_href', DEFAULT_FONTS)}" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 {business_schema() if path in ("index.html", "contact-us.html") else ""}{theme_style()}</head>

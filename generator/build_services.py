@@ -129,7 +129,7 @@ def build_materials():
     hub_intro_html = f'<div class="hub-intro">{"".join(f"<p>{p_}</p>" for p_ in hub_intro)}</div>' if hub_intro else ""
     content += f'<section class="section"><div class="container">{hub_intro_html}<div class="grid grid-3">{tiles}</div></div></section>{cta_banner()}'
     write("fence-materials.html", page(f"Fence Materials | {SITE['full_brand']}",
-        f"Compare vinyl, wood, aluminum, chain link, composite, and steel fence materials installed by {SITE['full_brand']}.",
+        f"Compare vinyl, wood, aluminum, chain link, composite, and steel fence materials installed by {SITE['full_brand']} in {SITE['city']}, FL.",
         "fence-materials.html", content))
 
     # Individual material pages
@@ -199,7 +199,7 @@ def build_styles():
         [("Home", "index.html"), ("Fence Styles", None)])
     content += f'<section class="section"><div class="container"><div class="grid grid-3">{tiles}</div></div></section>{cta_banner()}'
     write("fence-styles.html", page(f"Fence Styles | {SITE['full_brand']}",
-        f"Privacy, semi-privacy, horizontal, picket, and split rail fence styles installed by {SITE['full_brand']}.",
+        f"Privacy, semi-privacy, horizontal, picket, and split rail fence styles installed by {SITE['full_brand']} in {SITE['city']}, FL.",
         "fence-styles.html", content))
 
     style_kind = {

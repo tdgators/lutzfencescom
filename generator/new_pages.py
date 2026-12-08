@@ -46,7 +46,7 @@ BASE = {
         name="Pool Fence Inspection Guide", kicker="Fence Guides", photo="pool-inspection.webp",
         photo_alt="Black aluminum fence along a calm pond at sunrise",
         meta_title="Florida Pool Fence Inspection: What the Inspector Checks | {brand}",
-        meta="What a Florida pool barrier inspection looks at: height, gaps, self-closing gates, latch location, climbing aids and house doors. A checklist from {brand}.",
+        meta="What a {city} pool barrier inspection looks at: height, gaps, self-closing gates, latch location, climbing aids and house doors. A checklist from {brand}.",
         glance=["Based on Florida Statutes 515.27 and 515.29", "A walk-through you can do yourself", "The gate is the most common failure",
                 "Remove climbing aids before inspection day", "Local codes can add requirements"],
         sections=[
@@ -214,7 +214,7 @@ BASE = {
         name="Storm & Hurricane Fence Repair", kicker="Services", photo="hurricane-fence-repair.webp",
         photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
         meta_title="Storm & Hurricane Fence Repair in {city}, FL | {brand}",
-        meta="Fence damaged in a storm or hurricane? What to do first, how to document it for insurance, and when to repair or replace. {brand} serves {city}, FL.",
+        meta="{city} fence damaged in a storm or hurricane? What to do first, how to document it for insurance, and when to repair or replace it.",
         glance=["Safety first: check for downed lines", "Photograph everything before cleanup", "Secure pool barriers right away",
                 "Repair or replace, honestly assessed", "Upgrades that ride out the next storm"],
         sections=[

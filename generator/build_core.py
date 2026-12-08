@@ -503,7 +503,7 @@ def build_faq():
 {cta_banner(T("faq.cta_title", "Still Have Questions?"), T("faq.cta_sub", "Give us a call and we'll walk you through it."))}
 '''
     write("faq.html", page(f"FAQ | {SITE['full_brand']}",
-        f"Answers to common questions about fence installation, pricing, permits, and materials from {SITE['full_brand']}.",
+        f"Answers to common questions about fence installation, pricing, permits, and materials in {SITE['city']}, FL from {SITE['full_brand']}.",
         "faq.html", content))
 
 
@@ -678,7 +678,7 @@ def build_warranty():
 {cta_banner("Get a Fence That's Built to Last", f"Every installation comes with our {W['short']}. Get your free estimate today.")}
 '''
     write("warranty.html", page(f"{W['name']} | {W['issuer']}",
-        f"Every fence installed by {SITE['full_brand']} is backed by the {W['issuer']} {W['name']}. See what's covered, what's not, and how to request warranty service.",
+        f"Every {SITE['city']} fence installed by {SITE['full_brand']} is backed by the {W['issuer']} {W['name']}. See what's covered, what's not, and how to request warranty service.",
         "warranty.html", content))
 
 
@@ -741,7 +741,7 @@ def build_financing():
 {cta_banner(T("financing.cta_title", "Ask About Wisetack Financing With Your Estimate"), T("financing.cta_sub", "Request a free estimate and let us know you'd like to pay over time."))}
 '''
     write("financing.html", page(T("financing.meta_title", f"Fence Financing with Wisetack | {SITE['full_brand']}"),
-        T("financing.meta", f"Finance your new fence with Wisetack: projects from $500 to $25,000, plans up to 24 months, 0% APR options for qualified customers. Subject to credit approval."),
+        T("financing.meta", f"Finance your new {SITE['city']} fence with Wisetack: projects from $500 to $25,000, plans up to 24 months, 0% APR options for qualified customers. Subject to credit approval."),
         "financing.html", content))
 
 
@@ -781,7 +781,7 @@ def build_care():
 {cta_banner(T("care.cta_title", "Need a Repair Instead?"), T("care.cta_sub", "We fix posts, gates, and storm damage on most fence types — even if we didn't build it."))}
 '''
     write("fence-care.html", page(T("care.meta_title", f"Fence Care & Easy Fixes | {SITE['full_brand']}"),
-        T("care.meta", f"How to clean and maintain vinyl, aluminum, wood, and chain link fences, fix a sagging gate or misaligned latch, and when to call {SITE['full_brand']}."),
+        T("care.meta", f"{SITE['city']} fence care: how to clean vinyl, aluminum, wood and chain link, fix a sagging gate or a latch that won't catch, and when to call us."),
         "fence-care.html", content))
 
 
