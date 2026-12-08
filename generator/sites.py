@@ -8,7 +8,7 @@ sites aren't near-duplicates), and run: python3 build_all.py --site <domain>
 Town-page wording can use {town}, {state}, {state_full}, {brand}, {region} placeholders."""
 from pathlib import Path
 
-from content import wesleychapel, springhill, brandon, valrico, zephyrhills, dadecity  # newer sites keep towns + copy beside their wording
+from content import wesleychapel, springhill, brandon, valrico, zephyrhills, dadecity, plantcity, riverview  # newer sites keep towns + copy beside their wording
 
 REPOS = Path(__file__).resolve().parent.parent.parent  # ~/Repos
 
@@ -486,5 +486,39 @@ SITES = {
         ),
         towns=dadecity.TOWNS,
         copy=dadecity.COPY,
+    ),
+
+    # ------------------------------------------------------------------ plantcityfences.com
+    "plantcityfences.com": dict(
+        out_dir=REPOS / "plantcityfencescom",
+        content="plantcity",
+        site=dict(
+            name="Plant City Fences", full_brand="76 FENCE Tampa", brand_sub="Plant City &amp; East Hillsborough",
+            phone="813-669-4555", phone_tel="+18136694555", city="Plant City", region="East Hillsborough",
+            domain="plantcityfences.com",
+            google="https://www.google.com/maps/place/?q=place_id:ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_review="https://search.google.com/local/writereview?placeid=ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_office="Tampa",
+            map_embed="https://www.google.com/maps?q=Plant+City,+FL&output=embed",
+        ),
+        towns=plantcity.TOWNS,
+        copy=plantcity.COPY,
+    ),
+
+    # ------------------------------------------------------------------ riverviewfences.com
+    "riverviewfences.com": dict(
+        out_dir=REPOS / "riverviewfencescom",
+        content="riverview",
+        site=dict(
+            name="Riverview Fences", full_brand="76 FENCE Tampa", brand_sub="Riverview &amp; South Hillsborough",
+            phone="813-669-4555", phone_tel="+18136694555", city="Riverview", region="South Hillsborough",
+            domain="riverviewfences.com",
+            google="https://www.google.com/maps/place/?q=place_id:ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_review="https://search.google.com/local/writereview?placeid=ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_office="Tampa",
+            map_embed="https://www.google.com/maps?q=Riverview,+FL&output=embed",
+        ),
+        towns=riverview.TOWNS,
+        copy=riverview.COPY,
     ),
 }
