@@ -9,6 +9,13 @@ from templates import cta_banner, page, page_hero
 from content.new_local import LOCAL
 from content.new_variants import VARIANTS
 from content import puppy_picket
+from sites import SITES
+import importlib
+
+for _cfg in SITES.values():  # newer sites keep their new-page copy in their own content module
+    _m = importlib.import_module(f"content.{_cfg['content']}")
+    LOCAL.setdefault(_cfg["content"], {}).update(getattr(_m, "NEW_LOCAL", {}))
+    VARIANTS.setdefault(_cfg["content"], {}).update(getattr(_m, "NEW_VARIANTS", {}))
 
 for _site, _copy in puppy_picket.LOCAL.items():  # per-site copy for the puppy picket page
     LOCAL[_site]["puppy-picket-fence"] = _copy

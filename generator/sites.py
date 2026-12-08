@@ -8,6 +8,8 @@ sites aren't near-duplicates), and run: python3 build_all.py --site <domain>
 Town-page wording can use {town}, {state}, {state_full}, {brand}, {region} placeholders."""
 from pathlib import Path
 
+from content import wesleychapel, springhill  # newer sites keep towns + copy beside their wording
+
 REPOS = Path(__file__).resolve().parent.parent.parent  # ~/Repos
 
 # Shared by every site: 76 FENCE Tampa is the registered DBA; Lutz and Tampa are its two lines.
@@ -117,7 +119,7 @@ SITES = {
             map_embed="https://www.google.com/maps?q=Brooksville,+FL&output=embed",
         ),
         towns=[
-            ("Brooksville", "brooksville"), ("Spring Hill", "spring-hill"), ("Weeki Wachee", "weeki-wachee"),
+            ("Brooksville", "brooksville"), ("Weeki Wachee", "weeki-wachee"),  # Spring Hill -> springhillfences.com
             ("Ridge Manor", "ridge-manor"), ("Nobleton", "nobleton"), ("Masaryktown", "masaryktown"),
             ("Hernando Beach", "hernando-beach"), ("Dade City", "dade-city"), ("San Antonio", "san-antonio"),
             ("Shady Hills", "shady-hills"),
@@ -394,5 +396,33 @@ SITES = {
                 "Many {town} neighborhoods have an HOA with fence standards. We'll help you gather what the review committee needs before we schedule the install.",
             ],
         ),
+    ),
+
+    # ------------------------------------------------------------------ wesleychapelfencing.com (FL42)
+    "wesleychapelfencing.com": dict(
+        out_dir=REPOS / "wesleychapelfencingcom",
+        content="wesleychapel",
+        site=dict(
+            name="Wesley Chapel Fencing", full_brand="76 FENCE Tampa", brand_sub="Wesley Chapel &amp; Wiregrass",
+            phone="813-669-4555", phone_tel="+18136694555", city="Wesley Chapel", region="Pasco County",
+            domain="wesleychapelfencing.com",
+            map_embed="https://www.google.com/maps?q=Wesley+Chapel,+FL&output=embed",
+        ),
+        towns=wesleychapel.TOWNS,
+        copy=wesleychapel.COPY,
+    ),
+
+    # ------------------------------------------------------------------ springhillfences.com (FL42)
+    "springhillfences.com": dict(
+        out_dir=REPOS / "springhillfencescom",
+        content="springhill",
+        site=dict(
+            name="Spring Hill Fences", full_brand="76 FENCE Tampa", brand_sub="Spring Hill &amp; West Hernando",
+            phone="813-669-4555", phone_tel="+18136694555", city="Spring Hill", region="Hernando County",
+            domain="springhillfences.com",
+            map_embed="https://www.google.com/maps?q=Spring+Hill,+FL&output=embed",
+        ),
+        towns=springhill.TOWNS,
+        copy=springhill.COPY,
     ),
 }
