@@ -58,6 +58,85 @@ R_PICKET = ("Picket Fence", "picket-fence.html", "The classic front-yard fence."
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/fix-sagging-gate": dict(
+        kicker="Fence Guides", photo="fence-gates.webp",
+        photo_alt="Wood fence and gate along a Florida backyard",
+        blurb="Why gates drag and won't latch, and when a fix beats a new gate.",
+        sites={
+            "carrollwood": dict(
+                name="Why Your Gate Sags, and How to Fix It",
+                tagline="A gate that drags on the ground is telling you something. Here's how to read it.",
+                meta_title="Fixing a Sagging Fence Gate in Carrollwood | {brand}",
+                meta="Why fence gates in Carrollwood sag, drag and stop latching: loose hinges, a leaning hinge post, a racked frame or a gate that's too wide, plus which fixes work and when to rebuild.",
+                intro=["Many Carrollwood homes have had their fences for a long time, and the gate is usually the first part to give up. It starts scraping the ground, the latch stops lining up, and you end up lifting it every time you open it. A sagging gate almost always has one of four causes, and each has its own fix."],
+                glance=["Find which corner dropped", "Loose hinges are the easy fix", "A leaning post moves the whole gate", "Wood frames rack without a brace", "Wide openings need two gates"],
+                sections=[
+                    ("First, find out what moved", [
+                        "Close the gate and look at the gap around it. If the latch side has dropped but the gate is still square, the problem is usually at the hinges or the post. If the gate itself has gone out of square, with the corners no longer at right angles, the frame has racked.",
+                        "Put a level on the hinge post too. If it leans toward the opening, no amount of work on the gate will hold for long.",
+                    ]),
+                    ("Loose or worn hinges", [
+                        "Screws work loose as wood dries and swells, and the gate slowly drops. Tightening them helps for a while. Replacing short screws with longer, heavier ones, or through-bolting the hinges, usually holds much better. If a hinge is bent or rusted, replace it with a heavier one sized for the gate.",
+                    ]),
+                    ("A leaning hinge post", [
+                        "The hinge post carries the gate's whole weight, and it gets pulled every time the gate swings. In older fences, that post may be set too shallow or have rotted at the ground. When it leans, the gate leans with it. The fix is to reset or replace the post with a deeper footing, and gate posts are often heavier than the rest of the fence for this reason.",
+                    ]),
+                    ("A wood frame that has racked", [
+                        "A wood gate needs a diagonal brace to stay square. It should run from the bottom corner on the hinge side up to the top corner on the latch side, so it pushes the latch side up. A brace put in the other way round does little. An anti-sag kit, a cable and turnbuckle running the opposite diagonal, can pull a racked gate back into shape.",
+                        "If the boards are rotting or the frame keeps racking after it's been braced, a new gate built on a metal frame is usually the better repair.",
+                    ]),
+                    ("A gate that's simply too wide", [
+                        "One wide wood gate puts a lot of leverage on a single post. For a mower, a trailer or a boat, two gates that meet in the middle are easier to keep level, with a drop rod into the ground to hold one side closed. Aluminum and vinyl gates are lighter and tend to stay square longer at the same width.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can a sagging gate be fixed, or do I need a new one?", "Many can be fixed by tightening or upgrading hinges, adding a brace, or resetting the post. If the frame is rotting, a new gate is usually the better choice."),
+                    ("Why does my gate latch in winter but not in summer?", "Wood swells and shrinks with humidity, and posts can shift a little in wet soil. A gate set with a little more clearance, and posts set firmly, helps."),
+                    ("Do you repair gates on fences you didn't build?", "Yes. We look at the gate, the hinges and the post and tell you what will actually hold."),
+                ],
+                related=[R_REPAIR, R_GATES, R_CARE],
+            ),
+        },
+    ),
+    "fence-guides/vinyl-fence-hurricane-season": dict(
+        kicker="Fence Guides", photo="hurricane-fence-repair.webp",
+        photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
+        blurb="How vinyl fences handle storm winds in Westchase, and how to get yours ready.",
+        sites={
+            "westchase": dict(
+                name="Vinyl Fences and Hurricane Season in Westchase",
+                tagline="Vinyl handles Florida weather well. In a storm, how it was built matters most.",
+                meta_title="Vinyl Fences and Hurricane Winds in Westchase | {brand}",
+                meta="How vinyl privacy fences in Westchase hold up in storm winds: posts, footings and reinforcement, solid versus semi-privacy panels, getting ready before a storm, and what to check afterward.",
+                intro=["White vinyl privacy fences are everywhere in Westchase, and for good reason: they don't rot, they don't need stain, and they stay clean with a rinse. When a tropical storm or hurricane comes through, though, a solid six-foot fence takes a lot of wind. Whether it rides it out depends far more on how it was built than on the vinyl itself."],
+                glance=["Solid panels catch the most wind", "Posts and footings do the real work", "Reinforced posts at gates and corners", "Latch gates and clear the yard before a storm", "Check posts and rails afterward"],
+                sections=[
+                    ("Why a solid fence takes so much wind", [
+                        "A solid privacy panel works like a sail. Wind can't pass through it, so the force pushes the whole section and loads every post along the line. Fences on open edges, like those backing onto a pond, a preserve or a wide street, take more of it than fences tucked between houses.",
+                        "If you want privacy on a very open lot, a semi-privacy style with small gaps lets some wind through while still screening the yard.",
+                    ]),
+                    ("What makes a vinyl fence hold", [
+                        "The posts and their footings carry the load. Posts set deep enough in concrete, and spaced the way the panel system calls for, matter more than anything else. Gate posts and end posts often get a metal insert or are filled with concrete, because they carry extra strain.",
+                        "Rails should be locked into the posts the way the system is designed. In very strong winds, some vinyl panels can come out of their rails instead of the posts breaking, and those can often be put back in. A post that snaps or pulls out of the ground is a bigger repair.",
+                    ]),
+                    ("Before a storm", [
+                        "Latch every gate and add a second latch or a tie if a gate tends to blow open. Move grills, planters, trash cans and anything else that could be thrown against the fence. Trim dead branches that hang over it if you have time.",
+                        "If a section is already loose or leaning, get it looked at before storm season. A weak spot is where a fence usually starts to fail.",
+                    ]),
+                    ("After a storm", [
+                        "Walk the fence once it's safe to go outside. Stay well away from any fence touching a downed power line, and call the utility. Look for posts that lean, rails that have pulled out, cracked caps and gates that no longer latch. Take photos before you move anything in case you need them for insurance.",
+                        "Our <a href=\"hurricane-fence-repair.html\">storm fence repair page</a> explains how we handle damaged sections after a storm.",
+                    ]),
+                ],
+                faqs=[
+                    ("Will a vinyl fence survive a hurricane?", "No fence is storm-proof, but a vinyl fence with well-set, properly reinforced posts handles strong winds far better than one built to the minimum."),
+                    ("Should I take my fence panels down before a storm?", "Usually not. Latch the gates, clear loose items and fix any weak sections ahead of time."),
+                    ("Is semi-privacy vinyl better in wind?", "It lets some wind pass through, which reduces the load on the posts. It's worth considering on open lots."),
+                ],
+                related=[R_VINYL, R_REPAIR, R_REPLACE],
+            ),
+        },
+    ),
     "fence-guides/new-construction-home-fence": dict(
         kicker="Fence Guides", photo="pool-fence.webp",
         photo_alt="Black aluminum pool fence around a lit backyard pool at dusk",
