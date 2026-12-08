@@ -8,7 +8,7 @@ sites aren't near-duplicates), and run: python3 build_all.py --site <domain>
 Town-page wording can use {town}, {state}, {state_full}, {brand}, {region} placeholders."""
 from pathlib import Path
 
-from content import wesleychapel, springhill, brandon, valrico, zephyrhills, dadecity, plantcity, riverview  # newer sites keep towns + copy beside their wording
+from content import wesleychapel, springhill, brandon, valrico, zephyrhills, dadecity, plantcity, riverview, fishhawk, templeterrace  # newer sites keep towns + copy beside their wording
 
 REPOS = Path(__file__).resolve().parent.parent.parent  # ~/Repos
 
@@ -187,7 +187,7 @@ SITES = {
         ),
         towns=[
             ("New Tampa", "new-tampa"), ("Tampa Palms", "tampa-palms"), ("Hunter's Green", "hunters-green"),
-            ("Cross Creek", "cross-creek"), ("K-Bar Ranch", "k-bar-ranch"), ("Temple Terrace", "temple-terrace"),
+            ("Cross Creek", "cross-creek"), ("K-Bar Ranch", "k-bar-ranch"),  # Temple Terrace -> templeterracefence.com
             ("Lutz", "lutz"),  # Carrollwood moved to carrollwoodfence.com (one site per town)
         ],
         copy=dict(
@@ -520,5 +520,39 @@ SITES = {
         ),
         towns=riverview.TOWNS,
         copy=riverview.COPY,
+    ),
+
+    # ------------------------------------------------------------------ fishhawkfencing.com
+    "fishhawkfencing.com": dict(
+        out_dir=REPOS / "fishhawkfencingcom",
+        content="fishhawk",
+        site=dict(
+            name="FishHawk Fencing", full_brand="76 FENCE Tampa", brand_sub="FishHawk Ranch &amp; Lithia",
+            phone="813-669-4555", phone_tel="+18136694555", city="FishHawk", region="Southeast Hillsborough",
+            domain="fishhawkfencing.com",
+            google="https://www.google.com/maps/place/?q=place_id:ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_review="https://search.google.com/local/writereview?placeid=ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_office="Tampa",
+            map_embed="https://www.google.com/maps?q=FishHawk+Ranch,+Lithia,+FL&output=embed",
+        ),
+        towns=fishhawk.TOWNS,
+        copy=fishhawk.COPY,
+    ),
+
+    # ------------------------------------------------------------------ templeterracefence.com
+    "templeterracefence.com": dict(
+        out_dir=REPOS / "templeterracefencecom",
+        content="templeterrace",
+        site=dict(
+            name="Temple Terrace Fence", full_brand="76 FENCE Tampa", brand_sub="Temple Terrace &amp; Thonotosassa",
+            phone="813-669-4555", phone_tel="+18136694555", city="Temple Terrace", region="Northeast Hillsborough",
+            domain="templeterracefence.com",
+            google="https://www.google.com/maps/place/?q=place_id:ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_review="https://search.google.com/local/writereview?placeid=ChIJuzwBA_LBwogRkPxdIZWDIZw",
+            google_office="Tampa",
+            map_embed="https://www.google.com/maps?q=Temple+Terrace,+FL&output=embed",
+        ),
+        towns=templeterrace.TOWNS,
+        copy=templeterrace.COPY,
     ),
 }
