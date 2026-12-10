@@ -193,11 +193,25 @@ REMOVED_PAGES = {
     "deck-railing": "/fence-materials/",  # wood/composite/aluminum railing to match the fence
 }
 
+# Per-site removals: town pages a site dropped when the town got its own site. They forward to
+# the same town page on the new site (a full https:// URL), so the old address keeps its visitors.
+SITE_REMOVED_PAGES = {
+    "brooksvillefence.com": {
+        "fence-company-spring-hill-fl": "https://springhillfences.com/fence-company-spring-hill-fl/",
+        "fence-company-dade-city-fl": "https://dadecityfencing.com/fence-company-dade-city-fl/",
+        "fence-company-san-antonio-fl": "https://dadecityfencing.com/fence-company-san-antonio-fl/",
+    },
+    "northtampafencing.com": {
+        "fence-company-carrollwood-fl": "https://carrollwoodfence.com/fence-company-carrollwood-fl/",
+        "fence-company-temple-terrace-fl": "https://templeterracefence.com/fence-company-temple-terrace-fl/",
+    },
+}
+
 
 def redirect_stub(url):
     """Tiny page that forwards to `url` (GitHub Pages has no server-side redirects).
     noindex + canonical tell search engines to index the target instead."""
-    full = f"https://{SITE['domain']}{url}"
+    full = url if url.startswith("https://") else f"https://{SITE['domain']}{url}"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Redirecting&hellip;</title>
@@ -215,8 +229,9 @@ def write_legacy_redirects(out_root):
     Call after every page is written. Returns the number of stubs."""
     out_root = Path(out_root)
     stubs = {url.strip("/") + ".html": url for url in WRITTEN_PAGES if url != "/"}
-    for slug, url in REMOVED_PAGES.items():
-        if url not in WRITTEN_PAGES:
+    removed = {**REMOVED_PAGES, **SITE_REMOVED_PAGES.get(SITE["domain"], {})}
+    for slug, url in removed.items():
+        if not url.startswith("https://") and url not in WRITTEN_PAGES:
             raise SystemExit(f"REMOVED_PAGES: {slug} -> {url}, but {url} isn't built on {SITE['domain']}")
         if f"/{slug}/" in WRITTEN_PAGES:
             raise SystemExit(f"REMOVED_PAGES: /{slug}/ is a current page on {SITE['domain']}; drop it from REMOVED_PAGES")
