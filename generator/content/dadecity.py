@@ -243,7 +243,7 @@ CONTENT = {
             "cards": [
                 ("Length of the Line", "Pasture and boundary runs can be long, and wire is priced very differently from privacy panels. Total footage and the mix both matter."),
                 ("Corners, Braces &amp; Gates", "Each corner and gate on a livestock fence needs bracing and heavier posts, so a line with many turns costs more than a straight one."),
-                ("Clearing the Route", "We can remove an old fence and small amounts of brush. A line with heavy brush, trees or roots needs a professional clearing company before we start, and we'll tell you at the estimate."),
+                ("Clearing the Route", "We can remove an old fence and some brush, and the quote lists it separately. Heavy brush, trees or roots may need a professional clearing company before we start, and we'll tell you at the estimate."),
             ],
         },
         "pricing": {
@@ -369,7 +369,7 @@ CONTENT = {
         "factors": [
             ("Residential vs. Livestock Footage", "Privacy panels and wire fence differ widely per foot, so how your project divides between them shapes the total."),
             ("Bracing &amp; Gate Posts", "Every corner, end and gate on a livestock fence needs a brace assembly or a heavier post."),
-            ("Site Preparation", "Old fence and wire to remove adds labor, shown as its own line item. Heavy overgrowth needs a professional clearing company before we start."),
+            ("Site Preparation", "Old fence, wire or brush for us to remove adds labor, shown as its own line item. Heavy overgrowth may need a professional clearing company before we start."),
         ],
         "cta_title": "Get a Figure for Your Place",
         "cta_sub": "We'll visit, look over the property and send a written quote broken out by section.",

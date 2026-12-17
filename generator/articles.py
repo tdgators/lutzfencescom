@@ -628,7 +628,7 @@ ARTICLES = {
                     ]),
                     ("Find the real property lines", [
                         "On larger lots, the property line isn't always where the old fence or the tree line sits. Look for the corner markers from your survey, and if they can't be found, have a surveyor re-stake them before a long fence goes in. It's much cheaper than moving a fence later.",
-                        "Brush and small trees along the line usually need clearing before posts go in. We can remove small amounts of brush, but anything more needs a professional clearing company. We'll tell you what the fence line needs during the property walk.",
+                        "Brush and small trees along the line usually need clearing before posts go in. We can remove some of it, and any charge for that is on your quote. Heavy clearing may need a professional clearing company. We'll tell you what the fence line needs during the property walk.",
                     ]),
                     ("Build it in phases if you need to", [
                         "You don't have to build everything at once. A common approach is to do the pool barrier and the yard first, then the pasture or back line later. Laying out the full plan now means the first phase leaves the right gate openings and corner posts for the next.",
