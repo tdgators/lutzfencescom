@@ -132,7 +132,7 @@ LOCAL = {
             tagline="Fence replacement for New Tampa, Tampa Palms and Temple Terrace.",
             intro=["Your original fence comes down and leaves the property with our crew, and a new one goes up that matches what your HOA approves today. Many North Tampa neighborhoods were built in the '90s and 2000s, and those first fences are now leaning, faded or cracked."],
             local=("Replacing in an HOA community", [
-                "HOA standards often change over time, so the fence that was approved twenty years ago may not be what's approved now. We check the current guidelines, prepare the application and handle the permit, then swap the fence in a day or two.",
+                "HOA standards often change over time, so the fence that was approved twenty years ago may not be what's approved now. We check the current guidelines and draw the fence diagram for your application and any permit, then swap the fence in a day or two.",
             ])),
         "hurricane-fence-repair": dict(
             tagline="Storm and hurricane fence repair across North Tampa.",
@@ -222,13 +222,13 @@ LOCAL = {
             ])),
         "fence-replacement": dict(
             tagline="Fence replacement for Westchase, Citrus Park and Town 'n' Country.",
-            intro=["The existing fence is removed and hauled off, and a new design goes in that meets your association's current standards, with the HOA application and permit handled first. Many Westchase fences date back to when the neighborhoods were built and are showing their age."],
+            intro=["The existing fence is removed and hauled off, and a new design goes in that meets your association's current standards, after you have your HOA approval and any permit. Many Westchase fences date back to when the neighborhoods were built and are showing their age."],
             local=("Replacing to today's standard", [
                 "Community fence standards can change over the years, so a straight replacement may not match what's approved now. We confirm current guidelines before you order, so your new fence passes review the first time.",
             ])),
         "hurricane-fence-repair": dict(
             tagline="Storm and hurricane fence repair for Westchase and northwest Tampa.",
-            intro=["Westchase sits close enough to the Gulf that tropical storms bring real wind. When fences come down, we repair or replace them and help you get the paperwork your HOA and insurer need."],
+            intro=["Westchase sits close enough to the Gulf that tropical storms bring real wind. When fences come down, we repair or replace them and give you the drawings and details your HOA and insurer ask for."],
             local=("HOA rules still apply after a storm", [
                 "Even storm repairs usually need to match the approved style and color. We match your existing fence where possible, and if replacement is needed, we help you through the review so the new fence is approved.",
             ])),

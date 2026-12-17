@@ -24,7 +24,7 @@ LOCAL = {
         tagline="Puppy picket aluminum for New Tampa and North Tampa yards.",
         intro=["In neighborhoods built around ponds and preserves, plenty of homeowners want an open fence. Puppy picket aluminum keeps that open look, with extra pickets near the ground so small dogs stay on your side of it."],
         local=("Ponds, preserves and HOA rules", [
-            "Many North Tampa communities favor or require open aluminum fencing along ponds and preserves. Puppy picket panels usually fit within those guidelines because they look like the same fence, just with more pickets down low. We'll confirm with your HOA before we order anything.",
+            "Many North Tampa communities favor or require open aluminum fencing along ponds and preserves. Puppy picket panels usually fit within those guidelines because they look like the same fence, just with more pickets down low. Check with your HOA before you order, and we'll give you the product details they need.",
         ])),
     "carrollwood": dict(
         tagline="Puppy picket aluminum for Carrollwood and Northdale homes.",
@@ -72,7 +72,7 @@ VARIANTS = {
             ("The rest of the fence", ["Gates should be puppy picket too, and fitted with self-closing hinges and a latch that catches every time. Keep the bottom close to the ground, and if your dog digs, add a wire dig guard."]),
         ],
         faqs=[("Does puppy picket cost more?", "Yes, a little more than standard aluminum, because each panel has extra pickets. We'll price both so you can compare."),
-              ("Will my HOA approve it?", "Usually. It looks like standard aluminum from a distance. We'll prepare the application."),
+              ("Will my HOA approve it?", "Usually. It looks like standard aluminum from a distance. We'll give you the drawing for your application."),
               ("Does it work for cats?", "Not really. Cats can climb aluminum. It's made for small dogs.")],
     ),
     "carrollwood": dict(
@@ -115,7 +115,7 @@ VARIANTS = {
             ("Planning for the grown-up dog", ["A puppy won't stay small forever, so choose the height for the adult dog. If you're getting a large breed, the puppy pickets keep it in early on and the height keeps it in later."]),
             ("Gates, gaps and diggers", ["Puppy picket gates with self-closing hinges finish the fence. Keep the bottom tight to the ground, and add a wire dig guard if your puppy starts tunneling toward the preserve."]),
         ],
-        faqs=[("Will my HOA allow it?", "Many Starkey Ranch-area HOAs prefer open aluminum, and puppy picket usually fits. We'll prepare the application."),
+        faqs=[("Will my HOA allow it?", "Many Starkey Ranch-area HOAs prefer open aluminum, and puppy picket usually fits. We'll give you the drawing for your application."),
               ("Is it worth it for a big breed?", "For a puppy, yes. A big-breed puppy can slip through standard gaps for its first few months."),
               ("How long does installation take?", "Most backyard fences take a day or two once the materials arrive and approvals are in.")],
     ),

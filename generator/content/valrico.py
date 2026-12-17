@@ -8,8 +8,7 @@ from the privacy run beside the lanai to the field fence and the gate at the end
 Calm, observant, practical. Not Brooksville's rock-and-acreage tone, not Starkey's families-and-kids
 tone, not Spring Hill's neighborly honest-price tone, not Brandon's privacy-from-busy-roads tone.
 Permits: Valrico, Bloomingdale, Dover, Durant and the golf communities are unincorporated
-Hillsborough County; keep the wording hedged ("we check your address and handle any permit
-that's needed"). Never name manufacturers or quote numbers, heights or setbacks. Licensing and
+Hillsborough County; keep the wording hedged ("we check the rules for your address and draw the fence diagram you'd send with a permit application"). Never name manufacturers or quote numbers, heights or setbacks. Licensing and
 insurance wording must match sites.py. Territory FL47.
 
 Town locations checked Dec 2026: Valrico, Bloomingdale and Dover are Hillsborough County CDPs
@@ -67,7 +66,7 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we look up the county rules for your {town} address before we draw the line.",
     ],
     town_permit=[
-        "{town} is part of unincorporated Hillsborough County, so county rules apply rather than a city's. What a fence needs depends on its type, its location on the lot and whether it guards a pool; we check your address and handle any permit that's needed.",
+        "{town} is part of unincorporated Hillsborough County, so county rules apply rather than a city's. What a fence needs depends on its type, its location on the lot and whether it guards a pool; we check the rules for your address and draw the fence diagram you'd send with a permit application.",
         "Some {town} homes sit inside an association with its own fence standards, and others sit on open land with none. We find out which describes your property before you pick a style.",
     ],
 )
@@ -187,7 +186,7 @@ CONTENT = {
                 ("Mixed-Property Layouts", "We draw the privacy run, the open fencing and the gates as one connected plan instead of separate jobs."),
                 ("76-Week Workmanship Warranty", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> stands behind the installation; manufacturers back the materials."),
                 ("Gates Sized for Real Use", "Walk gates, double gates for equipment and driveway gates, each planned around what passes through."),
-                ("County Rules Checked", "Valrico is unincorporated Hillsborough County. We check your address and handle any permit that's needed."),
+                ("County Rules Checked", "Valrico is unincorporated Hillsborough County. We check the rules for your address and draw the fence diagram you'd send with a permit application."),
                 ("Wisetack Financing", "Spread larger projects into monthly payments with <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -324,7 +323,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, including general liability and workers' compensation. We can send a certificate of insurance on request."),
         ("Does a fence in Valrico need a permit?",
-         "Valrico is unincorporated Hillsborough County, so county rules apply. Requirements depend on the type of fence, where it sits and whether it serves as a pool barrier. We check your address and handle any permit that's needed."),
+         "Valrico is unincorporated Hillsborough County, so county rules apply. Requirements depend on the type of fence, where it sits and whether it serves as a pool barrier. We check the rules for your address and draw the fence diagram you'd send with a permit application."),
         ("What fencing works for horses or other livestock?",
          "It depends on the animal. Board fence and open rail suit horses, while woven wire or field fence is the usual answer for goats, sheep and smaller stock. Tell us what you keep and we'll recommend a design."),
         ("How wide should a gate be for a tractor or trailer?",
@@ -540,7 +539,7 @@ NEW_VARIANTS = {
         glance=["Meets Florida's pool barrier law", "Separate enclosure on large lots", "Self-closing, self-latching gates", "Aluminum or vinyl", "Association styles respected"],
         sections=[
             ("What the law requires", [f"Florida requires a residential pool barrier at least 4 feet high on the outside, fully around the pool, without gaps a small child could pass through or footholds to climb, set back from the water's edge ({LAW}). Gates must open outward from the pool and close and latch automatically, with the release out of a child's reach."]),
-            ("Coordinating with the pool build", ["Let us know when the pool contractor expects to finish. We plan the fence so it's complete before final inspection, and we handle any association review early."]),
+            ("Coordinating with the pool build", ["Let us know when the pool contractor expects to finish. We plan the fence so it's complete before final inspection, and get you the drawing early for any association review."]),
             ("Choosing the material", ["Aluminum keeps an open view of the yard and land beyond, while vinyl adds privacy. Either way, the outside face must not offer handholds or footholds."]),
         ],
         faqs=[("Can my perimeter fence be the pool barrier?", "In some cases, but on larger properties a separate pool enclosure is usually simpler and safer."),

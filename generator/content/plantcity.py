@@ -14,7 +14,7 @@ Strawberries are mentioned only in passing, as common knowledge; no festival nam
 Permits: Plant City is incorporated (town 1885, city 1911 per Wikipedia), so inside the limits
 permits go through the City of Plant City; unincorporated areas go through Hillsborough County.
 No official City of Plant City fence rule was found online (Dec 2026), so nothing beyond the hedge
-"we check your address and handle any permit that's needed" is said. Never name manufacturers or
+"we tell you what your address calls for and give you the diagram for any permit you submit" is said. Never name manufacturers or
 quote numbers, heights or setbacks beyond the state pool law. Licensing and insurance wording must
 match sites.py. Polk County is outside the license area and is not mentioned.
 
@@ -84,12 +84,12 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we confirm which office governs a {town} address before the price is locked.",
     ],
     town_permit=[
-        "{town} is an incorporated city, so fence work inside its limits goes through the City of Plant City. Some addresses with a Plant City mailing label sit outside those limits in unincorporated Hillsborough County. We check your address and handle any permit that's needed.",
-        "{town} lies in unincorporated Hillsborough County, so the county is the permitting authority there. Whether a permit is required depends on the fence and whether it encloses a pool; we check your address and handle any permit that's needed.",
-        "{town} sits inside Plant City's limits, so the City of Plant City handles fence permits there, and the community association has its own say on style and color, so we help you get that approval too. We check your address and handle any permit that's needed.",
-        "{town} is outside any city limits, which puts fence work under Hillsborough County. What's required depends on the project; we check your address and handle any permit that's needed.",
-        "Fence work in {town} falls under Hillsborough County because the community isn't incorporated. We check your address and handle any permit that's needed, including pool barriers.",
-        "{town} is an unincorporated part of Hillsborough County, so county rules apply rather than city ones. We check your address and handle any permit that's needed.",
+        "{town} is an incorporated city, so fence work inside its limits goes through the City of Plant City. Some addresses with a Plant City mailing label sit outside those limits in unincorporated Hillsborough County. We tell you what your address calls for and give you the diagram for any permit you submit.",
+        "{town} lies in unincorporated Hillsborough County, so the county is the permitting authority there. Whether a permit is required depends on the fence and whether it encloses a pool; we tell you what your address calls for and give you the diagram for any permit you submit.",
+        "{town} sits inside Plant City's limits, so the City of Plant City reviews fence permits there, and the community association has its own say on style and color, so we give you drawings for that approval too. We tell you what your address calls for and give you the diagram for any permit you submit.",
+        "{town} is outside any city limits, which puts fence work under Hillsborough County. What's required depends on the project; we tell you what your address calls for and give you the diagram for any permit you submit.",
+        "Fence work in {town} falls under Hillsborough County because the community isn't incorporated. We check what your address needs, including pool barriers, and give you the fence diagram for any permit you submit.",
+        "{town} is an unincorporated part of Hillsborough County, so county rules apply rather than city ones. We tell you what your address calls for and give you the diagram for any permit you submit.",
     ],
 )
 
@@ -208,7 +208,7 @@ CONTENT = {
                 ("Sized for Real Wear", "Gate posts, bracing and hardware are picked for how hard the fence gets used, not the lightest option that would pass."),
                 ("A Date You Can Plan Around", "You get an install date in writing. If weather moves it, we call you, and we give you as much notice as we can."),
                 ("Workmanship Covered 76 Weeks", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> backs the installation; the manufacturer backs the materials."),
-                ("City Limits or County", "Part of Plant City is inside the city and part isn't. We check your address and handle any permit that's needed."),
+                ("City Limits or County", "Part of Plant City is inside the city and part isn't. We tell you what your address calls for and give you the diagram for any permit you submit."),
                 ("Pay Over Time", "Bigger jobs can be split into monthly payments with <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -225,7 +225,7 @@ CONTENT = {
             "steps": [
                 ("We Come Out and Measure", "We walk the line, note the dog, the stock and the vehicles, and ask what has gone wrong with the old fence."),
                 ("You Get a Written Price", "Every run, gate and upgrade is listed with a price, so you can see exactly where the money goes."),
-                ("We Clear the Paperwork", "City of Plant City or Hillsborough County, plus any association: we sort out who reviews it and file what's needed."),
+                ("We Help With the Paperwork", "City of Plant City or Hillsborough County, plus any association: we sort out who reviews it and give you the fence diagram to submit."),
                 ("We Build on the Set Day", "The crew arrives when scheduled, installs, cleans up, and walks the finished fence and every gate with you."),
             ],
         },
@@ -278,7 +278,7 @@ CONTENT = {
             "eyebrow": "No-Cost Quote",
             "title": "Tell Us What You're Fencing In (or Out)",
             "intro": "Dogs, kids, cattle, a pool, a nosy neighbor or a busy road. Give us the details and we'll come measure and send a written price.",
-            "points": ["Hard use talked through on site", "Gate widths measured, not guessed", "City or county permit sorted", "Itemized price in writing"],
+            "points": ["Hard use talked through on site", "Gate widths measured, not guessed", "City or county rules checked", "Itemized price in writing"],
         },
         "commercial": {
             "eyebrow": "Business &amp; Farm",
@@ -317,7 +317,7 @@ CONTENT = {
         "owners_eyebrow": "Who Runs It",
         "owners_title": "Tom &amp; Kate Donnelly",
         "tom": "Tom's first career was two decades and then some in finance and banking technology, where he worked as a principal engineer and ran teams on several continents. Systems that carry real load taught him to look for the weak point first, which is exactly how he sizes a gate post or a corner brace today.",
-        "kate": "Kate put in over twenty years as an intelligence analyst for the federal government, and she has a master's degree. Here she runs the calendar, chases down permits and HOA approvals, and calls customers with updates so nobody is left wondering when the crew arrives.",
+        "kate": "Kate put in over twenty years as an intelligence analyst for the federal government, and she has a master's degree. Here she runs the calendar, keeps track of permits and HOA approvals, and calls customers with updates so nobody is left wondering when the crew arrives.",
         "cta_title": "Have Us Come Measure",
         "cta_sub": "Line up a free quote and talk through what your fence needs to handle.",
         "meta": "Plant City Fences is 76 FENCE Tampa, owned by Tom and Kate Donnelly, building farm, backyard, dog, pool and gate fencing in Plant City, Walden Lake, Knights and nearby.",
@@ -345,7 +345,7 @@ CONTENT = {
         ("Is your company licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, with general liability and workers' compensation. We'll send a certificate of insurance on request."),
         ("Who issues fence permits in Plant City?",
-         "That depends on the exact address. Inside city limits, including Walden Lake, permits go through the City of Plant City. Outside them, Hillsborough County is the authority, even when the mailing address reads Plant City. We check your address and handle any permit that's needed."),
+         "That depends on the exact address. Inside city limits, including Walden Lake, permits go through the City of Plant City. Outside them, Hillsborough County is the authority, even when the mailing address reads Plant City. We tell you what your address calls for and give you the diagram for any permit you submit."),
         ("My wood fence is rotting at the bottom. Repair or replace?",
          "If only a few boards or one post have gone, repair is fine. When posts are soft along a whole run or the fence leans in several spots, replacing it costs less in the long run. We'll tell you which after we look."),
         ("What works for a cross fence or field fence?",
@@ -509,7 +509,7 @@ CONTENT = {
         },
         "faq_picks": [2, 0, 4, 6],
         "notes": {
-            "plant-city": "Plant City is an incorporated city in east Hillsborough County, first incorporated as a town in 1885, with a historic downtown, older in-town streets and farmland around it that is known for strawberries. Many addresses that say Plant City are outside the city limits in unincorporated Hillsborough County, which changes who handles the permit.",
+            "plant-city": "Plant City is an incorporated city in east Hillsborough County, first incorporated as a town in 1885, with a historic downtown, older in-town streets and farmland around it that is known for strawberries. Many addresses that say Plant City are outside the city limits in unincorporated Hillsborough County, which changes who reviews the permit.",
             "knights": "Knights is an unincorporated community just north of Plant City along State Road 39, where it meets County Road 582. It was settled in the 1840s, and today it's mostly rural homes and acreage where farm fencing and wide gates are common.",
             "walden-lake": "Walden Lake is a large planned community inside the Plant City limits, with thousands of homes and an active community association. Fence work there is usually replacing older privacy fences, with association guidelines in play.",
             "turkey-creek": "Turkey Creek is a rural unincorporated community a few miles west-southwest of Plant City. Larger lots, livestock and long property lines make field fence, rail and farm gates typical requests.",
@@ -525,7 +525,7 @@ NEW_LOCAL = {
         tagline="Pool enclosures for Plant City homes that pass inspection and survive the dog.",
         intro=["The state's pool barrier rules apply equally to a Walden Lake backyard and a pool behind a farmhouse. The difference is everything else that fence has to cope with: dogs, visiting kids, lawn equipment, a gate that swings all summer."],
         local=("One fence, several jobs", [
-            "In town and in the subdivisions, the pool enclosure usually is the backyard fence. That means it holds the dog, keeps neighborhood kids out and still has a pool-rated latch on every opening. Behind a farmhouse, we wrap just the pool, because cattle wire and farm gates were never meant to stop a toddler. City lot or county parcel, we check your address and handle any permit that's needed.",
+            "In town and in the subdivisions, the pool enclosure usually is the backyard fence. That means it holds the dog, keeps neighborhood kids out and still has a pool-rated latch on every opening. Behind a farmhouse, we wrap just the pool, because cattle wire and farm gates were never meant to stop a toddler. City lot or county parcel, we tell you what your address calls for and give you the diagram for any permit you submit.",
         ]),
         cta_title="Pool Going In? Get the Fence on the Calendar",
         cta_sub="We'll measure, line up the barrier with your pool builder's schedule and quote it in writing."),
@@ -592,7 +592,7 @@ NEW_VARIANTS = {
         glance=["Built to Fla. Stat. 515.29", "Pool-only enclosure on farm lots", "Self-latching gates that swing shut", "Your pick of aluminum, vinyl or wood", "Holds the dog too"],
         sections=[
             ("The state's barrier rules", [f"A residential pool barrier in Florida must stand at least 4 feet tall measured from the outside, completely surround the pool, have no opening a young child could squeeze through or use to climb, and be placed back from the water's edge ({LAW}). Gates have to open outward from the pool and close and latch without help, with the release placed where a small child can't reach it."]),
-            ("Coordinating with the pool crew", ["Give us your pool contractor's expected finish date. We'll book the enclosure so it's in before the final inspection and get any HOA application started early."]),
+            ("Coordinating with the pool crew", ["Give us your pool contractor's expected finish date. We'll book the enclosure so it's in before the final inspection, and get you the drawing for any HOA application early."]),
             ("Which material", ["Aluminum leaves sight lines to the water, vinyl screens the pool from neighbors, and wood fits a traditional house. Every option has to present a smooth, unclimbable face on the outside."]),
         ],
         faqs=[("Does cattle wire count as a pool barrier?", "No. Field wire and farm gates don't meet the rules, so we fence the pool by itself."),
@@ -667,6 +667,6 @@ NEW_VARIANTS = {
             ("Coming back tougher", ["When we rebuild, we can sink posts deeper, use heavier stock at corners and gates, and recommend a more open design on stretches that take the brunt of the wind."]),
         ],
         faqs=[("Does homeowner's insurance pay for it?", "It depends on your policy; ask your agent. We'll provide a written estimate for the claim."),
-              ("Is a permit needed for storm repairs?", "Sometimes, based on the address and the scope. We check your address and handle any permit that's needed."),
+              ("Is a permit needed for storm repairs?", "Sometimes, based on the address and the scope. We tell you what your address calls for and give you the diagram for any permit you submit."),
               ("How fast can someone come out?", "Call right away and tell us if livestock or a pool are relying on that fence.")]),
 }

@@ -79,7 +79,7 @@ SITES = {
             about_lead="76 FENCE Lutz is a locally owned and operated fence company, proudly part of the national 76 FENCE network.",
             about_story=[
                 "76 FENCE Lutz brings the training, purchasing power, and manufacturer relationships of the national 76 FENCE network to a business that's owned and run right here in the Tampa Bay area. The 76 FENCE name is a nod to 1776 — American craftsmanship, straightforward dealing, and standing behind the work.",
-                "We install and repair fencing for homeowners, HOAs, and businesses across Lutz and the surrounding communities, and we handle the permitting process, the installation, and anything that needs fixing down the road.",
+                "We install and repair fencing for homeowners, HOAs, and businesses across Lutz and the surrounding communities, and we help with permit diagrams, the installation, and anything that needs fixing down the road.",
                 "Much of that work is replacement. When a fence has leaned, rotted or faded past saving, we take the old one down, cart it away and put up the new one, so you're not hiring one crew to tear out and another to build.",
             ],
             service_areas_meta="See every city and community 76 FENCE Lutz serves near Lutz, FL, including Land O' Lakes, Wesley Chapel, Odessa, New Port Richey, and more.",
@@ -90,18 +90,18 @@ SITES = {
                  "Yes. Taking down the existing fence and getting rid of it is part of most of our jobs, and it's spelled out on your written estimate so you know exactly what's covered."),
             ],
             town_intros=[
-                "When you're ready to add a fence in {town}, you want a contractor who shows up, pulls the right permits, and builds something that holds up to Florida weather for years to come. That's what {brand} does for homeowners and businesses across {town} every week.",
+                "When you're ready to add a fence in {town}, you want a contractor who shows up, knows the local rules, and builds something that holds up to Florida weather for years to come. That's what {brand} does for homeowners and businesses across {town} every week.",
                 "Looking for a fence company near {town}, {state}? {brand} installs and repairs residential and commercial fencing throughout {town} and the surrounding {region} area, with free estimates and no pressure.",
                 "{brand} is proud to serve {town} with professional fence installation, repair, and maintenance — from a simple backyard privacy fence to a full commercial security perimeter.",
-                "Homeowners and businesses in {town} trust {brand} for fence installation because we handle the permitting, the install, and anything that needs fixing down the road, all under one roof.",
+                "Homeowners and businesses in {town} trust {brand} for fence installation because we help with the permit drawings, do the install, and come back for anything that needs fixing down the road.",
             ],
             town_why=[
                 "We're locally owned and operated, backed by the training and manufacturer relationships of the national {brand} network — so you get big-company buying power with small-business accountability.",
                 "Every {town} estimate is free, and every installation is backed by the manufacturer's warranty plus our own <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we handle the local permitting process for most {town} projects as part of your price.",
+                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we give you a fence diagram to submit if your {town} project needs a permit.",
             ],
             town_permit=[
-                "Most fence projects in {state_full} require a local permit, and if your property has a pool, your fence or gate also needs to meet Florida's residential pool safety barrier code. We handle that process for {town} homeowners so you don't have to.",
+                "Whether your fence needs a local permit depends on your address, the height and material, and where it goes. If your property has a pool, your fence or gate also needs to meet Florida's residential pool safety barrier law. {town} homeowners submit the permit themselves, and we give you a fence diagram to go with it.",
                 "If you're part of an HOA in {town}, your community likely requires board approval before installation — we're happy to help put together what your HOA needs to review your project.",
             ],
         ),
@@ -153,13 +153,13 @@ SITES = {
                 ("Do you install fencing on acreage and farm properties around Brooksville?",
                  "Yes. We build split rail, ranch-style wood, and wire-mesh fencing for larger Hernando County properties, and we'll walk the property line with you to plan corners, gates, and access for equipment."),
                 ("Do I need a permit for a fence in Brooksville or Hernando County?",
-                 "Many fence projects in the City of Brooksville and unincorporated Hernando County need a permit, and any fence that's part of a pool barrier has to meet Florida's pool code. We check the requirements for your address and handle the permit as part of the job."),
+                 "Many fence projects in the City of Brooksville and unincorporated Hernando County need a permit, and any fence that's part of a pool barrier has to meet Florida's pool code. We check the requirements for your address. If a permit is needed, the owner submits it, and we provide the fence diagram."),
                 ("Can you build a fence on a sloped or hilly lot?",
                  "Yes. Depending on the material, we step the panels down the slope or rack them to follow the grade, and we set posts to match the terrain so the fence stays straight and secure."),
             ],
             town_intros=[
                 "Planning a fence in {town}? {brand} builds privacy, pool, farm, and security fencing across {town} and the rest of {region}, and we quote every job on site — not from a price sheet.",
-                "{town} homeowners call {brand} when they want the fence done right the first time: permits handled, posts set for the ground they're going into, and a crew that cleans up before it leaves.",
+                "{town} homeowners call {brand} when they want the fence done right the first time: permit rules checked, posts set for the ground they're going into, and a crew that cleans up before it leaves.",
                 "From small backyards to multi-acre lots, {brand} installs and repairs fencing throughout {town}. Tell us what you need to keep in, keep out, or keep private, and we'll recommend the material that fits.",
             ],
             town_why=[
@@ -168,7 +168,7 @@ SITES = {
                 "We're licensed in Hernando, Pasco, and Hillsborough counties and fully insured, and we check the permit requirements for your {town} address before we quote — no surprises on install day.",
             ],
             town_permit=[
-                "Fence rules in {region} depend on whether your property is inside city limits, in a deed-restricted neighborhood, or on rural land. We sort out the permit and any HOA paperwork for {town} projects so you don't have to.",
+                "Fence rules in {region} depend on whether your property is inside city limits, in a deed-restricted neighborhood, or on rural land. We check which rules apply to your {town} project and give you the fence diagram to submit for a permit or HOA review.",
                 "If you have a pool, your fence or gate may be part of the required pool barrier under Florida code. We build {town} pool enclosures with self-closing, self-latching gates that meet it.",
             ],
         ),
@@ -200,7 +200,7 @@ SITES = {
             about_lead="North Tampa Fencing is 76 FENCE Tampa's team for New Tampa and North Tampa — owner-operated, and backed by the national 76 FENCE network.",
             about_story=[
                 "North Tampa Fencing is part of 76 FENCE Tampa, the locally owned 76 FENCE location run by Tom &amp; Kate Donnelly. We install and repair fencing across New Tampa, Tampa Palms, Hunter's Green, Temple Terrace, and the rest of North Tampa, with the training and manufacturer relationships of the national 76 FENCE network behind every job.",
-                "Most North Tampa neighborhoods are planned communities with architectural review, and many homes back up to preserves, ponds, or golf courses. We help you pick a style your HOA will approve, prepare the paperwork, and build to the lot you actually have.",
+                "Most North Tampa neighborhoods are planned communities with architectural review, and many homes back up to preserves, ponds, or golf courses. We help you pick a style your HOA will approve, prepare the drawing you submit, and build to the lot you actually have.",
             ],
             service_areas_meta="76 FENCE Tampa installs fences across New Tampa and North Tampa, including Tampa Palms, Hunter's Green, Cross Creek, K-Bar Ranch, and Temple Terrace.",
             faq_lead="Answers to the questions we hear most from New Tampa and North Tampa homeowners.",
@@ -219,12 +219,12 @@ SITES = {
                 ("Do I need HOA approval for a fence in New Tampa?",
                  "Almost always. Most New Tampa and North Tampa neighborhoods — including Tampa Palms, Hunter's Green, Cross Creek, and K-Bar Ranch — have architectural review. We'll help you pick an approvable design and prepare what your committee needs."),
                 ("Do I need a permit for a fence in Tampa?",
-                 "Fences inside Tampa city limits generally need a permit through the City of Tampa, while Temple Terrace and unincorporated Hillsborough County have their own processes. We confirm the rules for your address and handle the permit."),
+                 "Fences inside Tampa city limits generally need a permit through the City of Tampa, while Temple Terrace and unincorporated Hillsborough County have their own processes. We confirm the rules for your address and give you a fence diagram to submit if a permit is needed."),
                 ("What fence works best for a home that backs up to a preserve or pond?",
                  "Aluminum is the most popular choice, because it secures the yard without blocking the view, and it's often what HOAs require on water and preserve lots. We'll also check for easements and setbacks before we lay out the line."),
             ],
             town_intros=[
-                "Getting a fence in {town} usually starts with your HOA. {brand} helps {town} homeowners pick an approvable design, handles the paperwork and permit, and builds it right.",
+                "Getting a fence in {town} usually starts with your HOA. {brand} helps {town} homeowners pick an approvable design, provides the drawings for your HOA and permit, and builds it right.",
                 "{brand} installs privacy, pool, and decorative fencing across {town} and the rest of North Tampa, with free on-site estimates from the owners' own team.",
                 "Whether your {town} home backs up to a preserve, a pond, or the neighbors, {brand} will recommend a fence that fits the lot, the HOA rules, and your budget.",
             ],
@@ -234,7 +234,7 @@ SITES = {
                 "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we confirm {town} permit and HOA requirements before install day.",
             ],
             town_permit=[
-                "Fence permits around {town} depend on whether you're in the City of Tampa, Temple Terrace, or unincorporated Hillsborough County. We check your address and handle the permit either way.",
+                "Fence permits around {town} depend on whether you're in the City of Tampa, Temple Terrace, or unincorporated Hillsborough County. We check your address and give you the fence diagram if you need to submit a permit.",
                 "If you have a pool, your fence or gate may count as the required pool barrier under Florida code. We build {town} pool enclosures with self-closing, self-latching gates that meet it.",
             ],
         ),
@@ -272,10 +272,10 @@ SITES = {
             town_why=[
                 "{brand} is owner-run by Tom &amp; Kate Donnelly, so {town} customers deal directly with the people responsible for the work.",
                 "Every {town} installation carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> on top of the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we handle Hillsborough County permits for {town} projects.",
+                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we provide the fence diagram when a {town} project needs a Hillsborough County permit.",
             ],
             town_permit=[
-                "{town} is in unincorporated Hillsborough County, so most fence work goes through the county's permitting process. We check the requirements for your address and file what's needed.",
+                "{town} is in unincorporated Hillsborough County, so most fence work goes through the county's permitting process. We check the requirements for your address and give you a fence diagram to submit.",
                 "Deed-restricted sections of {town} can have their own rules on fence height and style. We'll help you check before you choose a design.",
             ],
         ),
@@ -313,7 +313,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly — {town} customers have a direct line to the owners.",
                 "Every {town} project includes our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> and the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we take care of permits for {town} projects.",
+                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we give you the diagram to submit when a {town} fence needs a permit.",
             ],
             town_permit=[
                 "Most of {town} sits in unincorporated Hillsborough County, so permits go through the county; parts of the area fall inside Tampa city limits. We confirm which applies to your address.",
@@ -355,7 +355,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly, so your {town} project has a direct line to the owners.",
                 "Every {town} fence carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> plus the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we handle City of Tampa permits for {town} projects.",
+                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we draw the fence diagram you submit for a City of Tampa permit on {town} projects.",
             ],
             town_permit=[
                 "{town} is inside Tampa city limits, so fence work generally needs a City of Tampa permit, and homes in local historic districts can need historic preservation review as well. We check your address before we quote.",
@@ -393,10 +393,10 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly, so {town} customers reach the people accountable for the work.",
                 "Every {town} installation includes our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> and the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we handle the permit for {town} projects.",
+                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we provide the fence diagram for permits on {town} projects.",
             ],
             town_permit=[
-                "Depending on the address, {town} projects go through Pasco County or Hillsborough County permitting. We confirm which applies and file what's needed.",
+                "Depending on the address, {town} projects go through Pasco County or Hillsborough County permitting. We confirm which applies and give you the fence diagram to submit.",
                 "Many {town} neighborhoods have an HOA with fence standards. We'll help you gather what the review committee needs before we schedule the install.",
             ],
         ),

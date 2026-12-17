@@ -148,7 +148,7 @@ FAQS = [
     ("What is your experience with fence installation?",
      "Our team brings decades of combined fence installation experience, backed by the training, purchasing power, and manufacturer relationships of the 76 FENCE network."),
     ("Do you obtain the necessary permits for fence installation?",
-     "In most cases, yes — we handle the local permitting process on your behalf as part of the installation price."),
+     "Permit applications have to be submitted by you, the property owner. We help by checking what your address needs and giving you a fence diagram. You'll need a copy of your property survey, since most applications want the fence line drawn on it. We can't order a survey for you, so check your closing papers or ask your title company."),
     ("How do you handle repairs or maintenance after installation?",
      "Workmanship issues on your installation are covered by our <a href=\"warranty.html\">76-week workmanship warranty</a>. Beyond that, we handle fence repair, re-staining, and general maintenance long after your original installation — you don't have to go find a different contractor later."),
     ("What is your warranty or guarantee for fence installation?",
@@ -162,7 +162,7 @@ FAQS = [
     ("Do you offer customization options?",
      "Absolutely — send us a photo of what you have in mind and we'll help make it happen."),
     ("How do you ensure the fence is compliant with local codes?",
-     "We pull the required permit with your local jurisdiction and build to code, including Florida's pool safety barrier requirements when a pool is involved."),
+     "If your project needs a permit, you submit it with the fence diagram we provide. We build to code, including Florida's pool safety barrier requirements when a pool is involved."),
     ("Do you do free estimates?",
      "Yes, every estimate is free with no obligation."),
     ("What is the cheapest fence to install?",
@@ -178,11 +178,11 @@ FAQS = [
     ("What type of fence adds the most value?",
      "A high-quality vinyl, composite, or well-maintained stained cedar fence tends to add the most resale value."),
     ("Do I need a permit to build a fence around my house in Florida?",
-     "Most Florida municipalities and counties require a fence permit, and if you have a pool, your fence or gate also has to meet Florida's pool safety barrier code. We handle that process for you."),
+     "It depends on your address, the height and material, and where the fence goes, because each county and city sets its own rules. If you have a pool, your fence or gate also has to meet Florida's pool safety barrier law. The property owner submits any permit, and we give you a fence diagram to go with it."),
     ("Will my fence hold up to Florida storms and wind?",
      "We set posts in concrete to the depth needed for the material and height, and can talk through wind-rated material and design choices for storm-prone properties."),
     ("Do I need HOA approval before installing a fence?",
-     "Many communities in our service area require HOA approval before installation — we're happy to help prepare what your HOA needs to review. See our <a href=\"hoa-fence-approval-guide.html\">HOA fence approval guide</a> for the steps."),
+     "Many communities in our service area require HOA approval before installation. You submit the application as the owner, and we give you a fence diagram and product details to send with it. See our <a href=\"hoa-fence-approval-guide.html\">HOA fence approval guide</a> for the steps."),
 ]
 
 PRICING_TABLE = {
@@ -261,15 +261,16 @@ HOA_GUIDE = dict(
         ("Find out what your HOA requires", [
             "Your HOA's rules live in its <strong>declaration of covenants</strong> and its <strong>architectural guidelines</strong>. Look for the sections on fences: allowed heights, materials, colors, styles, and where a fence may sit on the lot.",
             "Many HOAs publish these on their website or through their management company. If you can't find them, email your HOA manager and ask for the <em>architectural review application</em> and the <em>fence guidelines</em>.",
+            "<strong>Does your yard back up to a lake, pond or park?</strong> Some HOAs don't allow a fence that blocks the view there, and some require a picket-style fence instead of a privacy fence. Check before you choose a style.",
             "Some neighborhoods also have a <strong>CDD</strong> (community development district), which usually manages shared infrastructure and may have its own rules about easements and drainage.",
         ]),
         ("Gather what the application will ask for", [
             "Most HOAs want some combination of:",
             "<ul class=\"check-list\"><li>The HOA's application form, signed by the property owner</li><li>A <strong>site plan or survey</strong> showing the property lines and where the fence will run</li><li>Fence details: height, material, color, style, and gate locations</li><li>A photo or sample of the fence material</li><li>Contractor information (license and insurance), if required</li><li>Neighbor acknowledgment or signatures, if your HOA asks for them</li></ul>",
-            "<strong>Don't have your survey?</strong> Check your closing documents first. If you can't find it, it's often on file with your title company, the original surveyor, or your HOA's architectural files, and the recorded subdivision plat is available free from your county Clerk of Court.",
+            "<strong>You'll need your property survey.</strong> We use it to confirm your property lines, and most HOA and permit applications want the fence line drawn right on a copy of it. We can't order a survey for you. Check your closing documents first. If you can't find it, it's often on file with your title company, the original surveyor, or your HOA's architectural files, and the recorded subdivision plat is available free from your county Clerk of Court.",
         ]),
-        ("Let us prepare your submission document", [
-            "Once you've chosen your fence, we can prepare an <strong>HOA submission document</strong> for your property: your parcel details, a satellite view with the proposed fence line marked, a map view, photos of the fence material, and — when it's available — the recorded plat. We can also look up your HOA's published submission steps and fence rules so nothing is missed.",
+        ("Let us help with your application", [
+            "Once you've chosen your fence, we can prepare an <strong>HOA submission document</strong> for your property: your parcel details, a satellite view with the proposed fence line marked, a map view, photos of the fence material, and — when it's available — the recorded plat. We can also look up your HOA's published submission steps and fence rules so nothing is missed. You submit the application yourself, because it has to come from the property owner.",
         ]),
         ("Submit and keep a record", [
             "<ul class=\"check-list\"><li>Send the complete package the way your HOA asks — online portal, email, or management company.</li><li>Keep a copy of everything you submit and note the date.</li><li>Ask for the decision <strong>in writing</strong> and keep it.</li></ul>",

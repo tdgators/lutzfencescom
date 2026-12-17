@@ -13,7 +13,7 @@ one-visit planner, not Starkey's kids-and-dogs warmth, not North Tampa's refined
 Brandon's straight-answers-and-road-noise.
 
 Permits: Riverview and every listed place are unincorporated Hillsborough County. Keep it hedged:
-"we check your address and handle any permit that's needed." No code numbers, heights or setbacks
+"we look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide." No code numbers, heights or setbacks
 beyond the state pool barrier law (Fla. Stat. 515.29 / 515.27). 811 wording follows the Call 811
 article in articles.py (Fla. Stat. ch. 556, at least 2 full business days' notice, free).
 Never name manufacturers, quote prices, or claim years, job counts or response times.
@@ -53,7 +53,7 @@ LOCAL_SECTION = dict(
 )
 
 COPY = dict(
-    hero_lead="New fences and replacements across Riverview: we tear out the old fence, haul it away and build the new one, with the approvals, the layout and the price explained up front.",
+    hero_lead="New fences and replacements across Riverview: we tear out the old fence, haul it away and build the new one, with the approvals you'll need, the layout and the price explained up front.",
     why_local=("Owners Who Explain Every Step", "76 FENCE Tampa belongs to Tom &amp; Kate Donnelly. On a Riverview job, they make sure you understand the plan, the paperwork and the price before anything gets built."),
     about_lead="Riverview Fences is the South Hillsborough name of 76 FENCE Tampa, owned by Tom &amp; Kate Donnelly.",
     about_story=[
@@ -67,7 +67,7 @@ COPY = dict(
     town_intros=[
         "Buying your first fence in {town}? {brand} walks you through it in order: what your association needs, where the line sits, what's buried in the yard, and then the build.",
         "Plenty of {town} calls start with an old fence that's leaning, rotting or falling apart. {brand} tears it down, hauls it away and builds the replacement, with each step laid out before work begins.",
-        "In {town}, the fence itself is often the easy part. {brand} sorts out the approval, the layout and the locate first, so installation day goes the way you pictured it.",
+        "In {town}, the fence itself is often the easy part. {brand} walks you through the approval, the layout and the locate first, so installation day goes the way you pictured it.",
         "Whether it's replacing a tired builder fence or enclosing a brand-new yard, {brand} gives {town} owners a written plan they can actually follow, start to finish.",
     ],
     town_why=[
@@ -76,8 +76,8 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we'll walk you through which approvals your {town} address needs.",
     ],
     town_permit=[
-        "{town} is unincorporated, so Hillsborough County is the government reviewing fence work there, and your association may have its own say first. We check your address and handle any permit that's needed.",
-        "There's no city government in {town}; it sits in unincorporated Hillsborough County. Whether a permit applies can depend on the fence and what it encloses, especially a pool. We check your address and handle any permit that's needed.",
+        "{town} is unincorporated, so Hillsborough County is the government reviewing fence work there, and your association may have its own say first. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide.",
+        "There's no city government in {town}; it sits in unincorporated Hillsborough County. Whether a permit applies can depend on the fence and what it encloses, especially a pool. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide.",
     ],
 )
 
@@ -169,7 +169,7 @@ CONTENT = {
             ],
         },
         "cta_title": "Want Help With the Application?",
-        "cta_sub": "We'll put the packet together and book installation once the approval letter arrives.",
+        "cta_sub": "We'll put the drawing and product details together for you to submit, and book installation once the approval letter arrives.",
         "meta_title": "HOA Fence Approval in Riverview, FL | Riverview Fences",
         "meta": "How Riverview homeowners get association approval for a new fence: current guidelines, pond and preserve lots, and what to submit.",
     },
@@ -181,9 +181,9 @@ CONTENT = {
         "hero": {
             "eyebrow": "Riverview Fences · 76 FENCE Tampa",
             "h1": "Your New Fence, Done in the Right Order",
-            "lead": "Replacing a worn-out fence or putting up your first one? We tear down the old fence, haul it away and build the new one, from association approval to the final gate latch, and explain every step along the way.",
+            "lead": "Replacing a worn-out fence or putting up your first one? We tear down the old fence, haul it away and build the new one, and explain every step along the way, from association approval to the final gate latch.",
             "cta": "Plan My Fence",
-            "badges": ["Old Fence Torn Out &amp; Hauled Away", "HOA Packets Prepared",
+            "badges": ["Old Fence Torn Out &amp; Hauled Away", "HOA Drawings Prepared",
                        '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Owner-Run Company"],
         },
         "local": LOCAL_SECTION,
@@ -196,7 +196,7 @@ CONTENT = {
                 ("Nothing Left Unexplained", "You'll know what we're doing, why, and what comes next. If a question feels basic, ask it anyway; most first-time buyers have the same ones."),
                 ("Quotes You Can Compare", "Footage, gates, removal and any extras are listed line by line, so you can hold our quote next to anyone else's."),
                 ("76-Week Workmanship Warranty", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers the installation; each manufacturer warrants its own materials."),
-                ("Paperwork Handled", "Association applications, the utility locate and any county permit are on our list, not yours. We check your address and handle any permit that's needed."),
+                ("Paperwork Made Easier", "You submit the association application and any county permit as the owner. We give you the fence diagram for both and request the utility locate. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide."),
                 ("Wisetack Financing", "Prefer monthly payments? Ask about <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -266,7 +266,7 @@ CONTENT = {
             "eyebrow": "Free Visit",
             "title": "Start With a Conversation",
             "intro": "Tell us about the house and what the fence needs to do. We'll visit, explain your options and send an itemized quote.",
-            "points": ["Every step explained", "Association packet prepared", "811 locate requested for you", "Itemized quote, no pressure"],
+            "points": ["Every step explained", "Association drawing prepared", "811 locate requested for you", "Itemized quote, no pressure"],
         },
         "commercial": {
             "eyebrow": "Communities &amp; Businesses",
@@ -333,7 +333,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, with general liability and workers' compensation. We can send a certificate of insurance if your association asks for one."),
         ("Do I need a permit for a fence in Riverview?",
-         "Riverview is unincorporated, so Hillsborough County is the permitting authority. Whether a permit applies can depend on the type of fence, its location and whether it encloses a pool. We check your address and handle any permit that's needed."),
+         "Riverview is unincorporated, so Hillsborough County is the permitting authority. Whether a permit applies can depend on the type of fence, its location and whether it encloses a pool. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide."),
         ("Does my HOA have to approve the fence first?",
          "In most Riverview subdivisions, yes. Get approval in writing before anything is installed. We prepare the drawing and product details for your application and schedule the work after the approval comes back."),
         ("How do I know where my property line is?",
@@ -345,7 +345,7 @@ CONTENT = {
         ("What's the best fence for a pool?",
          "Aluminum keeps the pool in view, and vinyl gives you privacy. Either way, Florida's pool barrier law requires gates that close and latch on their own, and we build to it."),
         ("What should I ask any fence company before signing?",
-         "Who handles approvals and permits, who requests the utility locate, what the warranty covers, whether removal of an old fence is included, and how gates are built to resist sagging. A clear quote answers most of those in writing."),
+         "Who submits approvals and permits and who supplies the drawings, who requests the utility locate, what the warranty covers, whether removal of an old fence is included, and how gates are built to resist sagging. A clear quote answers most of those in writing."),
         ("Which material needs the least upkeep?",
          "Vinyl and aluminum need very little. Wood costs less up front but needs stain or sealer every few years to hold up in our weather."),
         ("What does the warranty cover?",
@@ -485,7 +485,7 @@ CONTENT = {
         "cta_title": "Plan Your {town} Fence",
         "cta_sub": "We'll walk the yard, explain each step and send an itemized quote.",
         "meta_title": "{town} Fence Company | Riverview Fences by 76 FENCE Tampa",
-        "meta_description": "Fencing in {town}, FL: privacy, pool, dog and gate fences from 76 FENCE Tampa, with approvals and permits handled. Licensed and insured. Call 813-669-4555.",
+        "meta_description": "Fencing in {town}, FL: privacy, pool, dog and gate fences from 76 FENCE Tampa, with drawings for HOA and permit reviews. Licensed and insured. Call 813-669-4555.",
         "snippet_suffix": ", explained for {town} homeowners.",
         "snippets": {
             "vinyl-fence": "Vinyl privacy that never needs paint",
@@ -513,7 +513,7 @@ NEW_LOCAL = {
         tagline="Pool barriers for Riverview homes, planned around the pool build and the association.",
         intro=["A lot of Riverview families add a pool within a year or two of moving in, and the fence is the piece that lets the pool pass final inspection. If you've never done this before, timing is everything."],
         local=("Coordinating with your pool builder", [
-            "Tell us your pool contractor's schedule early. Association approval for the fence can take a while, so we start the application while the pool is being dug, then install so the barrier is ready before final inspection. On pond and preserve lots, aluminum is the usual choice because it keeps the view and is often what associations want there. Riverview is unincorporated Hillsborough County; we check your address and handle any permit that's needed.",
+            "Tell us your pool contractor's schedule early. Association approval for the fence can take a while, so send in the application while the pool is being dug. We'll give you the drawing for it, then install so the barrier is ready before final inspection. On pond and preserve lots, aluminum is the usual choice because it keeps the view and is often what associations want there. Riverview is unincorporated Hillsborough County; we look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide.",
         ])),
     "pool-fence-inspection-florida": dict(
         tagline="How to get a Riverview pool barrier ready for its inspection.",
@@ -549,7 +549,7 @@ NEW_LOCAL = {
         tagline="Tearing out a worn-out fence and building the new one in Riverview.",
         intro=["Replacement is one of the most common fence jobs in Riverview. Whether it's an older wood fence that has rotted at the posts or a builder fence that has started to lean, we tear the old one down, haul it away and build the new fence in its place."],
         local=("Upgrading a builder fence", [
-            "Replacement is a chance to change materials, add a gate or fix a layout that never worked. Most associations will want to review the change, so we prepare the application. Tear-out and haul-away are listed separately on your quote.",
+            "Replacement is a chance to change materials, add a gate or fix a layout that never worked. Most associations will want to review the change, so we prepare the drawing for your application. Tear-out and haul-away are listed separately on your quote.",
         ])),
     "hurricane-fence-repair": dict(
         tagline="Storm damage repair for Riverview fences.",
@@ -625,7 +625,7 @@ NEW_VARIANTS = {
         glance=["Tear-out included", "Fresh posts, set deeper", "Gates relocated if needed", "A chance to upgrade", "Haul-away on its own line"],
         sections=[
             ("Fix it or start over?", ["A cracked board or a single loose post is a repair. When a whole run leans, or panels keep blowing out every storm season, a new fence is usually the better spend."]),
-            ("What happens, in order", ["We visit and quote, your association reviews the change, we pull any permit that applies, and then removal and the new installation usually happen on consecutive days."]),
+            ("What happens, in order", ["We visit and quote, you submit our drawing for association review and any permit that applies, and then removal and the new installation usually happen on consecutive days."]),
             ("Upgrading while you're at it", ["Since the old fence is coming out anyway, this is the cheapest moment to go taller, change material or add a gate on the other side of the house, subject to your association's rules."]),
         ],
         faqs=[("Why is my builder fence leaning?", "Often shallow posts, soft soil or rot at ground level."),
@@ -639,6 +639,6 @@ NEW_VARIANTS = {
             ("Coming back stronger", ["A rebuild is a chance to go deeper with posts, step up to heavier ones at corners and gates, and consider a semi-privacy or open design along stretches that take the full force of the wind."]),
         ],
         faqs=[("Does homeowners insurance pay for it?", "That's between you and your policy, so ask your agent. We'll provide a written estimate to submit."),
-              ("Is a permit needed to rebuild after a storm?", "It can be, depending on the address and the scope. We check your address and handle any permit that's needed."),
+              ("Is a permit needed to rebuild after a storm?", "It can be, depending on the address and the scope. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide."),
               ("How quickly should I call?", "Right away, and let us know if a pool or a dog is depending on that fence.")]),
 }

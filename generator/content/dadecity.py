@@ -13,7 +13,7 @@ honest-price tone, not Zephyrhills.
 
 Permits: Dade City, San Antonio and Saint Leo are incorporated municipalities; Dade City North,
 Trilby and Lacoochee are unincorporated Pasco County. Many "Dade City" mailing addresses sit outside
-the city limits. Keep it hedged: "we check your address and handle any permit that's needed."
+the city limits. Keep it hedged: "we check who governs your address and draw the fence diagram you'll submit with any permit application."
 Official fact used once (chain-link page and FAQ): Dade City's building department permit page says
 the city does not allow chain link fences along public rights of way (LDR Article 6.3),
 dadecityfl.gov/our_government/departments/building_department/building_permit_requirements.php.
@@ -49,7 +49,7 @@ LOCAL_SECTION = dict(
         ("The Age of the House", "An older home near downtown deserves a fence that suits its porch, trim and street. We match proportions and style to the house instead of dropping in whatever is on the truck."),
         ("What Lives Out There", "Cattle, horses, goats, a pair of farm dogs or one small terrier: the animals decide the wire, the spacing and the latch before anything else does."),
         ("How the Ground Behaves", "Rolling pasture, sandy rises, low wet corners and old fence rows all change where posts go. We note them on the walk so the plan holds up once digging starts."),
-        ("Who Has a Say", "City, county, a subdivision's association or nobody at all. We sort out who governs your address, then handle any permit that's needed."),
+        ("Who Has a Say", "City, county, a subdivision's association or nobody at all. We sort out who governs your address, then give you the fence diagram for any permit you need to submit."),
     ],
 )
 
@@ -77,8 +77,8 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we confirm which rules govern your {town} address before the quote is final.",
     ],
     town_permit=[
-        "{town} is an incorporated municipality, so its own rules apply inside the limits, and a mailing address doesn't always tell you whether a lot is inside them. We check your address and handle any permit that's needed.",
-        "{town} is unincorporated, so Pasco County is the authority for fence work there. Whether a permit applies depends on the type of fence, where it runs and whether it encloses a pool; we check your address and handle any permit that's needed.",
+        "{town} is an incorporated municipality, so its own rules apply inside the limits, and a mailing address doesn't always tell you whether a lot is inside them. We check who governs your address and draw the fence diagram you'll submit with any permit application.",
+        "{town} is unincorporated, so Pasco County is the authority for fence work there. Whether a permit applies depends on the type of fence, where it runs and whether it encloses a pool; we check who governs your address and draw the fence diagram you'll submit with any permit application.",
     ],
 )
 
@@ -197,7 +197,7 @@ CONTENT = {
                 ("Designs That Suit the House", "Picket spacing, post caps and gate style are chosen to complement older homes, not just to fill a line on a quote."),
                 ("Livestock-Minded Layouts", "Wire, board and rail are matched to the animals you keep, with corner bracing and gates placed where you actually move stock."),
                 ("76-Week Workmanship Warranty", "The <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers how we built it; manufacturers cover the materials."),
-                ("City or County, Sorted Out", "Some addresses are inside Dade City's limits and some aren't. We check your address and handle any permit that's needed."),
+                ("City or County, Sorted Out", "Some addresses are inside Dade City's limits and some aren't. We check who governs your address and draw the fence diagram you'll submit with any permit application."),
                 ("Wisetack Financing", "Larger projects can be paid monthly through <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -214,7 +214,7 @@ CONTENT = {
             "steps": [
                 ("Visit the Site", "We look at the house, the land, the animals and the road, and ask how you get in and out with vehicles and equipment."),
                 ("Recommend a Plan", "You receive a drawing and written quote listing every run, every gate and the reasoning behind each material."),
-                ("Handle the Rules", "We confirm whether the city or the county governs your address, deal with any permit and help with association paperwork."),
+                ("Handle the Rules", "We confirm whether the city or the county governs your address, and give you the fence diagram for any permit or association request."),
                 ("Install and Review", "Our crew builds it, then we go over the finished fence and gates with you before we call it done."),
             ],
         },
@@ -306,7 +306,7 @@ CONTENT = {
         "owners_eyebrow": "Owners",
         "owners_title": "Tom &amp; Kate Donnelly",
         "tom": "Tom came to fencing after more than twenty years as a technologist for banks and financial companies, where he was a principal engineer and directed teams working across several continents. That career taught him to understand how a whole system works before changing any part of it, and he takes the same view of a property before proposing a fence.",
-        "kate": "Kate worked for more than twenty years as an intelligence analyst in federal service and earned a master's degree along the way. At 76 FENCE Tampa she manages the schedule, permits and any review paperwork, and she makes sure each customer knows where their project stands.",
+        "kate": "Kate worked for more than twenty years as an intelligence analyst in federal service and earned a master's degree along the way. At 76 FENCE Tampa she manages the schedule, tracks permits and reviews, and makes sure each customer knows where their project stands.",
         "cta_title": "Show Us Your Property",
         "cta_sub": "Arrange a free visit and talk through the options with our team.",
         "meta": "Dade City Fencing is 76 FENCE Tampa, owned by Tom and Kate Donnelly, building in-town and country fences in Dade City, San Antonio, Saint Leo, Trilby and nearby.",
@@ -334,7 +334,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, including general liability and workers' compensation. A certificate of insurance is available on request."),
         ("Who issues the permit for a fence in Dade City?",
-         "It depends on the exact address. Inside the city limits, permits go through the City of Dade City; outside them, Pasco County handles it, even if your mailing address says Dade City. San Antonio and Saint Leo are their own municipalities. We check your address and handle any permit that's needed."),
+         "It depends on the exact address. Inside the city limits, permits go through the City of Dade City; outside them, Pasco County handles it, even if your mailing address says Dade City. San Antonio and Saint Leo are their own municipalities. We check who governs your address and draw the fence diagram you'll submit with any permit application."),
         ("What fence works for cattle?",
          "Barbed or high-tensile wire and woven field fence are the usual answers, with braced corners and gates sized for the trailer. Tell us the size of the herd and how you work them and we'll suggest a layout."),
         ("What about horses?",
@@ -514,7 +514,7 @@ NEW_LOCAL = {
         tagline="Pool barriers for Dade City homes in town and out in the country.",
         intro=["Florida's pool barrier law reads the same on a downtown lot as on twenty acres. What changes is how we fit the barrier to the house, the yard and whatever else the property holds."],
         local=("Fitting the barrier to the property", [
-            "On an in-town lot, the pool fence often doubles as the backyard fence, so we choose a style that suits the house and keeps every gate pool-rated. On a country property, we usually enclose just the pool area, because a pasture fence with farm gates isn't built to keep a toddler out. Either way, inside Dade City limits or out in the county, we check your address and handle any permit that's needed.",
+            "On an in-town lot, the pool fence often doubles as the backyard fence, so we choose a style that suits the house and keeps every gate pool-rated. On a country property, we usually enclose just the pool area, because a pasture fence with farm gates isn't built to keep a toddler out. Either way, inside Dade City limits or out in the county, we check who governs your address and draw the fence diagram you'll submit with any permit application.",
         ])),
     "pool-fence-inspection-florida": dict(
         tagline="Getting a Dade City-area pool barrier ready for inspection.",
@@ -565,7 +565,7 @@ NEW_VARIANTS = {
         glance=["Built to Florida's barrier law", "Separate enclosure on rural lots", "Gates that close and latch themselves", "Aluminum, vinyl or wood", "Style matched to the house"],
         sections=[
             ("The legal requirements", [f"Under Florida law, a residential pool barrier has to be at least 4 feet tall measured on the outside, surround the pool completely, leave no openings a young child could pass through, offer nothing to climb, and sit back from the water's edge ({LAW}). Gates must swing outward, away from the pool, and close and latch automatically, with the release placed beyond a child's reach."]),
-            ("Timing with the pool builder", ["Tell us when your pool contractor expects to wrap up. We schedule the fence so it's done before the final inspection and get any association review moving early."]),
+            ("Timing with the pool builder", ["Tell us when your pool contractor expects to wrap up. We schedule the fence so it's done before the final inspection, and get you the diagram early for any association review."]),
             ("Material choices", ["Aluminum leaves the yard in view, vinyl screens it, and wood suits an older house. With any of them, the outside face can't give a child a foothold."]),
         ],
         faqs=[("Can my pasture fence count as the pool barrier?", "Usually not. Farm gates and wire rarely meet the requirements, so we fence the pool area separately."),
@@ -640,6 +640,6 @@ NEW_VARIANTS = {
             ("Rebuilding to last", ["On rebuilds we can set posts deeper, use heavier stock at corners and gates, and suggest a more open design for runs that catch a lot of wind."]),
         ],
         faqs=[("Will my homeowner's policy cover it?", "Coverage varies by policy, so check with your agent. We can give you a written estimate for the claim."),
-              ("Does a storm rebuild need a permit?", "Sometimes, depending on the address and what changes. We check your address and handle any permit that's needed."),
+              ("Does a storm rebuild need a permit?", "Sometimes, depending on the address and what changes. We check who governs your address and draw the fence diagram you'll submit with any permit application."),
               ("How fast can you get here?", "Call as soon as you can, and say so if cattle, horses or a pool are relying on the fence.")]),
 }

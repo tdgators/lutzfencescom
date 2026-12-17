@@ -6,13 +6,12 @@ unincorporated southeast Hillsborough County, with architectural review, many po
 preserve lots and higher-end homes; around it, Lithia and Pinecrest still have larger rural
 parcels and pasture. The angle is close-up craftsmanship: how a fence looks from three feet away
 (post caps, gate hardware, a straight top line along a pond bank, color picked to sit with the
-house and the neighbors), with the association's review handled as part of the job. Calm,
+house and the neighbors), with drawings supplied for the association's review. Calm,
 particular, a little proud of small details. Not Riverview's first-fence buyer's guide, not Wesley
 Chapel's one-visit planner, not North Tampa's refined HOA tone, not Westchase's "designed to pass
 review", not Starkey's kids-and-dogs warmth.
 
-Permits: every listed place is unincorporated Hillsborough County. Keep it hedged: "we check your
-address and handle any permit that's needed." No code numbers, heights or setbacks beyond the state
+Permits: every listed place is unincorporated Hillsborough County. Keep it hedged: "we check the rules for your address and provide the fence diagram if you need to apply for a permit." No code numbers, heights or setbacks beyond the state
 pool barrier law (Fla. Stat. 515.29 / 515.27). No FishHawk-specific fence rules are stated: no
 official FishHawk fence guideline was found online (Dec 2026), only that associations review
 exterior changes. No golf: no course was verified in FishHawk or Lithia. Never name manufacturers,
@@ -59,7 +58,7 @@ LOCAL_SECTION = dict(
 )
 
 COPY = dict(
-    hero_lead="Fences for FishHawk and Lithia homes that look as finished up close as the house does, with the association review taken care of along the way.",
+    hero_lead="Fences for FishHawk and Lithia homes that look as finished up close as the house does, with the drawings your association asks for.",
     why_local=("Owners Who Look at the Details", "Tom &amp; Kate Donnelly own 76 FENCE Tampa. On FishHawk jobs they care about the parts most people only notice later: the hinges, the caps, the line along the water."),
     about_lead="FishHawk Fencing is how 76 FENCE Tampa serves FishHawk Ranch and Lithia. Tom &amp; Kate Donnelly own it.",
     about_story=[
@@ -82,8 +81,8 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and can send your {town} association a certificate of insurance if it asks.",
     ],
     town_permit=[
-        "{town} is not inside any city, so Hillsborough County is the government that reviews fence work there, and the association usually reviews it before that. We check your address and handle any permit that's needed.",
-        "{town} lies in unincorporated Hillsborough County. Whether a permit applies can turn on the type of fence and what it surrounds, a pool in particular. We check your address and handle any permit that's needed.",
+        "{town} is not inside any city, so Hillsborough County is the government that reviews fence work there, and the association usually reviews it before that. We check the rules for your address and provide the fence diagram if you need to apply for a permit.",
+        "{town} lies in unincorporated Hillsborough County. Whether a permit applies can turn on the type of fence and what it surrounds, a pool in particular. We check the rules for your address and provide the fence diagram if you need to apply for a permit.",
     ],
 )
 
@@ -174,8 +173,8 @@ CONTENT = {
                 "Reviewers pay the closest attention where a fence faces a pond, preserve, trail or street. Our packet includes a marked survey, a drawing showing style, color and height, and product details, so the committee sees exactly what will stand there and where it ends.",
             ],
         },
-        "cta_title": "Want Us to Prepare the Packet?",
-        "cta_sub": "We'll assemble the application and set your install date once the approval is in hand.",
+        "cta_title": "Want Us to Prepare the Drawing?",
+        "cta_sub": "We'll give you the drawing and product details for your application and set your install date once the approval is in hand.",
         "meta_title": "FishHawk HOA Fence Approval | FishHawk Fencing",
         "meta": "How FishHawk Ranch and Lithia homeowners get association approval for a fence: current standards, pond lots and a complete application.",
     },
@@ -187,7 +186,7 @@ CONTENT = {
         "hero": {
             "eyebrow": "FishHawk Fencing · 76 FENCE Tampa",
             "h1": "A Fence Finished to Match the House",
-            "lead": "Clean lines along the pond, hardware that suits the home, color that sits right beside the stucco. We build FishHawk and Lithia fences to look good up close, and handle the association review for you.",
+            "lead": "Clean lines along the pond, hardware that suits the home, color that sits right beside the stucco. We build FishHawk and Lithia fences to look good up close, and give you the drawings for association review.",
             "cta": "Book a Design Visit",
             "badges": ["Detail-Driven Installs", "ARC Packets Handled",
                        '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Run by Its Owners"],
@@ -202,7 +201,7 @@ CONTENT = {
                 ("Finish Before Speed", "We'd rather re-set a post than leave it a hair off. Gates are hung to close on their own weight, and every cap and latch sits at the same height."),
                 ("Quotes in Plain Lines", "Footage, each gate, hardware upgrades and removal of any old fence appear as separate lines, so nothing is folded into one vague total."),
                 ("76-Week Workmanship Warranty", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> stands behind the installation; each maker warrants its own materials."),
-                ("Review and Permit Handled", "We prepare the association application and look after the county side. We check your address and handle any permit that's needed."),
+                ("Drawings for Your Review", "We prepare the drawing and product details for your association application, and for a county permit if you need one. We check the rules for your address and provide the fence diagram if you need to apply for a permit."),
                 ("Wisetack Financing", "Prefer to pay monthly? Ask about <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -218,7 +217,7 @@ CONTENT = {
             "intro": "Good-looking fences are mostly decided before the first hole is dug. This is the sequence we use.",
             "steps": [
                 ("1. Walk and Measure", "We walk the line with you, note grade changes, pond banks and gate traffic, and talk through style, color and hardware."),
-                ("2. Drawing and Review", "We prepare a drawing and product details for your association's architectural review and submit what it asks for."),
+                ("2. Drawing and Review", "We prepare a drawing and product details for your association's architectural review, ready for you to submit."),
                 ("3. Permit, Locate, Date", "Once approved, we check the county side and request the 811 locate. You get an install date in writing; if weather moves it, we call you and give you as much notice as we can."),
                 ("4. Build and Inspect", "The crew builds it, then we go over the fence with you: plumb posts, level tops, gates that swing and latch every time."),
             ],
@@ -335,15 +334,15 @@ CONTENT = {
     },
     "faqs": [
         ("Does my FishHawk association have to approve the fence?",
-         "Yes. Its architectural review signs off on a fence before installation, and a neighborhood association may add rules of its own. We draw the plan, attach the product sheets, and book the crew only after you have the approval letter."),
+         "Yes. Its architectural review signs off on a fence before installation, and a neighborhood association may add rules of its own. We draw the plan and gather the product sheets, you submit them, and we book the crew once you have the approval letter."),
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured. If your association wants a certificate of insurance, we'll send one."),
         ("Do I need a permit for a fence in FishHawk or Lithia?",
-         "Neither has a city government; Hillsborough County handles fence permitting for both. It can matter what kind of fence you're building and whether it surrounds a pool. We check your address and handle any permit that's needed."),
+         "Neither has a city government; Hillsborough County handles fence permitting for both. It can matter what kind of fence you're building and whether it surrounds a pool. We check the rules for your address and provide the fence diagram if you need to apply for a permit."),
         ("How do you handle a yard that slopes toward a pond?",
          "We either step the panels down the grade or rake them to follow it, depending on the material and the look you want. The aim is a top line that reads cleanly from the house and a bottom gap that stays consistent."),
         ("Can the fence color match my house or my neighbor's fence?",
-         "We bring samples and compare them against your trim, stucco and any fence next door. The final choice has to be one your association allows, and we include it in the application."),
+         "We bring samples and compare them against your trim, stucco and any fence next door. The final choice has to be one your association allows, and we note it in the details you submit."),
         ("Who handles the utility locate?",
          "We do. Under Florida's Chapter 556, a free 811 request has to go in at least 2 full business days ahead of digging, and we submit it for every job. The locators only mark public lines, so show us your sprinkler runs and any wiring to pool equipment."),
         ("When will my fence be installed?",
@@ -491,7 +490,7 @@ CONTENT = {
         "cta_title": "Plan a Fence for Your {town} Home",
         "cta_sub": "We'll walk the line, talk through finishes and send an itemized quote.",
         "meta_title": "{town} Fence Company | FishHawk Fencing by 76 FENCE Tampa",
-        "meta_description": "Fencing in {town}, FL: privacy, pool, pond-lot and gate fences from 76 FENCE Tampa, with association review and permits handled. Licensed and insured. Call 813-669-4555.",
+        "meta_description": "Fencing in {town}, FL: privacy, pool, pond-lot and gate fences from 76 FENCE Tampa, with drawings for association and permit reviews. Licensed and insured. Call 813-669-4555.",
         "snippet_suffix": ", finished for {town} homes.",
         "snippets": {
             "vinyl-fence": "Vinyl privacy with matched caps",
@@ -519,7 +518,7 @@ NEW_LOCAL = {
         tagline="Pool barriers in FishHawk that pass inspection and look like part of the design.",
         intro=["Around FishHawk a pool is usually the centerpiece of the backyard, so its fence should look deliberate rather than tacked on. It also has to satisfy the inspector before the pool is finished."],
         local=("Fitting the barrier into the yard", [
-            "We talk with you about the pool builder's timeline early, since the association has to approve the fence before it goes in. On pond and preserve lots, aluminum keeps the water in view; along a side yard, vinyl can screen the pool from the neighbors. We line up posts with the deck and landscaping so the barrier looks planned. FishHawk is unincorporated Hillsborough County, and we check your address and handle any permit that's needed.",
+            "We talk with you about the pool builder's timeline early, since the association has to approve the fence before it goes in. On pond and preserve lots, aluminum keeps the water in view; along a side yard, vinyl can screen the pool from the neighbors. We line up posts with the deck and landscaping so the barrier looks planned. FishHawk is unincorporated Hillsborough County, and we check the rules for your address and provide the fence diagram if you need to apply for a permit.",
         ])),
     "pool-fence-inspection-florida": dict(
         tagline="Getting a FishHawk pool barrier ready for its inspection.",
@@ -555,7 +554,7 @@ NEW_LOCAL = {
         tagline="Replacing a builder or worn fence in FishHawk.",
         intro=["Plenty of FishHawk homes still have the fence the builder installed. Over time owners want something better finished, sturdier or taller, or the old one starts to lean and fade."],
         local=("Upgrading the original", [
-            "A replacement is the time to fix what always bothered you: a gate in the wrong place, a color that never matched, a line that wandered along the pond. Your association will likely review the change, so we prepare the application. Removal and haul-away appear separately on your quote.",
+            "A replacement is the time to fix what always bothered you: a gate in the wrong place, a color that never matched, a line that wandered along the pond. Your association will likely review the change, so we prepare the drawing for your application. Removal and haul-away appear separately on your quote.",
         ])),
     "hurricane-fence-repair": dict(
         tagline="Storm damage repair for FishHawk and Lithia fences.",
@@ -631,7 +630,7 @@ NEW_VARIANTS = {
         glance=["Old fence removed", "New posts, set deeper", "Gates moved if needed", "Better finish and hardware", "Haul-away listed separately"],
         sections=[
             ("Repair or replace?", ["A cracked board or one loose post is a repair. When a whole section leans, or the color and style never suited the house, replacing it is usually the better investment."]),
-            ("What happens, step by step", ["We visit and quote, your association reviews the change, we handle any permit that applies, and then removal and installation usually happen on back-to-back days. You get an install date in writing; if weather moves it, we call you and give you as much notice as we can."]),
+            ("What happens, step by step", ["We visit and quote, you submit our drawing for association review and any permit that applies, and then removal and installation usually happen on back-to-back days. You get an install date in writing; if weather moves it, we call you and give you as much notice as we can."]),
             ("Upgrading at the same time", ["With the old fence coming out anyway, it's the ideal moment to change material, go taller, add a gate or pick better hardware, within your association's rules."]),
         ],
         faqs=[("Why does my builder fence lean?", "Often shallow posts, soft soil or rot at the ground line."),
@@ -645,6 +644,6 @@ NEW_VARIANTS = {
             ("Stronger the second time", ["When we rebuild, we can sink the posts further, upsize the corner and gate posts, and suggest a more open style for the exposed side of the yard where solid panels act like a sail."]),
         ],
         faqs=[("Will insurance pay for the damage?", "Only your policy and agent can answer that. We provide an itemized written estimate you can send in."),
-              ("Does rebuilding need a permit?", "Sometimes, depending on the property and how much is rebuilt. We check your address and handle any permit that's needed."),
+              ("Does rebuilding need a permit?", "Sometimes, depending on the property and how much is rebuilt. We check the rules for your address and provide the fence diagram if you need to apply for a permit."),
               ("When should I call you?", "As soon as it's safe to look, and sooner still if the pool is open or the dog has no secure yard.")]),
 }

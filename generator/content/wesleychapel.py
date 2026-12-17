@@ -22,7 +22,7 @@ TOWNS = [
 ]
 
 COPY = dict(
-    hero_lead="A clear plan, a written scope and an install date in writing for Wesley Chapel fences — HOA paperwork included.",
+    hero_lead="A clear plan, a written scope and an install date in writing for Wesley Chapel fences, with drawings for your HOA.",
     why_local=("Owner-Operated", "76 FENCE Tampa is owned and run by Tom &amp; Kate Donnelly, who answer for every Wesley Chapel job."),
     about_lead="Wesley Chapel Fencing is the Wesley Chapel and Wiregrass team of 76 FENCE Tampa.",
     about_story=["Wesley Chapel Fencing is part of 76 FENCE Tampa, owned by Tom &amp; Kate Donnelly."],
@@ -39,7 +39,7 @@ COPY = dict(
     town_why=[
         "Tom &amp; Kate Donnelly own and run {brand}, so a {town} homeowner with a question reaches the people who made the plan.",
         "Each {town} fence is covered by the manufacturer's material warranty and by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
-        "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we sort out any Pasco County permit a {town} job needs.",
+        "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we provide the fence diagram for any Pasco County permit a {town} job needs.",
     ],
     town_permit=[
         "{town} sits in unincorporated Pasco County, so there's no city permit office involved; any permit your fence needs is a Pasco County permit. Requirements depend on the fence and the lot, and we check them for your address.",
@@ -120,7 +120,7 @@ CONTENT = {
             "h1": "Wesley Chapel Fences, Planned and Built on Schedule",
             "lead": "One site visit, one written quote, one HOA packet, one install date. We fence Wesley Chapel's newer communities without the back-and-forth.",
             "cta": "Book a Site Visit",
-            "badges": ["Written Scope &amp; Quote", "HOA Packet Prepared", '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>'],
+            "badges": ["Written Scope &amp; Quote", "HOA Drawing Prepared", '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>'],
         },
         "process": {
             "eyebrow": "The Plan",
@@ -129,7 +129,7 @@ CONTENT = {
             "steps": [
                 ("1. Site Visit", "We walk the lot, measure, mark gates and check your survey for easements and pond setbacks."),
                 ("2. Written Scope", "You get a quote that lists material, height, color, gates and footage, line by line."),
-                ("3. HOA &amp; County", "We prepare the HOA submission and confirm what Pasco County needs for your address."),
+                ("3. HOA &amp; County", "We prepare the drawing for your HOA submission and confirm what Pasco County needs for your address."),
                 ("4. Install", "Once you're approved, we set a date, build the fence and leave the site clean."),
             ],
         },
@@ -164,8 +164,8 @@ CONTENT = {
                 ("Licensed &amp; Insured", LICENSED),
                 ("Line-Item Quotes", "Footage, gates, hardware and removal are listed separately, so you can see exactly what you're paying for."),
                 ("76-Week Workmanship Warranty", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers the install; the manufacturer covers the materials."),
-                ("HOA Submissions Prepared", "Drawings, product details and a marked-up survey, ready for your review committee."),
-                ("Pasco County Permits", "We check what Pasco County requires for your fence and file any permit it needs."),
+                ("HOA Drawings Prepared", "Drawings, product details and a marked-up survey, ready for your review committee."),
+                ("Pasco County Permits", "We check what Pasco County requires for your fence and give you the diagram for any permit you submit."),
                 ("Wisetack Financing", "Spread the cost into monthly payments with <a href=\"financing.html\">Wisetack financing</a>."),
             ],
         },
@@ -225,13 +225,13 @@ CONTENT = {
     },
     "faqs": [
         ("Does my Wesley Chapel HOA have to approve the fence?",
-         "Almost certainly. Most Wesley Chapel communities have fence guidelines and a review step before anything goes in. We prepare the submission for you; our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> explains what's usually included."),
+         "Almost certainly. Most Wesley Chapel communities have fence guidelines and a review step before anything goes in. You submit it, and we give you the fence drawing and product details; our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> explains what's usually included."),
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, including general liability and workers' compensation. Ask and we'll send a certificate of insurance."),
         ("Who issues fence permits in Wesley Chapel?",
-         "Wesley Chapel is unincorporated, so it's Pasco County, not a city. Whether your fence needs a permit depends on what you're building and where, and pool barriers have their own rules. We check for your address and handle any permit that's required."),
+         "Wesley Chapel is unincorporated, so it's Pasco County, not a city. Whether your fence needs a permit depends on what you're building and where, and pool barriers have their own rules. We check for your address and give you a fence diagram to submit if one is required."),
         ("How long does the whole process take?",
-         "On site, most residential fences take one to two days. The overall timeline is usually set by HOA review and any county permit, so we start the paperwork as soon as you approve the quote."),
+         "On site, most residential fences take one to two days. The overall timeline is usually set by HOA review and any county permit, so we get you the drawings as soon as you approve the quote."),
         ("Can you replace the fence the builder put in?",
          "Yes. We remove the old fence and set new posts and panels, often back to back on the same day. It's also a good moment to change material or add a gate, if your HOA allows it."),
         ("What fence works on a pond or preserve lot?",
@@ -365,7 +365,7 @@ CONTENT = {
         "cta_title": "Book a {town} Site Visit",
         "cta_sub": "We'll measure the lot and send a line-item quote.",
         "meta_title": "{town} Fence Installation | Wesley Chapel Fencing by 76 FENCE Tampa",
-        "meta_description": "Fence installation in {town}, FL with written quotes, HOA packets and Pasco County permits handled. 76 FENCE Tampa, licensed and insured. Call 813-669-4555.",
+        "meta_description": "Fence installation in {town}, FL with written quotes, and fence drawings for your HOA and any Pasco County permit. 76 FENCE Tampa, licensed and insured. Call 813-669-4555.",
         "snippet_suffix": ", built for {town} lots.",
         "snippets": {
             "vinyl-fence": "Low-upkeep vinyl privacy",
@@ -388,7 +388,7 @@ CONTENT = {
     },
     "hoa_guide": {
         "title": "HOA Fence Approval in Wesley Chapel",
-        "lead": "What Wesley Chapel associations usually ask for, and how we put the submission together.",
+        "lead": "What Wesley Chapel associations usually ask for, and what we provide for your submission.",
         "local": {
             "title": "How It Usually Works Here",
             "paragraphs": [
@@ -397,7 +397,7 @@ CONTENT = {
             ],
         },
         "intro": "Wesley Chapel associations generally want to see the fence before it's built: what it's made of, how tall it is, what color, and exactly where it runs on the lot. Here's how the process typically goes and what to include.",
-        "cta_title": "We'll Assemble Your HOA Submission",
+        "cta_title": "We'll Prepare Your HOA Drawing",
         "cta_sub": "Drawings, product details and a marked survey, then the install once you're approved.",
     },
 }
@@ -438,7 +438,7 @@ NEW_LOCAL = {
         tagline="Puppy picket aluminum for Wesley Chapel yards.",
         intro=["If you have a small dog and a lot that backs onto water or woods, puppy picket aluminum is the straightforward fix: the open fence your HOA expects, with the gaps closed down low."],
         local=("Open fences on water and preserve lots", [
-            "Many Wesley Chapel associations call for open aluminum along ponds and preserves. Puppy picket panels look like the standard style from a distance, so they usually fit the guidelines. We confirm that with your HOA before we order, and we check the survey for easements on the back line.",
+            "Many Wesley Chapel associations call for open aluminum along ponds and preserves. Puppy picket panels look like the standard style from a distance, so they usually fit the guidelines. Confirm that with your HOA before we order, and we'll check your survey for easements on the back line.",
         ])),
     "fence-replacement": dict(
         tagline="Replace the builder fence in Wesley Chapel.",
@@ -459,7 +459,7 @@ NEW_VARIANTS = {
         glance=["Meets Florida pool barrier law", "Scheduled with your pool builder", "Gates that close and latch alone", "Aluminum for pond lots", "HOA-approved style"],
         sections=[
             ("The rules in brief", [f"Under Florida law, a residential pool barrier is at least 4 feet tall on the outside, surrounds the pool, sits back from the water and gives a small child no way under, through or over ({LAW}). Gates swing away from the pool and close and latch by themselves, with the release out of a child's reach."]),
-            ("Timing it with the pool", ["Tell us when your pool is scheduled. We submit to the HOA early and book the install so the barrier is finished before the pool's final inspection."]),
+            ("Timing it with the pool", ["Tell us when your pool is scheduled. We get you the HOA drawing early and book the install so the barrier is finished before the pool's final inspection."]),
             ("Material choice", ["Aluminum is the most common pick on pond and preserve lots because it keeps the view. Vinyl suits yards where privacy from the neighbors matters more. Either way, the outside face gives no footholds."]),
         ],
         faqs=[("Does my whole yard fence count as the pool barrier?", "It can, if it surrounds the pool and every part, including each gate, meets the barrier requirements."),
@@ -517,7 +517,7 @@ NEW_VARIANTS = {
               ("Can it be added to my current aluminum fence?", "Sometimes. Send a photo and we'll check your style."),
               ("Does it cost more than standard aluminum?", "Somewhat, because each panel has more pickets. Your quote shows both.")]),
     "fence-replacement": dict(
-        glance=["Builder fence removed", "Posts reset at proper depth", "Heavier panels", "HOA submission prepared", "Removal listed on the quote"],
+        glance=["Builder fence removed", "Posts reset at proper depth", "Heavier panels", "HOA drawing prepared", "Removal listed on the quote"],
         sections=[
             ("Replace or repair", ["A few bad boards or one leaning post can be repaired. Posts moving along the whole run, or panels pulling loose in several spots, point to replacement."]),
             ("The order of work", ["Site visit and quote, HOA submission, any county permit, then removal and installation, usually back to back."]),

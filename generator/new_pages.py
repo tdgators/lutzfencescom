@@ -37,7 +37,7 @@ BASE = {
             ("How tall does a pool fence need to be in Florida?", "Florida law requires a residential pool barrier to be at least 4 feet high on the outside. Your city, county or HOA can require more, so we confirm the local rule for your address before we build."),
             ("Can my existing yard fence be my pool barrier?", "Sometimes. Florida allows a yard enclosure to serve as the pool barrier if it surrounds the pool and meets every barrier requirement, including the gates. Many older fences need gate hardware or repairs before they qualify."),
             ("Which way does a pool gate have to swing?", "Outward, away from the pool. It also has to close and latch on its own, with the latch release on the pool side out of a young child's reach."),
-            ("Do you handle the permit?", "In most cases, yes. We manage the permit and schedule around your pool inspection so the barrier is ready when the inspector arrives."),
+            ("Who submits the permit?", "You submit the permit as the property owner, with the fence diagram we give you, and we schedule around your pool inspection so the barrier is ready when the inspector arrives."),
         ],
         related=["pool-fence-inspection-florida", "aluminum-fence", "vinyl-fence", "fence-gates", "hoa-fence-approval-guide", "financing"],
     ),
@@ -188,15 +188,15 @@ BASE = {
         name="Fence Replacement", kicker="Services", photo="fence-replacement.webp",
         photo_alt="Long new cedar shadowbox privacy fence along a backyard lawn",
         meta_title="Fence Replacement in {city}, FL | {brand}",
-        meta="Old fence leaning, rotting or storm-damaged? {brand} removes it and installs a new fence in {city}, FL, with the permit and HOA paperwork handled.",
-        glance=["Old fence removal and haul-away available", "Back-to-back removal and install", "Permit and HOA paperwork handled",
+        meta="Old fence leaning, rotting or storm-damaged? {brand} removes it and installs a new fence in {city}, FL, with a fence diagram for your permit or HOA.",
+        glance=["Old fence removal and haul-away available", "Back-to-back removal and install", "Diagram for permit and HOA",
                 "Upgrade the material or keep the look", "Workmanship warranty on the new fence"],
         sections=[
             ("Repair or replace?", [
                 "If a few boards, a gate or one or two posts are the problem, a <a href=\"fence-repair.html\">repair</a> usually makes sense. When posts are rotting at ground level across the fence, panels are leaning in several places, or the fence is near the end of its life, replacement is the better value. Patching an old fence over and over usually costs more in the end.",
             ]),
             ("How a replacement works", [
-                "We start with a free estimate and confirm your property lines, then handle the HOA application and permit where they're needed. On install day, the old fence comes down and the new one goes up, usually back to back so your yard isn't open for long. If you have a pool or pets, tell us and we'll plan the swap to keep the yard secure. Removal and haul-away of the old fence can be included in your quote.",
+                "We start with a free estimate and confirm your property lines from your survey, then give you the diagram for your HOA application and permit where they're needed. On install day, the old fence comes down and the new one goes up, usually back to back so your yard isn't open for long. If you have a pool or pets, tell us and we'll plan the swap to keep the yard secure. Removal and haul-away of the old fence can be included in your quote.",
             ]),
             ("A chance to upgrade", [
                 "A replacement is the easiest time to change materials. Many homeowners move from wood to vinyl or aluminum to get out of the stain-and-repair cycle, or go taller for privacy where the code and HOA allow it. If you like the look you have, we can match it with longer-lasting materials.",
@@ -204,7 +204,7 @@ BASE = {
         ],
         faqs=[
             ("Can you reuse my old fence posts?", "Usually not. Old posts are often the weakest part of the fence, and setting new posts is what makes the new fence last."),
-            ("Do I need a permit to replace a fence?", "It depends on where you live and what you're building. We check the rules for your address and handle the permit when one is needed."),
+            ("Do I need a permit to replace a fence?", "It depends on where you live and what you're building. We check the rules for your address and give you a fence diagram to submit when a permit is needed."),
             ("How long does a fence replacement take?", "Most residential replacements take one to two days on site, once the permit and any HOA approval are in hand."),
         ],
         related=["fence-repair", "vinyl-fence", "wood-fence", "aluminum-fence", "hoa-fence-approval-guide", "warranty"],

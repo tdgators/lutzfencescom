@@ -11,7 +11,7 @@ Not Spring Hill's neighborly honest-price tone, not Wesley Chapel's crisp-planne
 privacy-from-roads tone, not Valrico's porch-to-acre tone, not Brooksville's rural practical tone.
 Permits: the City of Zephyrhills is incorporated (Wikipedia: incorporated 1914), so homes inside city
 limits go through the city; the CDPs and other unincorporated areas go through Pasco County. Keep the
-wording hedged ("we check your address and handle any permit that's needed"). Never name
+wording hedged ("we find out what your address needs and give you a fence diagram to submit if a permit is required"). Never name
 manufacturers or quote code numbers, heights or setbacks beyond the pool statute. Licensing and
 insurance wording must match sites.py. Territory FL40/FL42.
 
@@ -74,9 +74,9 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we confirm the rules for your {town} address before we draw anything.",
     ],
     town_permit=[
-        "Fence permits around {town} come from either the City of Zephyrhills or Pasco County, depending on which side of the city line the address sits. We check your address and handle any permit that's needed.",
+        "Fence permits around {town} come from either the City of Zephyrhills or Pasco County, depending on which side of the city line the address sits. We find out what your address needs and give you a fence diagram to submit if a permit is required.",
         "Beyond the permit, many {town} homes answer to a community office or an association with its own standards. We ask for those rules early so the fence you pick is one that can actually be approved.",
-        "Whether your {town} home falls under the city or the county, what a fence needs depends on its type, where it stands on the lot and whether it protects a pool. We check your address and handle any permit that's needed.",
+        "Whether your {town} home falls under the city or the county, what a fence needs depends on its type, where it stands on the lot and whether it protects a pool. We find out what your address needs and give you a fence diagram to submit if a permit is required.",
     ],
 )
 
@@ -183,7 +183,7 @@ CONTENT = {
             "h1": "Old Zephyrhills, New Zephyrhills, the Right Fence for Both",
             "lead": "An in-town bungalow, a home in a 55+ community, a new build and a few acres outside the city each play by different rules. We figure out yours first, then build the fence that fits.",
             "cta": "Request a Free Visit",
-            "badges": ["City &amp; County Rules Checked", "Community Approvals Handled",
+            "badges": ["City &amp; County Rules Checked", "Drawings for Community Approval",
                        '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Owner-Run Business"],
         },
         "local": LOCAL_SECTION,
@@ -193,7 +193,7 @@ CONTENT = {
             "intro": "Zephyrhills Fencing is 76 FENCE Tampa, owned by Tom &amp; Kate Donnelly and part of the national 76 FENCE network.",
             "items": [
                 ("Licensed &amp; Insured", LICENSED),
-                ("City or County, Sorted", "Homes inside city limits go through the City of Zephyrhills; the rest go through Pasco County. We check your address and handle any permit that's needed."),
+                ("City or County, Sorted", "Homes inside city limits go through the City of Zephyrhills; the rest go through Pasco County. We find out what your address needs and give you a fence diagram to submit if a permit is required."),
                 ("Community Rules Respected", "We ask for park, 55+ or association rules up front, so the fence you choose is one that can be approved."),
                 ("76-Week Workmanship Warranty", "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers how we built it; manufacturers cover the materials."),
                 ("Easy for Part-Year Residents", "Tell us when you're in town and when you're not, and we'll plan the visit, approvals and install around those dates."),
@@ -213,7 +213,7 @@ CONTENT = {
             "steps": [
                 ("Sort Out the Rules", "We confirm whether you're inside city limits or in the county, and whether a park, 55+ community or association has its own standards."),
                 ("Visit &amp; Measure", "We look at the house, the yard, the neighbors and anything the fence has to work around, then talk through what you need it to do."),
-                ("Quote &amp; Approvals", "You get a written quote and drawing. We handle any permit that's needed and help with community or association paperwork."),
+                ("Quote &amp; Approvals", "You get a written quote and drawing. We give you the fence diagram for any permit, community or association request you submit."),
                 ("Build &amp; Walk Through", "The crew installs, cleans up and walks the finished fence with you, testing every gate before we leave."),
             ],
         },
@@ -329,7 +329,7 @@ CONTENT = {
     },
     "faqs": [
         ("Who issues fence permits in Zephyrhills, the city or the county?",
-         "It depends on the address. Homes inside Zephyrhills city limits go through the City of Zephyrhills, and homes in the surrounding unincorporated areas go through Pasco County. Plenty of addresses with a Zephyrhills mailing address are actually in the county. We check your address and handle any permit that's needed."),
+         "It depends on the address. Homes inside Zephyrhills city limits go through the City of Zephyrhills, and homes in the surrounding unincorporated areas go through Pasco County. Plenty of addresses with a Zephyrhills mailing address are actually in the county. We find out what your address needs and give you a fence diagram to submit if a permit is required."),
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, with general liability and workers' compensation. We're happy to send a certificate of insurance."),
         ("I live in a 55+ or manufactured-home community. Can I put up a fence?",
@@ -337,7 +337,7 @@ CONTENT = {
         ("My house is near downtown. Is there anything extra to consider?",
          "Possibly. Zephyrhills has a downtown historic district, and the city has a preservation board that reviews changes to some properties there. If your home is in that area, we'll find out whether any extra review applies before we pick a style."),
         ("I'm in a new subdivision. What should I do before choosing a fence?",
-         "Find your association's fence guidelines; they usually spell out allowed materials, colors and placement. Many associations also want a drawing and product sheet with the request. We prepare those for you and schedule once you have approval."),
+         "Find your association's fence guidelines; they usually spell out allowed materials, colors and placement. Many associations also want a drawing and product sheet with the request. We prepare those for you to submit, and schedule once you have approval."),
         ("What fence works best for a dog?",
          "For most dogs, a solid vinyl privacy fence or aluminum with puppy picket panels does the job. Bigger jumpers need more height, and diggers benefit from wire buried along the bottom. Self-closing gates matter most, since an open gate is how most dogs get out."),
         ("Do you fence rental properties?",
@@ -347,7 +347,7 @@ CONTENT = {
         ("Can you fence acreage or horse property outside town?",
          "Yes. Board fence, split rail with wire, woven wire and chain link all have a place on larger lots, along with wide gates for trucks and trailers. Tell us what you keep on the land and we'll suggest a layout."),
         ("I'm only here part of the year. Can you still do the job?",
-         "Yes. Let us know your dates and we'll arrange the site visit while you're here, then handle the approvals and keep you updated by phone or email through the install."),
+         "Yes. Let us know your dates and we'll arrange the site visit while you're here, give you the drawings for any approval, and keep you updated by phone or email through the install."),
         ("What does your warranty cover?",
          "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers problems with how we installed the fence. The materials are covered separately by their manufacturer."),
         ("Do you offer financing?",
@@ -529,7 +529,7 @@ NEW_LOCAL = {
         tagline="Pool enclosures for Zephyrhills homes, in town, in communities and in new subdivisions.",
         intro=["Every residential pool in Florida needs a proper barrier, but who reviews it depends on where you live. Homes inside city limits go through the City of Zephyrhills; homes outside go through Pasco County. Communities and associations may add their own style rules on top."],
         local=("Pools in new subdivisions and communities", [
-            "In a new subdivision, the pool and the fence often go in close together, and the association usually wants to see the fence before it's built. We coordinate with your pool builder's schedule, prepare the approval package, and plan the enclosure so it's done in time for the final inspection. In 55+ and manufactured-home communities, ask the office first whether a pool fence needs its own approval.",
+            "In a new subdivision, the pool and the fence often go in close together, and the association usually wants to see the fence before it's built. We coordinate with your pool builder's schedule, prepare the drawing and product details for your approval request, and plan the enclosure so it's done in time for the final inspection. In 55+ and manufactured-home communities, ask the office first whether a pool fence needs its own approval.",
         ])),
     "pool-fence-inspection-florida": dict(
         tagline="Get a Zephyrhills pool barrier ready for inspection.",
@@ -577,10 +577,10 @@ NEW_LOCAL = {
 
 NEW_VARIANTS = {
     "pool-fence": dict(
-        glance=["Built to Florida's barrier law", "City or county review handled", "Self-closing, self-latching gates", "Aluminum or vinyl", "Community styles followed"],
+        glance=["Built to Florida's barrier law", "City or county rules checked", "Self-closing, self-latching gates", "Aluminum or vinyl", "Community styles followed"],
         sections=[
             ("The legal basics", [f"Florida's residential pool barrier statute calls for a barrier at least 4 feet tall measured on the outside, surrounding the pool, with no gaps a young child could get through and nothing to climb, placed away from the water's edge ({LAW}). Gates have to open away from the pool, close and latch on their own, and keep the release beyond a child's reach."]),
-            ("Timing with your pool builder", ["Tell us when the pool is expected to be finished. We schedule the fence to be complete before final inspection and start any community or association review early."]),
+            ("Timing with your pool builder", ["Tell us when the pool is expected to be finished. We schedule the fence to be complete before final inspection, and get you the drawing early for any community or association review."]),
             ("Picking a material", ["Aluminum keeps the yard open to view, and vinyl gives privacy. Whichever you choose, the outside face can't offer easy hand- or footholds."]),
         ],
         faqs=[("Can my existing fence count as the pool barrier?", "Sometimes, if it meets every requirement, including the gates. Often a dedicated enclosure is simpler."),
@@ -641,7 +641,7 @@ NEW_VARIANTS = {
         glance=["Tear-out and disposal included", "Fresh posts throughout", "A chance to rethink the layout", "Lower-upkeep options", "Itemized quote"],
         sections=[
             ("Signs it's time", ["Look down the fence line from one end. If it wanders, if several posts wobble when you push them, or if you're replacing boards every season, you're paying to keep a fence alive that has reached the end of its life."]),
-            ("What happens, in order", ["We visit and quote, sort out any city or county permit and community sign-off, then take down the old fence and put up the new one in the same stretch of days, so pets and pools aren't left open."]),
+            ("What happens, in order", ["We visit and quote, you submit our diagram for any permit or community sign-off, then we take down the old fence and put up the new one in the same stretch of days, so pets and pools aren't left open."]),
             ("Trading up", ["Many Zephyrhills owners use a replacement to move from wood to vinyl, add a wider gate for a mower or golf cart, or switch to a style a community now prefers. We check what the rules allow before you decide."]),
         ],
         faqs=[("Is replacing cheaper than fixing it piece by piece?", "Over a few years it often is, once most of the posts are failing. We'll give you an honest read on which makes sense."),

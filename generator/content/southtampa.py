@@ -58,13 +58,13 @@ CONTENT = {
 
     "home": {
         "meta_title": "South Tampa Fence | Fences for Hyde Park, Palma Ceia & Davis Islands — 76 FENCE Tampa",
-        "meta_description": "Fence design, installation, and replacement for South Tampa homes in Hyde Park, Palma Ceia, Davis Islands, and nearby. City permits handled. 813-669-4555.",
+        "meta_description": "Fence design, installation, and replacement for South Tampa homes in Hyde Park, Palma Ceia, Davis Islands, and nearby. City permit diagrams. 813-669-4555.",
         "hero": {
             "eyebrow": "South Tampa Fence · 76 FENCE Tampa",
             "h1": "Fences That Suit South Tampa Homes",
             "lead": "Courtyard, pool, and privacy fencing designed around the architecture, new or in place of a tired fence that no longer does the house justice. We take the old one down, clear it off the lot, and build its successor, from Hyde Park bungalows to bayside homes on Davis Islands.",
             "cta": "Request an Estimate",
-            "badges": ["City of Tampa Permits Handled", "Old Fence Taken Down &amp; Cleared Out",
+            "badges": ["City of Tampa Permit Help", "Old Fence Taken Down &amp; Cleared Out",
                        '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Fully Insured"],
         },
         "local": {
@@ -82,7 +82,7 @@ CONTENT = {
             "eyebrow": "start here",
             "title": "Request an In-Home Estimate",
             "intro": "Share your address and a few details. We'll visit, measure, and talk through options that fit the house and the lot.",
-            "points": ["Design suited to your home's architecture", "City of Tampa permit handled", "Historic-district review checked", "Written estimate, no obligation"],
+            "points": ["Design suited to your home's architecture", "City of Tampa permit diagram", "Historic-district review checked", "Written estimate, no obligation"],
         },
         "styles": {
             "eyebrow": "find your style",
@@ -102,7 +102,7 @@ CONTENT = {
             "intro": "South Tampa Fence is part of 76 FENCE Tampa, owned and operated by Tom &amp; Kate Donnelly.",
             "items": [
                 ("Licensed &amp; Insured", LICENSED),
-                ("Permits Handled", "Inside Tampa city limits, fence work generally needs a City of Tampa permit. We take care of it."),
+                ("Permit Diagrams Provided", "Inside Tampa city limits, fence work generally needs a City of Tampa permit. You submit it, and we give you the fence diagram."),
                 ("76-Week Workmanship Warranty", "Every fence carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> and the manufacturer's warranty."),
                 ("Owner-Operated", "You work directly with the owners, from estimate to final walkthrough."),
                 ("Careful on Tight Sites", "We plan access, protect landscaping, and keep a tidy site on close-set lots."),
@@ -144,7 +144,7 @@ CONTENT = {
         "owners_eyebrow": "the owners",
         "owners_title": "Tom &amp; Kate Donnelly",
         "tom": "Tom spent more than two decades in information technology for the finance and banking industries, as a principal engineer and as a leader of global teams. He brings a careful, detail-first approach to designing each South Tampa project.",
-        "kate": "Kate spent more than two decades as a federal intelligence analyst and holds a master's degree. She oversees permits, reviews, and scheduling, so the paperwork side of your project is handled thoroughly.",
+        "kate": "Kate spent more than two decades as a federal intelligence analyst and holds a master's degree. She keeps track of permits, reviews, and scheduling, so you always know what's needed and what comes next.",
         "cta_title": "Start With a Conversation",
         "cta_sub": "Request an in-home estimate and we'll talk through what suits your home.",
         "meta": "Meet Tom and Kate Donnelly of 76 FENCE Tampa and South Tampa Fence, serving Hyde Park, Palma Ceia, Davis Islands, and South Tampa.",
@@ -168,7 +168,7 @@ CONTENT = {
     },
     "faqs": [
         ("Do I need a permit for a fence in South Tampa?",
-         "South Tampa is inside Tampa city limits, where fence work generally requires a City of Tampa permit. We check the requirements for your address and handle the permit."),
+         "South Tampa is inside Tampa city limits, where fence work generally requires a City of Tampa permit. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and carries general liability and workers' compensation insurance. We can provide a certificate of insurance."),
         ("My home is in a historic district. Does that change anything?",
@@ -305,7 +305,7 @@ CONTENT = {
         "cta_title": "Request a {town} Estimate",
         "cta_sub": "An in-home visit and written estimate — free.",
         "meta_title": "{town} Fence Company | South Tampa Fence — 76 FENCE Tampa",
-        "meta_description": "Fence design and installation in {town}, Tampa, from 76 FENCE Tampa. City of Tampa permits handled. Licensed and insured. Call 813-669-4555.",
+        "meta_description": "Fence design and installation in {town}, Tampa, from 76 FENCE Tampa. City of Tampa permit diagrams. Licensed and insured. Call 813-669-4555.",
         "snippet_suffix": ", suited to {town} homes.",
         "snippets": {
             "vinyl-fence": "Low-maintenance vinyl privacy",

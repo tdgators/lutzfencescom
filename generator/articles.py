@@ -274,7 +274,7 @@ ARTICLES = {
                 meta_title="How to Choose a Fence Contractor in Lutz, FL | {brand}",
                 meta="How to compare fence companies in Lutz and Land O' Lakes: licensing and insurance, written proposals, post depth and concrete, removal, permits, HOA paperwork, warranty and payment terms.",
                 intro=["Most people only hire a fence company once or twice, so it's hard to know what a good one looks like. Prices can differ quite a bit between quotes, and it isn't always clear why. These are the questions we'd ask if we were the ones hiring, and the things we put in our own proposals so you can compare."],
-                glance=["Check licensing and insurance", "Get every quote in writing", "Ask how the posts are set", "Know who handles permits and the HOA", "Read the warranty before you sign"],
+                glance=["Check licensing and insurance", "Get every quote in writing", "Ask how the posts are set", "Know who submits permits and HOA requests", "Read the warranty before you sign"],
                 sections=[
                     ("Licensing and insurance", [
                         "Ask which counties the company is licensed in and ask for a certificate of insurance. A crew working in your yard should be covered if someone gets hurt or something gets damaged. We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we'll send the certificate if you ask.",
@@ -287,7 +287,7 @@ ARTICLES = {
                         "Posts are what keep a fence standing in a summer storm. Ask how deep they're set, whether they go in concrete, and how far apart they'll be. Ask what the gate posts are like too, since gates take the most strain. Lutz has a mix of sandy soil and low, wet spots, and a good installer will tell you how they handle both.",
                     ]),
                     ("Permits, the HOA and digging", [
-                        "Ask who pulls the permit, if one is needed, and who prepares the HOA paperwork. Ask whether they call in a utility locate before digging, which Florida law requires. Our guide to <a href=\"fence-guides/call-811-before-you-dig.html\">calling 811 before you dig</a> explains how that works.",
+                        "Ask whether a permit is needed, who submits it, and what drawings you'll get for the permit and the HOA. Ask whether they call in a utility locate before digging, which Florida law requires. Our guide to <a href=\"fence-guides/call-811-before-you-dig.html\">calling 811 before you dig</a> explains how that works.",
                     ]),
                     ("Warranty, schedule and payment", [
                         "Get the warranty in writing and read what it covers, for how long, and what voids it. Ask how the schedule works. We give you an install date in writing, and if weather moves it, we call you and give you as much notice as we can.",
@@ -335,7 +335,7 @@ ARTICLES = {
                         "Front fences look best with something growing along them. Set the fence back far enough from the sidewalk to plant on the street side if you'd like, and leave space behind it for shrubs or flowers. Keep sprinkler heads aimed away from wood so the bottom of the fence stays dry.",
                     ]),
                     ("Check the rules first", [
-                        "Inside Tampa city limits, front-yard fences have their own rules on height and placement, and corner lots and driveways can have visibility requirements. Some streets are also in historic districts with their own review. We check what applies to your address and handle any permit that's needed before anything is built.",
+                        "Inside Tampa city limits, front-yard fences have their own rules on height and placement, and corner lots and driveways can have visibility requirements. Some streets are also in historic districts with their own review. We check what your address needs, and give you the fence diagram for any permit you submit before anything is built.",
                     ]),
                 ],
                 faqs=[
@@ -502,7 +502,7 @@ ARTICLES = {
                     ]),
                     ("Where the fence can go", [
                         "The land along a road often includes a strip that belongs to the county or the road, not to you, even if you've been mowing it for years. Your survey shows where your lot ends. There may also be a utility easement along the back line. We check the survey and build on your side of the line.",
-                        "On corner lots and near driveways, visibility rules can limit fence height so drivers can see each other. We check what applies at your address and handle any permit that's needed.",
+                        "On corner lots and near driveways, visibility rules can limit fence height so drivers can see each other. We check what your address needs, and give you the fence diagram for any permit you submit.",
                     ]),
                     ("Living with a fence on a busy road", [
                         "A solid fence facing a road catches wind, so posts and footings matter more here. Road dust and exhaust leave a film that shows most on white vinyl, so a darker color or wood stain can hide it better. A rinse with the hose a couple of times a year keeps any finish looking clean.",
@@ -544,7 +544,7 @@ ARTICLES = {
                     ]),
                     ("The land itself", [
                         "Rolling pasture, low wet spots and old fence rows all affect where posts go. Low ground stays soft in the rainy season, and old fence lines often hide buried wire and stumps. We walk the line with you before quoting so the plan fits the ground.",
-                        "Many addresses with a Dade City mailing label are outside city limits in unincorporated Pasco County. We check your address and handle any permit that's needed.",
+                        "Many addresses with a Dade City mailing label are outside city limits in unincorporated Pasco County. We check what your address needs, and give you the fence diagram for any permit you submit.",
                     ]),
                     ("Keep an eye on it", [
                         "Walk the fence after big storms and when you move animals between pastures. Look for fallen limbs on the wire, posts starting to tip, slack strands and gaps under the bottom wire where the ground has washed out. Fixing a small gap today is easier than rounding up cattle on the road tomorrow.",
@@ -596,7 +596,7 @@ ARTICLES = {
                 faqs=[
                     ("Can I fence all the way to the water?", "Usually not. The land near the pond is often owned by the HOA or a CDD, or covered by an easement. Your survey and community rules decide where the fence can go."),
                     ("Do pond lots have to use aluminum?", "Many associations require open fencing on water-facing lots, and aluminum is the usual choice. Check your guidelines; we confirm before ordering."),
-                    ("Who handles the permit?", "Wesley Chapel is in unincorporated Pasco County. We check what your address needs and handle any permit that's needed."),
+                    ("Who submits the permit?", "You do, as the property owner. Wesley Chapel is in unincorporated Pasco County, so any permit goes to the county. We check what your address needs, and give you the fence diagram for any permit you submit."),
                 ],
                 related=[R_ALUMINUM, R_HOA_GUIDE, R_DOG],
             ),
@@ -632,13 +632,13 @@ ARTICLES = {
                     ]),
                     ("Build it in phases if you need to", [
                         "You don't have to build everything at once. A common approach is to do the pool barrier and the yard first, then the pasture or back line later. Laying out the full plan now means the first phase leaves the right gate openings and corner posts for the next.",
-                        "Depending on the property, there may be an HOA, deed restrictions or neither. We check your address and handle any permit that's needed.",
+                        "Depending on the property, there may be an HOA, deed restrictions or neither. We check what your address needs, and give you the fence diagram for any permit you submit.",
                     ]),
                 ],
                 faqs=[
                     ("Can you quote the yard and the acreage together?", "Yes. We walk the whole property and send one written quote that breaks out each section, so you can build it all at once or in phases."),
                     ("What's the most affordable fence for a few acres?", "Wire field fence usually costs the least per foot for long runs. Board and split rail cost more but look more finished near the road or house."),
-                    ("Do I need a survey for a long back-line fence?", "It's strongly recommended. If the corner markers can't be found, a surveyor can re-stake them before we build."),
+                    ("Do I need a survey for a long back-line fence?", "Yes. We need a copy of your property survey to confirm the property lines. If the corner markers can't be found, a surveyor can re-stake them before we build."),
                 ],
                 related=[R_SPLIT, R_GATES, R_PRIVACY],
             ),
@@ -720,7 +720,7 @@ ARTICLES = {
                 faqs=[
                     ("Which fence color goes best with a stucco home?", "It depends on the stucco and trim. Black and bronze tend to blend into landscaping; white and tan stand out more. We check samples against your house outdoors and against your association's approved colors."),
                     ("Can my fence match my neighbor's?", "Often, yes, if the association allows it. Matching the height and color where two fences meet looks cleaner."),
-                    ("Do you handle the association application?", "Yes. We prepare the drawing and product details your association asks for, and schedule the install after approval."),
+                    ("Who submits the association application?", "You do, as the owner. We prepare the drawing and product details your association asks for, and schedule the install after approval."),
                 ],
                 related=[R_ALUMINUM, R_VINYL, R_HOA_GUIDE],
             ),
@@ -757,7 +757,7 @@ ARTICLES = {
                     ]),
                     ("Keep it working", [
                         "Walk out to the gates after heavy rain. Look for a hinge post that has started to tip, a gap opening at the latch, or a bottom corner starting to drag. Catching those early is a hinge adjustment. Waiting turns it into a new post.",
-                        "Inside Plant City limits, permits go through the city; outside, through Hillsborough County. We check your address and handle any permit that's needed.",
+                        "Inside Plant City limits, permits go through the city; outside, through Hillsborough County. We check what your address needs, and give you the fence diagram for any permit you submit.",
                     ]),
                 ],
                 faqs=[
@@ -798,13 +798,13 @@ ARTICLES = {
                         "Vinyl and aluminum skip the painting and staining that wood needs, which is one less chore. Keep the area along the fence easy to mow and trim, and leave room for anyone who needs to reach meters or utility connections.",
                     ]),
                     ("Away part of the year?", [
-                        "Many Zephyrhills residents spend summers up north. Tell us your dates. We can schedule the visit and approvals while you're here, and keep you updated with photos if the install happens after you leave. You get an install date in writing, and if weather moves it, we call you and give you as much notice as we can.",
+                        "Many Zephyrhills residents spend summers up north. Tell us your dates. We can plan the visit and your approval paperwork while you're here, and keep you updated with photos if the install happens after you leave. You get an install date in writing, and if weather moves it, we call you and give you as much notice as we can.",
                     ]),
                 ],
                 faqs=[
                     ("Can I put a fence around a manufactured home?", "It depends on your community's rules. Many allow a small fenced area, some limit styles and heights, and some don't allow fences. Ask the office for the written rules first."),
                     ("I lease my lot. Who approves a fence?", "The park's rules apply. Ask the park office, and get any approval in writing before work starts."),
-                    ("Do you handle the permit too?", "Yes. Depending on your address, the City of Zephyrhills or Pasco County handles permits. We check your address and handle any permit that's needed."),
+                    ("Who submits the permit?", "You do, as the property owner. Depending on your address, it goes to the City of Zephyrhills or Pasco County. We check what your address needs, and give you the fence diagram for any permit you submit."),
                 ],
                 related=[R_DOG, R_ALUMINUM, R_HOA_GUIDE],
             ),
@@ -849,8 +849,8 @@ ARTICLES = {
                 ],
                 faqs=[
                     ("Do I have to remove the old fence myself?", "No. Tear-out and haul-away are part of the job, and the cost is listed on your proposal."),
-                    ("Does a like-for-like replacement need HOA approval?", "Usually, yes. Most associations want to see any fence work, even a swap. Check your rules, and we'll give you the paperwork they ask for."),
-                    ("Will you need a permit?", "Most Riverview homes are in unincorporated Hillsborough County. We check what your address needs and handle the permit."),
+                    ("Does a like-for-like replacement need HOA approval?", "Usually, yes. Most associations want to see any fence work, even a swap. Check your rules, and we'll give you the fence diagram and product details they ask for."),
+                    ("Will you need a permit?", "Most Riverview homes are in unincorporated Hillsborough County. We check what your address needs. If it takes a permit, you submit it as the owner, with the fence diagram we give you."),
                 ],
                 related=[R_REPLACE, R_HOA_GUIDE, R_VINYL],
             ),

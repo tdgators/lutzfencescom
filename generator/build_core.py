@@ -151,7 +151,7 @@ def home_why(alt=False):
         ("Free Estimates", "Every estimate is free, with no obligation and no pressure."),
         ("76-Week Workmanship Warranty", "Every installation is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, plus the manufacturer's warranty on materials."),
         COPY['why_local'],
-        ("We Handle Your Permit", "In most cases we manage the local permitting process for you, included in your price."),
+        ("We Help With Your Permit", "If your fence needs a permit, you submit it as the property owner, and we give you the fence diagram to go with it. Have your property survey ready: we need it to confirm your lines."),
         ("Financing with Wisetack", "Pay over time with <a href=\"financing.html\">Wisetack financing</a>: plans up to 24 months, including 0% APR for qualified customers."),
     ])
     cards = "".join(f"""
@@ -820,7 +820,7 @@ def build_hoa_guide():
     </aside>
   </div>
 </section>
-{cta_banner(T("hoa_guide.cta_title", "Need Help With Your HOA Submission?"), T("hoa_guide.cta_sub", "We'll prepare your fence details and property diagram for your HOA — and build it once it's approved."))}
+{cta_banner(T("hoa_guide.cta_title", "Need Help With Your HOA Submission?"), T("hoa_guide.cta_sub", "We'll give you the fence details and diagram to submit to your HOA, and build it once it's approved."))}
 '''
     write("hoa-fence-approval-guide.html", page(
         T("hoa_guide.meta_title", f"HOA Fence Approval Guide | {SITE['full_brand']}"),

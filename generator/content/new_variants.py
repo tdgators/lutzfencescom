@@ -63,7 +63,7 @@ VARIANTS = {
                   ("Will a 4' fence hold a lab?", "Usually, unless your lab is a jumper. Tell us how your dog behaves and we'll size it."),
                   ("How do you stop digging?", "Buried galvanized wire along the fence line, or a concrete mow strip.")]),
         "fence-replacement": dict(
-            glance=["Removal and haul-away available", "New posts set deep and solid", "Permit handled when required", "Wood, vinyl, aluminum or wire", "Workmanship warranty"],
+            glance=["Removal and haul-away available", "New posts set deep and solid", "Permit diagram when required", "Wood, vinyl, aluminum or wire", "Workmanship warranty"],
             sections=[
                 ("Time to repair or time to replace", ["A few broken boards or one bad post is a repair. When posts are soft at the ground across the fence, sections lean, or the wire is rusting through, replacing it costs less over time than patching."]),
                 ("What replacement day looks like", ["We confirm your lines, take down the old fence and put the new one up, usually back to back. If animals or a pool need to stay secured, we plan the work in sections. Removal and haul-away can be included in your quote."]),
@@ -94,7 +94,7 @@ VARIANTS = {
                 ("Aluminum, vinyl or something else", ["Aluminum is the go-to around New Tampa pools because the pickets are hard to climb and the view stays open. Vinyl creates a private pool area if the design has no footholds. We build to your HOA's approved style and confirm the details meet the barrier rules."]),
                 ("Getting ready for the inspector", [f"Inspectors look closely at the gate, the gaps along the bottom and anything placed against the outside of the fence. Our {GUIDE} covers the walk-through."]),
             ],
-            faqs=[("Will my HOA allow a pool fence?", "Most do, within approved styles and colors. We prepare the application drawing for you."),
+            faqs=[("Will my HOA allow a pool fence?", "Most do, within approved styles and colors. We prepare the drawing for your application."),
                   ("Is a screened lanai enough?", "It can be, if it meets the barrier rules, including self-closing, self-latching doors. Many older lanai doors need new hardware."),
                   ("How tall does it have to be?", "At least 4 feet measured from outside under state law; your HOA may require a specific height.")]),
         "pool-fence-inspection-florida": dict(
@@ -109,13 +109,13 @@ VARIANTS = {
                   ("Do lanai sliders need alarms?", "If they open directly onto the pool and the house is part of the barrier, they need one of the approved safety features."),
                   ("Can you get my barrier ready before inspection?", "Yes. We check the barrier and fix gates, gaps and hardware.")]),
         "fence-gates": dict(
-            glance=["Gates matched to your fence", "Walk, double and slide gates", "Framed so they don't sag", "Self-closing pool gates", "HOA drawings included"],
+            glance=["Gates matched to your fence", "Walk, double and slide gates", "Framed so they don't sag", "Self-closing pool gates", "HOA drawings provided"],
             sections=[
                 ("Choosing the right width", ["A 4' gate covers foot traffic and trash bins. A 5' gate gets a riding mower through. Boats, trailers and golf carts call for a 10' to 12' double gate with a drop rod on the fixed side."]),
                 ("When a slide gate makes sense", ["If the gate would swing across a slope, a planting bed or a driveway, a cantilever slide gate glides sideways on its own track instead. It just needs clear space along the fence to travel back."]),
                 ("Built to stay square", ["We build vinyl and wood gates on metal frames, set gate posts deeper and in more concrete, and use corrosion-resistant hinges and latches. Pool gates are self-closing, self-latching and swing away from the water."]),
             ],
-            faqs=[("Will my HOA need to approve a new gate?", "Often, yes, especially if it changes the fence line or faces the street. We include gate details in your application."),
+            faqs=[("Will my HOA need to approve a new gate?", "Often, yes, especially if it changes the fence line or faces the street. We include gate details in the drawing you submit."),
                   ("Can you match my existing fence?", "In most cases we can match the style and color."),
                   ("Why does my vinyl gate sag?", "Usually no internal frame or a weak gate post. A frame kit or a new post typically fixes it.")]),
         "driveway-gates": dict(
@@ -139,10 +139,10 @@ VARIANTS = {
                   ("What's a dig guard?", "Galvanized wire buried along the bottom of the fence to stop digging."),
                   ("Which fence is best for a barking dog?", "A solid privacy fence that blocks the view of the street or walking path.")]),
         "fence-replacement": dict(
-            glance=["Matches current HOA standards", "Old fence removed and hauled", "Permit handled", "Back-to-back install", "76-week workmanship warranty"],
+            glance=["Matches current HOA standards", "Old fence removed and hauled", "Permit diagram provided", "Back-to-back install", "76-week workmanship warranty"],
             sections=[
                 ("Replace or keep repairing?", ["When a few pieces fail, we repair. When posts are rotting at grade, panels are faded and cracking all along the fence, or it leans in several places, replacement is the better investment."]),
-                ("Our replacement process", ["Free estimate, property lines confirmed, HOA application and permit handled, then the old fence comes out and the new fence goes in, usually in the same visit. Removal and haul-away can be included."]),
+                ("Our replacement process", ["Free estimate, property lines confirmed from your survey, a diagram for your HOA application and any permit, then the old fence comes out and the new fence goes in, usually in the same visit. Removal and haul-away can be included."]),
                 ("Upgrading on the way", ["Replacement is the time to switch to vinyl or aluminum, adjust the fence line if the HOA allows, or add a wider gate."]),
             ],
             faqs=[("Will my HOA let me replace with a different material?", "Often, if it's on the approved list. We check current guidelines first."),
@@ -156,7 +156,7 @@ VARIANTS = {
                 ("Rebuilding stronger", ["Posts are where storm failures start. We set them deeper with more concrete on exposed runs, and open designs like aluminum let wind pass through."]),
             ],
             faqs=[("Does insurance cover fences?", "Many policies cover wind damage, subject to your deductible. Check with your agent; we'll provide an estimate."),
-                  ("Do storm repairs need HOA approval?", "Matching repairs often don't, but replacements usually do. We help with the paperwork."),
+                  ("Do storm repairs need HOA approval?", "Matching repairs often don't, but replacements usually do. We help with drawings and product details."),
                   ("How soon can you come out?", "Demand spikes after storms. Call early and tell us if it's a pool barrier.")]),
     },
 
@@ -218,7 +218,7 @@ VARIANTS = {
             glance=["Most of our Carrollwood work", "Old fence removal", "Works around big roots", "Vinyl and aluminum upgrades", "Workmanship warranty"],
             sections=[
                 ("Is it time?", ["Rotting posts at the ground line, leaning runs and boards that won't hold nails mean it's time. A few bad boards can still be repaired."]),
-                ("How we do it", ["We confirm lines, handle any required permit and paperwork, remove the old fence and install the new one, usually back to back. Removal and haul-away can be included in your quote."]),
+                ("How we do it", ["We confirm lines from your survey, give you the diagram for any permit or review, then remove the old fence and install the new one, usually back to back. Removal and haul-away can be included in your quote."]),
                 ("Upgrades worth considering", ["Vinyl doesn't rot under shade and leaf litter, and aluminum keeps an open look. We can also widen a gate while we're at it."]),
             ],
             faqs=[("Will you damage my trees?", "We route posts around major roots and avoid cutting them where possible."),
@@ -246,7 +246,7 @@ VARIANTS = {
                 ("Inspection details", [f"Decorative rails on the wrong side, gaps along the bottom and furniture against the fence are common problems. Our {GUIDE} has the full checklist."]),
             ],
             faqs=[("Will an HOA-approved fence pass inspection?", "Not automatically. The details, like gates, latches and rails, have to meet the barrier rules too."),
-                  ("How long does approval take?", "It varies by community. We submit a complete package to avoid delays."),
+                  ("How long does approval take?", "It varies by community. We give you a complete drawing and product details to submit, which helps avoid delays."),
                   ("Can the house wall be part of the barrier?", "Yes, if no door or window opens directly onto the pool without an approved safety feature.")]),
         "pool-fence-inspection-florida": dict(
             glance=["Based on Florida's pool statutes", "Gate swing and latch", "No climbable outside rails", "Clear the fence line", "Check doors to the pool"],
@@ -288,12 +288,12 @@ VARIANTS = {
             ],
             faqs=[("What's best on a corner lot?", "Often a mix: privacy along the busy side, aluminum elsewhere, within HOA rules."),
                   ("Can you add puppy-picket to my fence?", "On many aluminum fences, yes."),
-                  ("Will my HOA allow a dog fence?", "Most allow approved styles; we'll prepare the application.")]),
+                  ("Will my HOA allow a dog fence?", "Most allow approved styles; we'll give you the drawing for your application.")]),
         "fence-replacement": dict(
-            glance=["Current HOA standards checked", "Application and permit handled", "Old fence removed", "Quick swap", "Workmanship warranty"],
+            glance=["Current HOA standards checked", "Diagram for your application", "Old fence removed", "Quick swap", "Workmanship warranty"],
             sections=[
                 ("When to replace", ["Widespread post rot, cracked or faded panels and leaning runs are signs it's time. Isolated damage can be repaired."]),
-                ("The process", ["We check current guidelines, submit the application, handle any permit, then remove and replace in a quick back-to-back install. Haul-away can be included."]),
+                ("The process", ["We check current guidelines, give you the drawing to submit to the HOA and for any permit, then remove and replace in a quick back-to-back install. Haul-away can be included."]),
                 ("Upgrade options", ["Many owners choose vinyl or aluminum, or a modern horizontal style where approved."]),
             ],
             faqs=[("Do I need approval to replace a fence?", "Usually, especially if anything changes."),
@@ -366,10 +366,10 @@ VARIANTS = {
                   ("What helps a barking dog?", "Solid privacy panels that block the view."),
                   ("Can you secure an alley gate?", "Yes, with self-closing hinges and a locking latch.")]),
         "fence-replacement": dict(
-            glance=["Removal and haul-away", "Salt-air-ready materials", "Drainage-aware post setting", "Permit handled", "Workmanship warranty"],
+            glance=["Removal and haul-away", "Salt-air-ready materials", "Drainage-aware post setting", "Permit diagram provided", "Workmanship warranty"],
             sections=[
                 ("Repair or replace", ["Patched-up fences with failing posts throughout are better replaced; isolated damage can be repaired."]),
-                ("How it works", ["We confirm lines, handle any required permit or review, remove the old fence and install the new one back to back. Haul-away can be included."]),
+                ("How it works", ["We confirm lines from your survey, give you the diagram for any permit or review, then remove the old fence and install the new one back to back. Haul-away can be included."]),
                 ("Choosing materials", ["Near the bay, we recommend materials and fasteners that resist corrosion, and we watch drainage on low lots."]),
             ],
             faqs=[("Do historic districts affect replacement?", "Visible changes may need review; we'll check your address."),
@@ -441,7 +441,7 @@ VARIANTS = {
                   ("Can you fence along the preserve?", "Within your lot and HOA rules, yes."),
                   ("How tall for a lab?", "Usually 4' to 5', depending on your dog.")]),
         "fence-replacement": dict(
-            glance=["Builder fences upgraded", "Stronger posts", "Heavier panels", "Permit and HOA handled", "Workmanship warranty"],
+            glance=["Builder fences upgraded", "Stronger posts", "Heavier panels", "Diagrams for permit and HOA", "Workmanship warranty"],
             sections=[
                 ("Signs it's time", ["Leaning sections, loose panels and posts moving in the ground mean replacement; small issues can be repaired."]),
                 ("The process", ["Estimate, HOA application, permit when needed, then removal and installation back to back. Haul-away can be included."]),

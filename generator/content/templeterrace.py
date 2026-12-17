@@ -14,8 +14,7 @@ not Brandon's straight answers, not Riverview's first-time-buyer guide.
 
 Permits: Temple Terrace and Riverhills are inside the City of Temple Terrace; Temple Crest is in the
 City of Tampa; University and Thonotosassa are unincorporated Hillsborough County CDPs. Both
-town_permit lines are written to fit any of them. Wording stays hedged: "we check your address and
-handle any permit that's needed." No official City of Temple Terrace fence rule was found (only a
+town_permit lines are written to fit any of them. Wording stays hedged: "we check which rules cover your address and supply the fence diagram for any permit you apply for." No official City of Temple Terrace fence rule was found (only a
 third-party summary), so none is cited. No local historic district with design review was verified,
 so historic review is not mentioned. Golf is not mentioned. Never name manufacturers, quote prices,
 or claim years, job counts or response times.
@@ -87,8 +86,8 @@ COPY = dict(
         "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we sort out which government reviews fence work at your {town} address.",
     ],
     town_permit=[
-        "Who reviews a fence near {town} depends on which side of a city line the lot sits: the City of Temple Terrace, the City of Tampa, or Hillsborough County. We check your address and handle any permit that's needed.",
-        "A mailing address around here doesn't always reveal the jurisdiction, and a pool or a front-yard run can change what's required. For {town} jobs, we check your address and handle any permit that's needed.",
+        "Who reviews a fence near {town} depends on which side of a city line the lot sits: the City of Temple Terrace, the City of Tampa, or Hillsborough County. We check which rules cover your address and supply the fence diagram for any permit you apply for.",
+        "A mailing address around here doesn't always reveal the jurisdiction, and a pool or a front-yard run can change what's required. For {town} jobs, we check which rules cover your address and supply the fence diagram for any permit you apply for.",
     ],
 )
 
@@ -208,7 +207,7 @@ CONTENT = {
                 ("The Old Fence Leaves With Us", "Removal and disposal are part of a replacement job, shown on their own line of the quote."),
                 ("Trees Treated Like Neighbors", "We lay out posts around large roots and low limbs instead of cutting first and asking later."),
                 ("An Install Date in Writing", "You get an install date in writing; if weather moves it, we call you and give you as much notice as we can."),
-                ("Permits Sorted Out", "Temple Terrace, Tampa or the county: we check your address and handle any permit that's needed."),
+                ("Permit Rules Checked", "Temple Terrace, Tampa or the county: we check which rules cover your address and supply the fence diagram for any permit you apply for."),
                 ("Workmanship Backed 76 Weeks", "Every installation carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>; ask too about <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -225,7 +224,7 @@ CONTENT = {
             "steps": [
                 ("Walk the Lot Together", "We look at the existing fence, the house, the trees and the neighbors' side, and ask what the old fence never did well."),
                 ("Put It on Paper", "You receive a written quote that separates removal, new footage, gates and any extras, along with an install date in writing."),
-                ("Clear the Way", "We confirm which government covers your address, file any permit needed, and get public utility lines marked through 811 before any digging."),
+                ("Clear the Way", "We confirm which government covers your address, give you the fence diagram for any permit you submit, and get public utility lines marked through 811 before any digging."),
                 ("Remove, Rebuild, Review", "The crew takes the old fence away, sets fresh posts, builds the new line, and checks each gate with you at the end."),
             ],
         },
@@ -345,7 +344,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, including general liability and workers' compensation. We can provide a certificate of insurance on request."),
         ("Who issues fence permits around Temple Terrace?",
-         "It depends on the address. Inside city limits it's the City of Temple Terrace; Temple Crest and some addresses near USF are in the City of Tampa; Thonotosassa and the University area are unincorporated Hillsborough County. We check your address and handle any permit that's needed."),
+         "It depends on the address. Inside city limits it's the City of Temple Terrace; Temple Crest and some addresses near USF are in the City of Tampa; Thonotosassa and the University area are unincorporated Hillsborough County. We check which rules cover your address and supply the fence diagram for any permit you apply for."),
         ("Will the work hurt my oak trees?",
          "We plan to avoid that. We shift posts away from large roots, bridge over them where we can, and dig carefully near trunks. If a tree is protected or you're unsure, an arborist can advise before we start."),
         ("My lot slopes toward the river. Can you still build a straight-looking fence?",
@@ -524,7 +523,7 @@ NEW_LOCAL = {
         tagline="Pool barriers for Temple Terrace homes, from new pools to aging fences that no longer qualify.",
         intro=["Around Temple Terrace, pool fence calls come from two directions: a new pool going into an established backyard, and an older barrier whose gates no longer close and latch properly."],
         local=("Older yards and shared lines", [
-            "Older backyards often have a mix of fence types along different sides, some yours and some a neighbor's. If any section is part of your pool barrier, it has to meet the law too. We review every side, replace what falls short, and plan around tree roots and slopes. Jurisdictions vary here; we check your address and handle any permit that's needed.",
+            "Older backyards often have a mix of fence types along different sides, some yours and some a neighbor's. If any section is part of your pool barrier, it has to meet the law too. We review every side, replace what falls short, and plan around tree roots and slopes. Jurisdictions vary here; we check which rules cover your address and supply the fence diagram for any permit you apply for.",
         ])),
     "pool-fence-inspection-florida": dict(
         tagline="Readying a Temple Terrace pool barrier for its inspection.",
@@ -560,7 +559,7 @@ NEW_LOCAL = {
         tagline="Replacing a worn fence in Temple Terrace and giving the property a fresh face.",
         intro=["Replacement is the job we do most around Temple Terrace. We take down the old fence, remove the posts and debris from the property, and build a new fence that makes the whole home look refreshed from the street."],
         local=("A new fence that fits the house", [
-            "Replacing a fence is a chance to choose something better suited to the home than whatever went in years ago: a material that handles shade, a style that matches the architecture, a layout that respects tree roots and the neighbors' side. Removal and disposal are listed separately on your quote, and we check your address and handle any permit that's needed.",
+            "Replacing a fence is a chance to choose something better suited to the home than whatever went in years ago: a material that handles shade, a style that matches the architecture, a layout that respects tree roots and the neighbors' side. Removal and disposal are listed separately on your quote, and we check which rules cover your address and supply the fence diagram for any permit you apply for.",
         ])),
     "hurricane-fence-repair": dict(
         tagline="Storm damage repair for Temple Terrace fences.",
@@ -636,7 +635,7 @@ NEW_VARIANTS = {
         glance=["Old fence taken down", "Debris hauled off", "New posts, set deeper", "A refreshed look", "Removal itemized"],
         sections=[
             ("Repair or replace?", ["A few broken boards or one loose post can be repaired. When the whole line leans, posts have rotted at ground level, or patches no longer match, a new fence usually costs less over time and looks far better."]),
-            ("How it goes, in order", ["We visit and quote, confirm any approval or permit, and give you an install date in writing; if weather moves it, we call you and give you as much notice as we can. Then the crew removes the old fence and builds the new one, usually on consecutive days."]),
+            ("How it goes, in order", ["We visit and quote, go over any approval or permit you need, and give you an install date in writing; if weather moves it, we call you and give you as much notice as we can. Then the crew removes the old fence and builds the new one, usually on consecutive days."]),
             ("Rejuvenating the look", ["With the old fence gone, it's the ideal time to change the material, adjust the height, move a gate or choose a style that suits the house better. A new fence changes how the whole property looks from the street."]),
         ],
         faqs=[("Do you reuse the old posts?", "Almost never. New posts are the foundation of a fence that lasts."),
@@ -650,6 +649,6 @@ NEW_VARIANTS = {
             ("Rebuilding stronger", ["A rebuild is a chance to set posts deeper, use heavier posts at corners and gates, and consider a more open design where wind hits hardest."]),
         ],
         faqs=[("Will insurance cover it?", "That depends on your policy; ask your agent. We provide a written estimate you can submit."),
-              ("Do I need a permit to rebuild?", "It can depend on the address and the scope. We check your address and handle any permit that's needed."),
+              ("Do I need a permit to rebuild?", "It can depend on the address and the scope. We check which rules cover your address and supply the fence diagram for any permit you apply for."),
               ("How soon should I call?", "Once the area is safe to walk, and mention it if a pool or a dog relies on that fence.")]),
 }

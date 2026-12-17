@@ -59,10 +59,10 @@ COPY = dict(
     town_why=[
         "{brand} is owned by Tom &amp; Kate Donnelly. If something about your {town} fence isn't right, you call the owners, not a call center.",
         "Your {town} fence carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> on the install, and the material keeps its own manufacturer's warranty.",
-        "76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured. For a {town} job, we check your address and handle any permit that's needed.",
+        "76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured. For a {town} job, we check what applies to your address, and give you a fence diagram for any permit you need to submit.",
     ],
     town_permit=[
-        "{town} is part of unincorporated Hillsborough County, so there's no city hall in the picture. Whether your fence needs a county permit depends on the fence and the property; we check your address and handle any permit that's needed.",
+        "{town} is part of unincorporated Hillsborough County, so there's no city hall in the picture. Whether your fence needs a county permit depends on the fence and the property; we check what applies to your address, and give you a fence diagram for any permit you need to submit.",
         "Some {town} streets have an active HOA with fence rules, and some have no association at all. We find out which one you're on before we draw the line, so the fence you pick is one you're allowed to build.",
     ],
 )
@@ -117,7 +117,7 @@ CONTENT = {
             "title": "Sorting It Out in Brandon",
             "paragraphs": [
                 "If you pay association dues, you almost certainly need approval before a fence goes up. Your HOA's documents or management company will say what's allowed: material, color, height and where on the lot. Large planned areas such as Providence Lakes are split into separately named sub-communities, so make sure you're reading the rules for yours.",
-                "If you don't pay dues, check your closing paperwork anyway. Older subdivisions can still have recorded restrictions. Either way, the county side doesn't change: we check your address and handle any permit that's needed.",
+                "If you don't pay dues, check your closing paperwork anyway. Older subdivisions can still have recorded restrictions. Either way, the county side doesn't change: we check what applies to your address, and give you a fence diagram for any permit you need to submit.",
             ],
         },
         "cta_title": "Want Us to Check Your Street?",
@@ -181,7 +181,7 @@ CONTENT = {
                 ("Every Line Spelled Out", "Material, footage, each gate, hardware and tear-out are listed separately. Nothing is buried in a lump sum."),
                 ("76-Week Workmanship Warranty", "The install is covered by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>; the manufacturer covers the material."),
                 ("Honest About Noise", "A solid fence hides the road and blocks headlights. It isn't a sound wall, and we won't sell it as one."),
-                ("County Permits Handled", "Brandon is unincorporated Hillsborough County. We check your address and handle any permit that's needed."),
+                ("County Permit Help", "Brandon is unincorporated Hillsborough County. We check what applies to your address, and give you a fence diagram for any permit you need to submit."),
                 ("Wisetack Financing", "Prefer monthly payments? Ask about <a href=\"financing.html\">Wisetack financing</a>, subject to credit approval."),
             ],
         },
@@ -319,7 +319,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, including general liability and workers' compensation. We'll send a certificate of insurance on request."),
         ("Do I need a permit for a fence in Brandon?",
-         "Brandon is unincorporated Hillsborough County, so any permit comes from the county, not a city. Whether one is required depends on the fence and the property, and pool barriers have their own rules. We check your address and handle any permit that's needed."),
+         "Brandon is unincorporated Hillsborough County, so any permit comes from the county, not a city. Whether one is required depends on the fence and the property, and pool barriers have their own rules. We check what applies to your address, and give you a fence diagram for any permit you need to submit."),
         ("Can you put in a gate wide enough for a boat or trailer?",
          "Yes. A double drive gate on the side yard is a common request. We measure what has to pass through and add clearance. Whether you can park a boat or trailer there is up to your HOA, if you have one, so check that before we build."),
         ("My fence is old. Repair or replace?",
@@ -333,7 +333,7 @@ CONTENT = {
         ("Which material needs the least work?",
          "Vinyl and aluminum. No painting, no staining; rinse them now and then. Wood costs less up front but needs sealing to last."),
         ("How long does a replacement take?",
-         "Usually one to two days on site to remove the old fence and build the new one. HOA review and any county permit set the overall timeline, so we start that paperwork as soon as you approve the quote."),
+         "Usually one to two days on site to remove the old fence and build the new one. HOA review and any county permit set the overall timeline, so we get you the fence diagram as soon as you approve the quote."),
         ("What does your warranty cover?",
          "Our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> covers defects in how we installed and assembled the fence. The manufacturer's warranty covers the materials."),
         ("Can I pay over time?",
@@ -455,7 +455,7 @@ CONTENT = {
         "cta_title": "Get a Written Quote in {town}",
         "cta_sub": "We'll measure, itemize it and tell you exactly what's included.",
         "meta_title": "{town} Fence Installation | Brandon Fencing by 76 FENCE Tampa",
-        "meta_description": "Fence installation and replacement in {town}, FL: privacy fences, pool barriers, dog fences and wide side gates. Hillsborough County permits handled. Call 813-669-4555.",
+        "meta_description": "Fence installation and replacement in {town}, FL: privacy fences, pool barriers, dog fences and wide side gates. Fence diagrams for permits and HOAs. Call 813-669-4555.",
         "snippet_suffix": " in {town}.",
         "snippets": {
             "vinyl-fence": "Gap-free vinyl privacy",
