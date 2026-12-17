@@ -34,7 +34,7 @@ THEME = dict(
     town_sections=["intro", "materials", "faq", "nearby"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Book a Free Consultation", "glance": "Highlights", "or_call": "or call us at", "read_more": "Learn more &rarr;",
@@ -78,7 +78,7 @@ CONTENT = {
             "lead": "Thoughtfully designed privacy, pool, and ornamental fencing for New Tampa's neighborhoods, whether it's your first fence or the successor to one past its prime. We remove the original fence, take it off-site, and install a design your HOA approves.",
             "cta": "Book a Free Consultation",
             "badges": ["HOA-Ready Designs", "Existing Fence Removed &amp; Disposed Of",
-                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Fully Insured"],
+                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Insured"],
         },
         "local": {
             "eyebrow": "Designed for your neighborhood",

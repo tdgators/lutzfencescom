@@ -59,7 +59,7 @@ COPY = dict(
     town_why=[
         "{brand} is owned by Tom &amp; Kate Donnelly. If something about your {town} fence isn't right, you call the owners, not a call center.",
         "Your {town} fence carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> on the install, and the material keeps its own manufacturer's warranty.",
-        "76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured. For a {town} job, we check what applies to your address, and give you a fence diagram for any permit you need to submit.",
+        "76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured. For a {town} job, we check what applies to your address, and give you a fence diagram for any permit you need to submit.",
     ],
     town_permit=[
         "{town} is part of unincorporated Hillsborough County, so there's no city hall in the picture. Whether your fence needs a county permit depends on the fence and the property; we check what applies to your address, and give you a fence diagram for any permit you need to submit.",
@@ -95,7 +95,7 @@ THEME = dict(
     town_sections=["intro", "faq", "materials", "nearby"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured, with general liability and workers' comp on every crew."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured, with general liability and workers' comp on every crew."
 
 CONTENT = {
     "labels": {"estimate": "Get a Written Quote", "glance": "Bottom Line", "or_call": "or just call", "read_more": "Get the details &rarr;",
@@ -317,7 +317,7 @@ CONTENT = {
         ("Will a privacy fence cut down road noise?",
          "Somewhat, not dramatically. A tall, solid fence with no gaps blocks the view of traffic and stops headlights,. But a residential fence isn't an engineered sound wall. We'll recommend the most solid option for your yard and won't promise more than it can do."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured, including general liability and workers' compensation. We'll send a certificate of insurance on request."),
+         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, including general liability and workers' compensation. We'll send a certificate of insurance on request."),
         ("Do I need a permit for a fence in Brandon?",
          "Brandon is unincorporated Hillsborough County, so any permit comes from the county, not a city. Whether one is required depends on the fence and the property, and pool barriers have their own rules. We check what applies to your address, and give you a fence diagram for any permit you need to submit."),
         ("Can you put in a gate wide enough for a boat or trailer?",

@@ -35,7 +35,7 @@ THEME = dict(
     town_sections=["intro", "materials", "faq", "nearby"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Get My Free Quote", "glance": "Good to Know", "or_call": "or call", "read_more": "Learn more &rarr;",

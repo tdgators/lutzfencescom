@@ -54,7 +54,7 @@ def header_html(active=""):
     return f'''
 <div class="topbar">
   <div class="container">
-    <div>Licensed &amp; Fully Insured &middot; Free Estimates &middot; Serving {SITE['city']}, {SITE['state']} &amp; the {SITE['region']} area</div>
+    <div>Licensed &amp; Insured &middot; Free Estimates &middot; Serving {SITE['city']}, {SITE['state']} &amp; the {SITE['region']} area</div>
     <div><a href="mailto:{SITE['email']}">{SITE['email']}</a> &nbsp;|&nbsp; <a class="topbar-phone" href="tel:{SITE['phone_tel']}">{SITE['phone']}</a></div>
   </div>
 </div>
@@ -338,7 +338,7 @@ def tune_description(desc, noindex=False):
     plain_len = len(_plain(desc))
     if plain_len < 110:
         for extra in (f" Written quotes, and fence diagrams for your HOA and permit. Call {SITE['phone']}.",
-                      f" Serving {SITE['licensed_in']}; licensed and fully insured.",
+                      f" Serving {SITE['licensed_in']}; licensed and insured.",
                       f" Call {SITE['phone']} for a written quote."):
             if plain_len + len(extra) <= 160:
                 return desc.rstrip() + extra

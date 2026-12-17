@@ -34,7 +34,7 @@ THEME = dict(
     town_sections=["intro", "faq", "materials", "nearby"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Get a Free Estimate", "glance": "Quick Facts", "or_call": "or call", "read_more": "Details &rarr;",
@@ -77,7 +77,7 @@ CONTENT = {
             "h1": "Fences Built for Brooksville Land",
             "lead": "From Spring Hill backyards to acreage along the Brooksville Ridge, we put up new fences and replace worn-out ones: pulling sagging wire and rotted posts, hauling the old material off the property, and building privacy, farm, pool, and security fencing that fits the ground it stands on.",
             "cta": "Schedule a Free Estimate",
-            "badges": ["Licensed &amp; Fully Insured", "Free On-Site Estimates",
+            "badges": ["Licensed &amp; Insured", "Free On-Site Estimates",
                        '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Old Wire, Posts &amp; Boards Hauled Off"],
         },
         "local": {

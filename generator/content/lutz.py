@@ -10,7 +10,7 @@ CONTENT = {
         "meta_description": "76 FENCE Lutz builds new fences and replaces old ones, tear-out and all, for homes and businesses in Lutz and Tampa Bay. Free estimates — call 813-669-4511.",
         "hero": {
             "lead": "New fences and fence replacements for homes and businesses across Lutz and Tampa Bay. When an old fence is past fixing, our family-owned team takes it down, clears the debris off your property and installs vinyl, wood, aluminum, chain link, composite or steel in its place.",
-            "badges": ["Licensed &amp; Fully Insured", "Old Fence Out, New Fence In",
+            "badges": ["Licensed &amp; Insured", "Old Fence Out, New Fence In",
                        '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Family Owned &amp; Locally Operated"],
         },
     },

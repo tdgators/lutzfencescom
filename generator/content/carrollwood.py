@@ -34,7 +34,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "materials", "faq"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Request a Free Estimate", "glance": "What You Get", "or_call": "or call", "read_more": "Read more &rarr;",
@@ -63,7 +63,7 @@ CONTENT = {
             "h1": "Carrollwood's Fence Replacement Specialists",
             "lead": "Is your old wood fence leaning, gray, or patched together? We tear it out, haul it away, and install a new fence that fits your yard — and your neighborhood.",
             "cta": "Request a Free Estimate",
-            "badges": ["Old Fence Removal", "Licensed &amp; Fully Insured",
+            "badges": ["Old Fence Removal", "Licensed &amp; Insured",
                        '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>'],
         },
         "services": {

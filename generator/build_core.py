@@ -38,7 +38,7 @@ def trust_strip():
     """Row of verified trust points under the homepage hero (only claims we can back up)."""
     items = T("trust", [
         ("Serving", SITE['licensed_short']),
-        ("Fully Insured", "General liability &amp; workers' comp"),
+        ("Licensed &amp; Insured", "General liability &amp; workers' comp"),
         ("76-Week Warranty", '<a href="warranty.html">Workmanship guaranteed</a>'),
         ("Free Estimates", "Written, no obligation"),
         ("Owner-Operated", "Tom &amp; Kate Donnelly"),
@@ -57,7 +57,7 @@ def home_hero():
     eyebrow = T("home.hero.eyebrow", SITE['full_brand'])
     h1 = T("home.hero.h1", f"The Trusted Fence Company in {SITE['city']}, {SITE['state']}")
     lead = T("home.hero.lead", COPY['hero_lead'])
-    badges = T("home.hero.badges", ["Licensed &amp; Fully Insured", "Free Estimates",
+    badges = T("home.hero.badges", ["Licensed &amp; Insured", "Free Estimates",
         '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Family Owned &amp; Locally Operated"])
     badges_html = "".join(f'\n        <div class="hero-badge"><span class="dot"></span>{b}</div>' for b in badges)
     photo = THEME.get("hero_image")
@@ -147,7 +147,7 @@ def home_gallery(alt=True):
 
 def home_why(alt=False):
     items = T("home.why.items", [
-        ("Licensed &amp; Fully Insured", f"Serving {SITE['licensed_in']}, licensed, with general liability and workers' compensation insurance on every job."),
+        ("Licensed &amp; Insured", f"Serving {SITE['licensed_in']}, licensed, with general liability and workers' compensation insurance on every job."),
         ("Free Estimates", "Every estimate is free, with no obligation and no pressure."),
         ("76-Week Workmanship Warranty", "Every installation is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, plus the manufacturer's warranty on materials."),
         COPY['why_local'],
@@ -415,7 +415,7 @@ def build_about():
   <div class="container">
     <div class="grid grid-4 center">
       <div class="badge">Serving {SITE['licensed_short']}</div>
-      <div class="badge">Fully Insured</div>
+      <div class="badge">Licensed &amp; Insured</div>
       <a class="badge" href="warranty.html">76-Week Workmanship Warranty</a>
       <div class="badge">Family Owned &amp; Operated</div>
     </div>

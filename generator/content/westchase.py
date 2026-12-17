@@ -36,7 +36,7 @@ THEME = dict(
     town_sections=["intro", "faq", "nearby", "materials"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Start Your Project", "glance": "Specs at a Glance", "or_call": "or call", "read_more": "View details &rarr;",
@@ -67,7 +67,7 @@ CONTENT = {
             "lead": "Vinyl, aluminum, and wood fencing for Westchase and northwest Tampa, whether it's new or replacing the fence that came with the house. We plan it around your association's standards, take out and haul off the old fence, and install the approved design.",
             "cta": "Start Your Project",
             "badges": ["Association-Ready Proposals", "Tear-Out Itemized in Your Proposal",
-                       '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Licensed &amp; Fully Insured"],
+                       '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Licensed &amp; Insured"],
         },
         "local": {
             "eyebrow": "Built for Westchase",

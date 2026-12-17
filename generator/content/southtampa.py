@@ -35,7 +35,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "faq", "materials"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Request an Estimate", "glance": "In Brief", "or_call": "or call", "read_more": "Continue reading &rarr;",
@@ -65,7 +65,7 @@ CONTENT = {
             "lead": "Courtyard, pool, and privacy fencing designed around the architecture, new or in place of a tired fence that no longer does the house justice. We take the old one down, clear it off the lot, and build its successor, from Hyde Park bungalows to bayside homes on Davis Islands.",
             "cta": "Request an Estimate",
             "badges": ["City of Tampa Permit Help", "Old Fence Taken Down &amp; Cleared Out",
-                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Fully Insured"],
+                       '<a href="warranty.html" style="color:inherit">76-Week Workmanship Warranty</a>', "Licensed &amp; Insured"],
         },
         "local": {
             "eyebrow": "the south tampa difference",
