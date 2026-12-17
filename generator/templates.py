@@ -597,12 +597,18 @@ def estimate_modal():
       <div class="fs-success" data-fs-success>Thanks! Your request is in — we'll call or text you back shortly.</div>
       <form id="modal-quote-form" class="est-form">{estimate_steps("modal", "Submit")}
       </form>
+      {SURVEY_NOTE}
       <p class="est-modal-call">Prefer to talk? <a href="tel:{SITE['phone_tel']}">Call or text {SITE['phone']}</a></p>
       <p class="consent">By submitting, you consent to be contacted by {SITE['full_brand']} by phone, text, or email about your request.</p>
     </div>
   </div>
 </div>
 {formspree_init('#modal-quote-form')}'''
+
+
+# The owner supplies the survey; we can't order one for them.
+SURVEY_NOTE = ('<p class="consent">Have your property survey handy if you can find it. We need a copy before we build, '
+               "to confirm your property lines. It's usually in your closing papers.</p>")
 
 
 def mini_quote_form(heading="Get Your Free Estimate"):
@@ -628,6 +634,7 @@ def contact_form_card():
   <form id="contact-quote-form" class="est-form">{estimate_steps("contact", "Submit")}
     <p class="consent" style="margin-top:12px">By submitting, you consent to be contacted by {SITE['full_brand']} by phone, text, or email about your request. We don't sell or share your information.</p>
   </form>
+  {SURVEY_NOTE}
 </div>
 {formspree_init('#contact-quote-form')}
 '''
