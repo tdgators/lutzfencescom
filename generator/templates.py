@@ -338,7 +338,7 @@ def tune_description(desc, noindex=False):
     plain_len = len(_plain(desc))
     if plain_len < 110:
         for extra in (f" Written quotes, and fence diagrams for your HOA and permit. Call {SITE['phone']}.",
-                      f" Serving {SITE['licensed_in']}; licensed and insured.",
+                      f" Serving communities in {SITE['licensed_in']}; licensed and insured.",
                       f" Call {SITE['phone']} for a written quote."):
             if plain_len + len(extra) <= 160:
                 return desc.rstrip() + extra

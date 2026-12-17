@@ -71,7 +71,7 @@ COPY = dict(
     town_why=[
         "{brand} belongs to Tom &amp; Kate Donnelly, so {town} customers reach the owners, not a call center, when there's a question about the layout or the schedule.",
         "Every {town} fence we build is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>; the materials keep their own manufacturer coverage on top of that.",
-        "{brand} serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we confirm the rules for your {town} address before we draw anything.",
+        "{brand} serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we confirm the rules for your {town} address before we draw anything.",
     ],
     town_permit=[
         "Fence permits around {town} come from either the City of Zephyrhills or Pasco County, depending on which side of the city line the address sits. We find out what your address needs and give you a fence diagram to submit if a permit is required.",
@@ -109,7 +109,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "materials", "faq"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured, with general liability and workers' compensation coverage."
+LICENSED = "Serving communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured, with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Request a Free Visit", "glance": "The Short Version", "or_call": "or call", "read_more": "Read on &rarr;",
@@ -118,7 +118,7 @@ CONTENT = {
                "related_new": "Keep Reading", "page_faq": "Questions We Hear",
                "modal_title": "Request Your Free Zephyrhills Visit"},
     "trust": [
-        ("Licensed &amp; Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
+        ("Licensed &amp; Insured", "Serving communities in Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
         ("City or County", "We check which rules apply"),
         ("76-Week Warranty", '<a href="warranty.html">On our workmanship</a>'),
         ("Owner-Run", "Tom &amp; Kate Donnelly"),
@@ -331,7 +331,7 @@ CONTENT = {
         ("Who issues fence permits in Zephyrhills, the city or the county?",
          "It depends on the address. Homes inside Zephyrhills city limits go through the City of Zephyrhills, and homes in the surrounding unincorporated areas go through Pasco County. Plenty of addresses with a Zephyrhills mailing address are actually in the county. We find out what your address needs and give you a fence diagram to submit if a permit is required."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, with general liability and workers' compensation. We're happy to send a certificate of insurance."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, with general liability and workers' compensation. We're happy to send a certificate of insurance."),
         ("I live in a 55+ or manufactured-home community. Can I put up a fence?",
          "Often, but check with the community office or board first. Rules vary a great deal: some allow only certain styles or heights, some limit where a fence can go, and some don't allow fences. If you lease your lot, the park's rules matter even more. Get the rules in writing and we'll design within them."),
         ("My house is near downtown. Is there anything extra to consider?",

@@ -144,7 +144,7 @@ FAQS = [
     ("Do you have any customer references or reviews?",
      "We do — check out our latest reviews on Google and Facebook, linked in the footer of every page."),
     ("Is your company licensed and insured?",
-     "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability insurance and workers' compensation coverage for our crews. We're happy to provide a certificate of insurance on request."),
+     "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability insurance and workers' compensation coverage for our crews. We're happy to provide a certificate of insurance on request."),
     ("What is your experience with fence installation?",
      "Our team brings decades of combined fence installation experience, backed by the training, purchasing power, and manufacturer relationships of the 76 FENCE network."),
     ("Do you obtain the necessary permits for fence installation?",

@@ -36,7 +36,7 @@ THEME = dict(
     town_sections=["intro", "faq", "nearby", "materials"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
+LICENSED = "Serving communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Start Your Project", "glance": "Specs at a Glance", "or_call": "or call", "read_more": "View details &rarr;",
@@ -174,7 +174,7 @@ CONTENT = {
         ("Do I need association approval for a fence in Westchase?",
          "In most cases, yes. Westchase homes are part of a community association that reviews exterior modifications, including fences. We provide a proposal with the site plan and product details reviewers usually ask for. See our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a>."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. A certificate of insurance is available on request."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. A certificate of insurance is available on request."),
         ("Who issues the fence permit?",
          "Most of this area is unincorporated Hillsborough County, so permits go through the county; some addresses fall inside Tampa city limits. We confirm which applies and give you the fence diagram to submit."),
         ("Which material is most common in Westchase?",

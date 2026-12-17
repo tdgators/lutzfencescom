@@ -34,7 +34,7 @@ THEME = dict(
     town_sections=["intro", "materials", "faq", "nearby"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
+LICENSED = "Serving communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Book a Free Consultation", "glance": "Highlights", "or_call": "or call us at", "read_more": "Learn more &rarr;",
@@ -194,7 +194,7 @@ CONTENT = {
         ("Will my HOA need to approve my fence?",
          "In most New Tampa communities, yes. Neighborhoods such as Tampa Palms, Hunter's Green, Cross Creek, and K-Bar Ranch generally require architectural review. We'll help you choose an approvable design and prepare the details your committee needs — see our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a>."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We're glad to provide a certificate of insurance."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We're glad to provide a certificate of insurance."),
         ("Do I need a permit for a fence in Tampa?",
          "It depends on your address. Tampa, Temple Terrace and unincorporated Hillsborough County each set their own rules. Temple Terrace requires a permit, and the county exempts wood, PVC and chain link fences. We confirm the rules for your address and draw the fence diagram you submit with the permit."),
         ("What's the best fence for a home that backs up to a preserve or pond?",

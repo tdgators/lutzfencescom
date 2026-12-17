@@ -147,7 +147,7 @@ def home_gallery(alt=True):
 
 def home_why(alt=False):
     items = T("home.why.items", [
-        ("Licensed &amp; Insured", f"Serving {SITE['licensed_in']}, licensed, with general liability and workers' compensation insurance on every job."),
+        ("Licensed &amp; Insured", f"Serving communities in {SITE['licensed_in']}, licensed, with general liability and workers' compensation insurance on every job."),
         ("Free Estimates", "Every estimate is free, with no obligation and no pressure."),
         ("76-Week Workmanship Warranty", "Every installation is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, plus the manufacturer's warranty on materials."),
         COPY['why_local'],

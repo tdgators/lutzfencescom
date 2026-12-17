@@ -63,7 +63,7 @@ COPY = dict(
     town_why=[
         "Tom &amp; Kate Donnelly own {brand}, so {town} customers deal with the people responsible for the layout, the crew and the follow-up.",
         "Every {town} installation carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, while the materials keep their manufacturer's coverage.",
-        "{brand} serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we look up the county rules for your {town} address before we draw the line.",
+        "{brand} serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we look up the county rules for your {town} address before we draw the line.",
     ],
     town_permit=[
         "{town} is part of unincorporated Hillsborough County, so county rules apply rather than a city's. What a fence needs depends on its type, its location on the lot and whether it guards a pool; we check the rules for your address and draw the fence diagram you'd send with a permit application.",
@@ -99,7 +99,7 @@ THEME = dict(
     town_sections=["intro", "faq", "nearby", "materials"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured, carrying general liability and workers' compensation."
+LICENSED = "Serving communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured, carrying general liability and workers' compensation."
 
 CONTENT = {
     "labels": {"estimate": "Schedule a Property Walk", "glance": "At a Glance", "or_call": "or phone", "read_more": "Keep reading &rarr;",
@@ -108,7 +108,7 @@ CONTENT = {
                "related_new": "Related Reading", "page_faq": "Common Questions",
                "modal_title": "Schedule Your Free Property Walk"},
     "trust": [
-        ("Licensed &amp; Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
+        ("Licensed &amp; Insured", "Serving communities in Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
         ("Yard &amp; Acreage", "Privacy, pool and field fencing"),
         ("76-Week Warranty", '<a href="warranty.html">Covers our workmanship</a>'),
         ("Owner-Led", "Tom &amp; Kate Donnelly"),
@@ -321,7 +321,7 @@ CONTENT = {
         ("Can you fence my backyard and my pasture in the same project?",
          "Yes, and that's often the better way to do it. We plan both sections on one layout so the materials meet properly at the transition, the gates line up, and the crews work in a logical order. You get one quote covering everything."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, including general liability and workers' compensation. We can send a certificate of insurance on request."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, including general liability and workers' compensation. We can send a certificate of insurance on request."),
         ("Does a fence in Valrico need a permit?",
          "Valrico is unincorporated Hillsborough County, so county rules apply. Requirements depend on the type of fence, where it sits and whether it serves as a pool barrier. We check the rules for your address and draw the fence diagram you'd send with a permit application."),
         ("What fencing works for horses or other livestock?",

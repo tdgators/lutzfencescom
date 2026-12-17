@@ -73,7 +73,7 @@ COPY = dict(
     town_why=[
         "Tom &amp; Kate Donnelly own {brand}, so the people explaining your {town} quote are the ones accountable for the result.",
         "Your {town} installation carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, while materials keep the coverage their makers provide.",
-        "{brand} serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we'll walk you through which approvals your {town} address needs.",
+        "{brand} serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we'll walk you through which approvals your {town} address needs.",
     ],
     town_permit=[
         "{town} is unincorporated, so Hillsborough County is the government reviewing fence work there, and your association may have its own say first. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide.",
@@ -109,7 +109,7 @@ THEME = dict(
     town_sections=["intro", "faq", "materials", "nearby"],
 )
 
-LICENSED = "76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, carrying general liability and workers' compensation coverage."
+LICENSED = "76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, carrying general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Plan My Fence", "glance": "Before You Decide", "or_call": "or reach us at", "read_more": "Keep going &rarr;",
@@ -118,7 +118,7 @@ CONTENT = {
                "related_new": "Next on Your Reading List", "page_faq": "First-Timer Questions",
                "modal_title": "Plan Your Fence With Us"},
     "trust": [
-        ("Licensed &amp; Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties"),
+        ("Licensed &amp; Insured", "Serving communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties"),
         ("Every Step Explained", "Approval, layout, locate, install"),
         ("76-Week Warranty", '<a href="warranty.html">For how we build it</a>'),
         ("Owned by Tom &amp; Kate", "76 FENCE Tampa"),
@@ -331,7 +331,7 @@ CONTENT = {
         ("I've never bought a fence. Where do I start?",
          "With a phone call or a free visit. We look at the yard, ask what the fence needs to do, and explain the order things happen in: association approval, layout from your survey, any permit, the utility locate, then installation. You'll get an itemized written quote to think over."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, with general liability and workers' compensation. We can send a certificate of insurance if your association asks for one."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, with general liability and workers' compensation. We can send a certificate of insurance if your association asks for one."),
         ("Do I need a permit for a fence in Riverview?",
          "Riverview is unincorporated, so Hillsborough County is the permitting authority. Whether a permit applies can depend on the type of fence, its location and whether it encloses a pool. We look up what your address needs, and if a permit applies, you submit it with the fence diagram we provide."),
         ("Does my HOA have to approve the fence first?",

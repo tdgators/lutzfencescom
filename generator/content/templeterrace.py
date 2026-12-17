@@ -83,7 +83,7 @@ COPY = dict(
     town_why=[
         "Tom &amp; Kate Donnelly own {brand}; the people who walk your {town} lot and price the work are the same people you call if anything needs attention later.",
         "Workmanship on every {town} job is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, and materials keep their makers' own coverage.",
-        "{brand} serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we sort out which government reviews fence work at your {town} address.",
+        "{brand} serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, and we sort out which government reviews fence work at your {town} address.",
     ],
     town_permit=[
         "Who reviews a fence near {town} depends on which side of a city line the lot sits: the City of Temple Terrace, the City of Tampa, or Hillsborough County. We check which rules cover your address and supply the fence diagram for any permit you apply for.",
@@ -120,7 +120,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "faq", "materials"],
 )
 
-LICENSED = "76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured; general liability and workers' compensation policies cover each crew on site."
+LICENSED = "76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured; general liability and workers' compensation policies cover each crew on site."
 
 CONTENT = {
     "labels": {"estimate": "Schedule a Walk-Around", "glance": "Quick Take", "or_call": "or phone", "read_more": "Continue &rarr;",
@@ -129,7 +129,7 @@ CONTENT = {
                "related_new": "Read Next", "page_faq": "Asked in Temple Terrace",
                "modal_title": "Schedule Your Walk-Around"},
     "trust": [
-        ("Licensed &amp; Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas &amp; Polk"),
+        ("Licensed &amp; Insured", "Serving communities in Hillsborough, Pasco, Hernando, Pinellas &amp; Polk"),
         ("Old Fence Removed", "Taken down and carted away"),
         ("76-Week Warranty", '<a href="warranty.html">On the installation</a>'),
         ("Tom &amp; Kate Donnelly", "Owners, 76 FENCE Tampa"),
@@ -342,7 +342,7 @@ CONTENT = {
         ("Do you remove the old fence when you replace it?",
          "Yes. On a replacement we take the old fence down, pull or cut out the old posts, and haul everything off the property. Removal and disposal appear as their own line on your quote."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, including general liability and workers' compensation. We can provide a certificate of insurance on request."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and insured, including general liability and workers' compensation. We can provide a certificate of insurance on request."),
         ("Who issues fence permits around Temple Terrace?",
          "It depends on the address. Inside city limits it's the City of Temple Terrace; Temple Crest and some addresses near USF are in the City of Tampa; Thonotosassa and the University area are unincorporated Hillsborough County. We check which rules cover your address and supply the fence diagram for any permit you apply for."),
         ("Will the work hurt my oak trees?",

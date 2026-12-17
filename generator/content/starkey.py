@@ -35,7 +35,7 @@ THEME = dict(
     town_sections=["intro", "materials", "faq", "nearby"],
 )
 
-LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
+LICENSED = "Serving communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Get My Free Quote", "glance": "Good to Know", "or_call": "or call", "read_more": "Learn more &rarr;",
@@ -166,7 +166,7 @@ CONTENT = {
         ("Do I need HOA approval for a fence in Starkey Ranch?",
          "Most likely. Planned communities like Starkey Ranch and Trinity typically have fence standards and a review process. We'll give you the details your HOA needs — see our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a>."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We can share a certificate of insurance."),
+         "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We can share a certificate of insurance."),
         ("What's the best fence for small dogs?",
          "Puppy-picket aluminum (extra pickets along the bottom) or a privacy fence with tight gaps. We'll also make sure gates latch securely."),
         ("Can you keep my dog from digging under the fence?",
