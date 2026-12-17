@@ -3,7 +3,6 @@
 from pathlib import Path
 from data import SITE, TOWNS, COPY, CURRENT, THEME, T, MATERIALS, STYLES, COMMERCIAL, OTHER_SERVICES, FAQS, PRICING_TABLE, WARRANTY, HOA_GUIDE, FENCE_CARE, FINANCING, GOOGLE_REVIEWS
 from neighbors import neighbor_links
-from fence_rules import rules_section
 from templates import write_page, write_404, page, page_hero, faq_accordion, mini_quote_form, contact_form_card, map_section, town_chips, cta_banner, fence_illustration, warranty_seal, warranty_callout
 
 
@@ -490,6 +489,7 @@ def build_contact():
 
 # ---------------------------------------------------------------- FAQ
 def build_faq():
+    from fence_rules import rules_section
     content = page_hero("FAQ", T("faq.title", "Frequently Asked Questions"),
         T("faq.lead", COPY['faq_lead']),
         [("Home", "index.html"), ("FAQ", None)])
