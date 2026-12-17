@@ -249,7 +249,7 @@ CONTENT = {
             "meta": "Wood fence installation in Town 'n' Country and Egypt Lake-Leto.",
             "intro": ["Wood suits many of the established neighborhoods around Westchase, like Town 'n' Country and Egypt Lake-Leto, and allows custom designs."],
             "sections": [("Specs", ["Cedar or pressure-treated pine in board-on-board, shadowbox, or horizontal designs. Plan to seal or stain periodically."])],
-            "glance": ["Cedar or pine", "Custom designs", "Staining available"],
+            "glance": ["Cedar or pine", "Custom designs", "Staining for fences we install"],
         },
         "composite-fence": {
             "tagline": "Premium wood look, minimal upkeep.",

@@ -306,6 +306,8 @@ def build_other_services():
     for o in OTHER_SERVICES:
         if guide_layout():
             c = T(f"other.{o['slug']}")
+            if o["slug"] == "fence-staining":
+                c = dict(c, intro=c["intro"] + ["We stain and seal wood fences that we installed. New wood needs 2-3 months to dry out before its first coat."])
             others = [x for x in OTHER_SERVICES if x["slug"] != o["slug"]][:3]
             guide_page(f"{o['slug']}.html",
                 [("Home", "index.html"), ("Other Services", None), (o["name"], None)],

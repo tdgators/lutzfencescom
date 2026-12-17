@@ -232,7 +232,7 @@ CONTENT = {
             "cards": [
                 ("How the Footage Divides", "A short run of privacy fence near the house and a long run of open fence out back price very differently. The split matters as much as the total."),
                 ("Gates and Openings", "Equipment gates, driveway gates and pool gates each add to the cost, and wide openings need heavier posts."),
-                ("Ground Conditions", "Clearing brush along an overgrown line, or working around trees and low spots, can add labor. We note it on the quote."),
+                ("Ground Conditions", "Working around trees and low spots can add labor, and we note it on the quote. We can remove small amounts of brush, but an overgrown line needs a professional clearing company first."),
             ],
         },
         "pricing": {

@@ -241,8 +241,8 @@ CONTENT = {
             "tagline": "Natural character for older homes.",
             "meta": "Wood fence installation in Hyde Park, Palma Ceia, and South Tampa.",
             "intro": ["Wood suits the bungalows and older homes found across South Tampa, and it's flexible for custom designs."],
-            "sections": [("Care", ["Florida humidity is hard on wood. Sealing or staining protects it; we offer <a href=\"fence-staining.html\">staining and sealing</a>."])],
-            "glance": ["Cedar or pine", "Custom designs", "Staining available"],
+            "sections": [("Care", ["Florida humidity is hard on wood. Sealing or staining protects it; we offer <a href=\"fence-staining.html\">staining and sealing</a> for fences we installed."])],
+            "glance": ["Cedar or pine", "Custom designs", "Staining for fences we install"],
         },
         "steel-wrought-iron-fence": {
             "tagline": "Classic ornamental fencing with presence.",

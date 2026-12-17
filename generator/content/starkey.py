@@ -243,7 +243,7 @@ CONTENT = {
             "meta": "Wood fence installation in Odessa and Keystone.",
             "intro": ["Wood gives a warm, natural look and works well on larger Odessa and Keystone lots where you want a classic feel."],
             "sections": [("Upkeep", ["Seal or stain within the first year and every few years after to keep it looking its best."])],
-            "glance": ["Cedar or pine", "Natural look", "Staining available"],
+            "glance": ["Cedar or pine", "Natural look", "Staining for fences we install"],
         },
         "composite-fence": {
             "tagline": "Wood look without the weekend chores.",
