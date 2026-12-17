@@ -16,7 +16,7 @@ permits go through the City of Plant City; unincorporated areas go through Hills
 No official City of Plant City fence rule was found online (Dec 2026), so nothing beyond the hedge
 "we tell you what your address calls for and give you the diagram for any permit you submit" is said. Never name manufacturers or
 quote numbers, heights or setbacks beyond the state pool law. Licensing and insurance wording must
-match sites.py. Polk County is outside the license area and is not mentioned.
+match sites.py. Licensing covers Hillsborough, Pasco, Hernando, Pinellas and Polk (Dec 2026).
 
 Town locations checked Dec 2026:
 - Plant City: incorporated city in Hillsborough County (Wikipedia "Plant City, Florida").
@@ -81,7 +81,7 @@ COPY = dict(
     town_why=[
         "Tom &amp; Kate Donnelly own {brand}, and the same owners who sign the {town} quote are the ones who hear about it if something needs fixing.",
         "Workmanship on every {town} job is covered by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>; the materials carry their makers' own coverage.",
-        "{brand} is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we confirm which office governs a {town} address before the price is locked.",
+        "{brand} is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we confirm which office governs a {town} address before the price is locked.",
     ],
     town_permit=[
         "{town} is an incorporated city, so fence work inside its limits goes through the City of Plant City. Some addresses with a Plant City mailing label sit outside those limits in unincorporated Hillsborough County. We tell you what your address calls for and give you the diagram for any permit you submit.",
@@ -121,7 +121,7 @@ THEME = dict(
     town_sections=["intro", "materials", "faq", "nearby"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, and Hernando counties and fully insured, carrying general liability and workers' compensation coverage for our crews."
+LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, carrying general liability and workers' compensation coverage for our crews."
 
 CONTENT = {
     "labels": {"estimate": "Line Up a Free Quote", "glance": "The Main Points", "or_call": "or ring us at", "read_more": "See how it works &rarr;",
@@ -130,7 +130,7 @@ CONTENT = {
                "related_new": "Read This Next", "page_faq": "What Owners Ask Us",
                "modal_title": "Line Up Your Free Plant City Quote"},
     "trust": [
-        ("Licensed in Three Counties", "Hillsborough, Pasco &amp; Hernando counties"),
+        ("Licensed in Five Counties", "Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
         ("Built for Hard Use", "Dogs, stock, kids and trucks"),
         ("76 Weeks on Workmanship", '<a href="warranty.html">See the warranty</a>'),
         ("Owners on Call", "Tom &amp; Kate Donnelly"),
@@ -343,7 +343,7 @@ CONTENT = {
         ("Do you handle both backyard fences and farm fencing?",
          "Yes. One week it's a privacy fence in a newer subdivision, the next it's a cross fence splitting a pasture. Either way we start by asking what the fence has to withstand, then build to that."),
         ("Is your company licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, with general liability and workers' compensation. We'll send a certificate of insurance on request."),
+         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, with general liability and workers' compensation. We'll send a certificate of insurance on request."),
         ("Who issues fence permits in Plant City?",
          "That depends on the exact address. Inside city limits, including Walden Lake, permits go through the City of Plant City. Outside them, Hillsborough County is the authority, even when the mailing address reads Plant City. We tell you what your address calls for and give you the diagram for any permit you submit."),
         ("My wood fence is rotting at the bottom. Repair or replace?",

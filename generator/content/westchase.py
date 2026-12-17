@@ -3,7 +3,7 @@
 
 Voice: crisp, modern, process-oriented. Audience: homeowners in Westchase's master-planned villages
 (community-association modification review), Citrus Park, Town 'n' Country, and Egypt Lake-Leto —
-all Hillsborough County. Pinellas towns are deliberately excluded (not licensed there). Keep every
+all Hillsborough County. Pinellas towns were left out when this was written; 76 FENCE Tampa is licensed there as of Dec 2026. Keep every
 claim factual; licensing/insurance wording must match sites.py. Territory FL46."""
 
 THEME = dict(
@@ -36,7 +36,7 @@ THEME = dict(
     town_sections=["intro", "faq", "nearby", "materials"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, and Hernando counties and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Start Your Project", "glance": "Specs at a Glance", "or_call": "or call", "read_more": "View details &rarr;",
@@ -174,7 +174,7 @@ CONTENT = {
         ("Do I need association approval for a fence in Westchase?",
          "In most cases, yes. Westchase homes are part of a community association that reviews exterior modifications, including fences. We provide a proposal with the site plan and product details reviewers usually ask for. See our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a>."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and carries general liability and workers' compensation insurance. A certificate of insurance is available on request."),
+         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and carries general liability and workers' compensation insurance. A certificate of insurance is available on request."),
         ("Who issues the fence permit?",
          "Most of this area is unincorporated Hillsborough County, so permits go through the county; some addresses fall inside Tampa city limits. We confirm which applies and give you the fence diagram to submit."),
         ("Which material is most common in Westchase?",

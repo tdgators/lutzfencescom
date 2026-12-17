@@ -21,8 +21,8 @@ COMMON = dict(
     lutz_phone="813-669-4511",
     lutz_phone_tel="+18136694511",
     email="tampa@76fence.com",
-    licensed_in="Hillsborough, Pasco, and Hernando counties",  # contractor licensing (not all 50 states)
-    licensed_short="Hillsborough, Pasco &amp; Hernando Counties",
+    licensed_in="Hillsborough, Pasco, Hernando, Pinellas, and Polk counties",  # contractor licensing (not all 50 states)
+    licensed_short="Hillsborough, Pasco, Hernando, Pinellas &amp; Polk Counties",
     state="FL",
     state_full="Florida",
     fb="https://www.facebook.com/76FenceLutz",
@@ -98,7 +98,7 @@ SITES = {
             town_why=[
                 "We're locally owned and operated, backed by the training and manufacturer relationships of the national {brand} network — so you get big-company buying power with small-business accountability.",
                 "Every {town} estimate is free, and every installation is backed by the manufacturer's warranty plus our own <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we give you a fence diagram to submit if your {town} project needs a permit.",
+                "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we give you a fence diagram to submit if your {town} project needs a permit.",
             ],
             town_permit=[
                 "Whether your fence needs a local permit depends on your address, the height and material, and where it goes. If your property has a pool, your fence or gate also needs to meet Florida's residential pool safety barrier law. {town} homeowners submit the permit themselves, and we give you a fence diagram to go with it.",
@@ -231,7 +231,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly and backed by the national {brand} network — a local team you can reach, with national buying power.",
                 "Every {town} estimate is free, and every installation comes with the manufacturer's warranty plus our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we confirm {town} permit and HOA requirements before install day.",
+                "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we confirm {town} permit and HOA requirements before install day.",
             ],
             town_permit=[
                 "Fence permits around {town} depend on whether you're in the City of Tampa, Temple Terrace, or unincorporated Hillsborough County. We check your address and give you the fence diagram if you need to submit a permit.",
@@ -272,7 +272,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-run by Tom &amp; Kate Donnelly, so {town} customers deal directly with the people responsible for the work.",
                 "Every {town} installation carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> on top of the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we provide the fence diagram when a {town} project needs a Hillsborough County permit.",
+                "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we provide the fence diagram when a {town} project needs a Hillsborough County permit.",
             ],
             town_permit=[
                 "{town} is in unincorporated Hillsborough County, where wood, PVC and chain link fences are on the county's permit-exempt list. Zoning rules still apply, so we check the requirements for your address.",
@@ -313,7 +313,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly — {town} customers have a direct line to the owners.",
                 "Every {town} project includes our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> and the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we give you the diagram to submit when a {town} fence needs a permit.",
+                "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we give you the diagram to submit when a {town} fence needs a permit.",
             ],
             town_permit=[
                 "Most of {town} sits in unincorporated Hillsborough County, so permits go through the county; parts of the area fall inside Tampa city limits. We confirm which applies to your address.",
@@ -355,7 +355,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly, so your {town} project has a direct line to the owners.",
                 "Every {town} fence carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> plus the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we draw the fence diagram you submit for a City of Tampa permit on {town} projects.",
+                "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we draw the fence diagram you submit for a City of Tampa permit on {town} projects.",
             ],
             town_permit=[
                 "{town} is inside Tampa city limits, so the city's fence rules apply, and homes in local historic districts can need historic preservation review as well. We check your address before we quote.",
@@ -393,7 +393,7 @@ SITES = {
             town_why=[
                 "{brand} is owner-operated by Tom &amp; Kate Donnelly, so {town} customers reach the people accountable for the work.",
                 "Every {town} installation includes our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> and the manufacturer's material warranty.",
-                "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we provide the fence diagram for permits on {town} projects.",
+                "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we provide the fence diagram for permits on {town} projects.",
             ],
             town_permit=[
                 "Depending on the address, {town} projects go through Pasco County or Hillsborough County permitting. We confirm which applies and give you the fence diagram to submit.",

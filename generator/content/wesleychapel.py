@@ -39,7 +39,7 @@ COPY = dict(
     town_why=[
         "Tom &amp; Kate Donnelly own and run {brand}, so a {town} homeowner with a question reaches the people who made the plan.",
         "Each {town} fence is covered by the manufacturer's material warranty and by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
-        "We're licensed in Hillsborough, Pasco, and Hernando counties and fully insured, and we provide the fence diagram for any Pasco County permit a {town} job needs.",
+        "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we provide the fence diagram for any Pasco County permit a {town} job needs.",
     ],
     town_permit=[
         "{town} sits in unincorporated Pasco County, so there's no city permit office involved; any permit your fence needs is a Pasco County permit. Requirements depend on the fence and the lot, and we check them for your address.",
@@ -75,7 +75,7 @@ THEME = dict(
     town_sections=["intro", "materials", "nearby", "faq"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, and Hernando counties and fully insured. Our crews are covered by general liability and workers' comp."
+LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured. Our crews are covered by general liability and workers' comp."
 
 CONTENT = {
     "labels": {"estimate": "Book a Site Visit", "glance": "Quick Facts", "or_call": "or call", "read_more": "Details &rarr;",
@@ -227,7 +227,7 @@ CONTENT = {
         ("Does my Wesley Chapel HOA have to approve the fence?",
          "Almost certainly. Most Wesley Chapel communities have fence guidelines and a review step before anything goes in. You submit it, and we give you the fence drawing and product details; our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> explains what's usually included."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and fully insured, including general liability and workers' compensation. Ask and we'll send a certificate of insurance."),
+         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, including general liability and workers' compensation. Ask and we'll send a certificate of insurance."),
         ("Who issues fence permits in Wesley Chapel?",
          "Wesley Chapel is unincorporated, so it's Pasco County, not a city. Whether your fence needs a permit depends on what you're building and where, and pool barriers have their own rules. We check for your address and give you a fence diagram to submit if one is required."),
         ("How long does the whole process take?",

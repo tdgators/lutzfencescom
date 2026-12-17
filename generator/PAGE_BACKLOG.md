@@ -129,6 +129,6 @@ pages, 2-3 guides and 2 trust pages put every new site at roughly **54-58 pages*
 - No two sites get the same guide text. Shared topics are rewritten per site, or
   live on one site only.
 - Keep the 76 FENCE Tampa / licensing wording rules (licensed in Hillsborough,
-  Pasco and Hernando counties; fully insured).
+  Pasco, Hernando, Pinellas, and Polk counties; fully insured).
 - AI imagery is scenery only, never presented as our installs; projects use real photos.
 - New pages go through review before publishing.
