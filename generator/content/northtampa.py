@@ -196,7 +196,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and carries general liability and workers' compensation insurance. We're glad to provide a certificate of insurance."),
         ("Do I need a permit for a fence in Tampa?",
-         "Fences inside Tampa city limits generally need a permit through the City of Tampa, while Temple Terrace and unincorporated Hillsborough County have their own processes. We confirm the rules for your address and draw the fence diagram you submit with the permit."),
+         "It depends on your address. Tampa, Temple Terrace and unincorporated Hillsborough County each set their own rules. Temple Terrace requires a permit, and the county exempts wood, PVC and chain link fences. We confirm the rules for your address and draw the fence diagram you submit with the permit."),
         ("What's the best fence for a home that backs up to a preserve or pond?",
          "Aluminum is the most popular choice — it secures the yard without blocking the view, and it's often what HOAs require along water and preserve lots. We also check for easements and setbacks before laying out the fence line."),
         ("Can you build a pool fence that meets Florida code?",

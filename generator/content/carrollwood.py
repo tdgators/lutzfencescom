@@ -164,7 +164,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and carries general liability and workers' compensation insurance. We can provide a certificate of insurance on request."),
         ("Do I need a permit for a fence in Carrollwood?",
-         "Carrollwood, Northdale, and Lake Magdalene are in unincorporated Hillsborough County, where fence work generally goes through the county's permitting process. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
+         "Carrollwood, Northdale, and Lake Magdalene are in unincorporated Hillsborough County, where wood, PVC and chain link fences are on the county's permit-exempt list. Zoning rules still apply. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
         ("Can you reuse my old fence posts?",
          "We generally don't. Old posts are often the weakest part of an aging fence, so we set new posts in concrete to give the new fence a solid foundation."),
         ("What's the best replacement for an old wood fence?",

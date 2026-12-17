@@ -102,7 +102,7 @@ CONTENT = {
             "intro": "South Tampa Fence is part of 76 FENCE Tampa, owned and operated by Tom &amp; Kate Donnelly.",
             "items": [
                 ("Licensed &amp; Insured", LICENSED),
-                ("Permit Diagrams Provided", "Inside Tampa city limits, fence work generally needs a City of Tampa permit. You submit it, and we give you the fence diagram."),
+                ("Permit Diagrams Provided", "Inside Tampa city limits, the city sets the fence rules. If you need a permit, you submit it, and we give you the fence diagram."),
                 ("76-Week Workmanship Warranty", "Every fence carries our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a> and the manufacturer's warranty."),
                 ("Owner-Operated", "You work directly with the owners, from estimate to final walkthrough."),
                 ("Careful on Tight Sites", "We plan access, protect landscaping, and keep a tidy site on close-set lots."),
@@ -168,7 +168,7 @@ CONTENT = {
     },
     "faqs": [
         ("Do I need a permit for a fence in South Tampa?",
-         "South Tampa is inside Tampa city limits, where fence work generally requires a City of Tampa permit. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
+         "South Tampa is inside Tampa city limits, so the City of Tampa sets the fence rules. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, and Hernando counties and carries general liability and workers' compensation insurance. We can provide a certificate of insurance."),
         ("My home is in a historic district. Does that change anything?",

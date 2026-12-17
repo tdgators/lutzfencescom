@@ -66,7 +66,7 @@ def build_towns():
       <div>
         <p>{intro}</p>
         <p>{why}</p>
-        <p>{permit}</p>{note_html}
+        <p>{permit} <a href="faq.html#fence-rules">See the local fence rules</a>.</p>{note_html}
       </div>
       <div class="tile-img">{fence_illustration(TOWN_HERO_KINDS[i % len(TOWN_HERO_KINDS)])}</div>
     </div>
