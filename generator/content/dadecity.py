@@ -74,7 +74,7 @@ COPY = dict(
     town_why=[
         "Owners Tom &amp; Kate Donnelly run {brand}, so the people who plan a {town} fence are the same people who answer for it later.",
         "Each {town} project is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>; manufacturers warrant the materials on their own terms.",
-        "{brand} is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we confirm which rules govern your {town} address before the quote is final.",
+        "{brand} serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured, and we confirm which rules govern your {town} address before the quote is final.",
     ],
     town_permit=[
         "{town} is an incorporated municipality, so its own rules apply inside the limits, and a mailing address doesn't always tell you whether a lot is inside them. We check who governs your address and draw the fence diagram you'll submit with any permit application.",
@@ -110,7 +110,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "materials", "faq"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, with general liability and workers' compensation in place."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured, with general liability and workers' compensation in place."
 
 CONTENT = {
     "labels": {"estimate": "Arrange a Visit", "glance": "Worth Knowing", "or_call": "or call us at", "read_more": "Read the rest &rarr;",
@@ -119,7 +119,7 @@ CONTENT = {
                "related_new": "Also Worth Reading", "page_faq": "Questions We Hear",
                "modal_title": "Arrange Your Free Visit"},
     "trust": [
-        ("Licensed &amp; Insured", "Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
+        ("Licensed &amp; Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
         ("Town &amp; Country", "Picket, privacy, pasture and gates"),
         ("76-Week Warranty", '<a href="warranty.html">On our workmanship</a>'),
         ("Locally Owned", "Tom &amp; Kate Donnelly"),
@@ -332,7 +332,7 @@ CONTENT = {
         ("Do you build both in-town fences and pasture fencing?",
          "Yes. Some weeks we're setting a picket front near downtown and a cattle line on a country road. The visit is the same either way: we look at the house, the land and how you use them, then recommend what fits."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, including general liability and workers' compensation. A certificate of insurance is available on request."),
+         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured, including general liability and workers' compensation. A certificate of insurance is available on request."),
         ("Who issues the permit for a fence in Dade City?",
          "It depends on the exact address. Inside the city limits, permits go through the City of Dade City; outside them, Pasco County handles it, even if your mailing address says Dade City. San Antonio and Saint Leo are their own municipalities. We check who governs your address and draw the fence diagram you'll submit with any permit application."),
         ("What fence works for cattle?",

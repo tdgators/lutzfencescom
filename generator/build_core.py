@@ -37,7 +37,7 @@ def site_faqs():
 def trust_strip():
     """Row of verified trust points under the homepage hero (only claims we can back up)."""
     items = T("trust", [
-        ("Licensed", SITE['licensed_short']),
+        ("Serving", SITE['licensed_short']),
         ("Fully Insured", "General liability &amp; workers' comp"),
         ("76-Week Warranty", '<a href="warranty.html">Workmanship guaranteed</a>'),
         ("Free Estimates", "Written, no obligation"),
@@ -147,7 +147,7 @@ def home_gallery(alt=True):
 
 def home_why(alt=False):
     items = T("home.why.items", [
-        ("Licensed &amp; Fully Insured", f"Licensed in {SITE['licensed_in']}, with general liability and workers' compensation insurance on every job."),
+        ("Licensed &amp; Fully Insured", f"Serving {SITE['licensed_in']}, licensed, with general liability and workers' compensation insurance on every job."),
         ("Free Estimates", "Every estimate is free, with no obligation and no pressure."),
         ("76-Week Workmanship Warranty", "Every installation is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, plus the manufacturer's warranty on materials."),
         COPY['why_local'],
@@ -414,7 +414,7 @@ def build_about():
 <section class="section">
   <div class="container">
     <div class="grid grid-4 center">
-      <div class="badge">Licensed — {SITE['licensed_short']}</div>
+      <div class="badge">Serving {SITE['licensed_short']}</div>
       <div class="badge">Fully Insured</div>
       <a class="badge" href="warranty.html">76-Week Workmanship Warranty</a>
       <div class="badge">Family Owned &amp; Operated</div>

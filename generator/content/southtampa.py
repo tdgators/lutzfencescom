@@ -35,7 +35,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "faq", "materials"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Request an Estimate", "glance": "In Brief", "or_call": "or call", "read_more": "Continue reading &rarr;",
@@ -170,7 +170,7 @@ CONTENT = {
         ("Do I need a permit for a fence in South Tampa?",
          "South Tampa is inside Tampa city limits, so the City of Tampa sets the fence rules. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and carries general liability and workers' compensation insurance. We can provide a certificate of insurance."),
+         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We can provide a certificate of insurance."),
         ("My home is in a historic district. Does that change anything?",
          "It can. Homes in local historic districts, such as Hyde Park, may need historic preservation review for exterior changes like fences. We check your address before we design so the schedule accounts for it."),
         ("How tall can my front-yard fence be?",

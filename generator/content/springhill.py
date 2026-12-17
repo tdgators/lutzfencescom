@@ -56,7 +56,7 @@ COPY = dict(
     town_why=[
         "{brand} is run by its owners, Tom &amp; Kate Donnelly, so {town} homeowners always know who is responsible for the work and who to call.",
         "Each {town} fence comes with our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>, and the materials keep their own manufacturer's warranty.",
-        "We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we look into the permit and neighborhood rules for your {town} address before we write the quote.",
+        "We serve Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and are licensed and fully insured, and we look into the permit and neighborhood rules for your {town} address before we write the quote.",
     ],
     town_permit=[
         "{town} is in unincorporated Hernando County, so any permit or zoning review for a fence goes through the county. What's required can depend on the height, the zoning, and whether there's a pool, so we check your address and give you a fence diagram for anything you need to submit.",
@@ -92,7 +92,7 @@ THEME = dict(
     town_sections=["intro", "materials", "nearby", "faq"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Ask for a Free Quote", "glance": "The Short Version", "or_call": "or give us a call at", "read_more": "Read on &rarr;",
@@ -101,7 +101,7 @@ CONTENT = {
                "related_new": "You May Also Want to Read", "page_faq": "Questions We Hear",
                "modal_title": "Tell Us About Your Fence"},
     "trust": [
-        ("Licensed &amp; Insured", "Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
+        ("Licensed &amp; Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas &amp; Polk counties"),
         ("76-Week Warranty", '<a href="warranty.html">On our workmanship</a>'),
         ("Written Quotes", "Free, with no pressure"),
         ("Run by the Owners", "Tom &amp; Kate Donnelly"),
@@ -314,7 +314,7 @@ CONTENT = {
         ("Can you take out my old fence when you put in the new one?",
          "Yes. Removing and hauling away the old fence can be part of the same job. We'll list it on your written quote so there's no question about it."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, with general liability and workers' compensation coverage. We're happy to provide a certificate of insurance."),
+         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured, with general liability and workers' compensation coverage. We're happy to provide a certificate of insurance."),
         ("Do I need a permit for a fence in Spring Hill?",
          "It depends. Spring Hill is unincorporated Hernando County, and whether a fence needs a county permit or zoning review can depend on its height, your zoning, and whether it's part of a pool barrier. We check the current rules for your address and give you a fence diagram for anything you need to submit."),
         ("I live in Timber Pines. Can you still build my fence?",

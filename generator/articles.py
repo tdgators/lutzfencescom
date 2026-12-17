@@ -277,7 +277,7 @@ ARTICLES = {
                 glance=["Check licensing and insurance", "Get every quote in writing", "Ask how the posts are set", "Know who submits permits and HOA requests", "Read the warranty before you sign"],
                 sections=[
                     ("Licensing and insurance", [
-                        "Ask which counties the company is licensed in and ask for a certificate of insurance. A crew working in your yard should be covered if someone gets hurt or something gets damaged. We're licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we'll send the certificate if you ask.",
+                        "Ask which counties the company is licensed in and ask for a certificate of insurance. A crew working in your yard should be covered if someone gets hurt or something gets damaged. We serve Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and are licensed and fully insured, and we'll send the certificate if you ask.",
                     ]),
                     ("A written proposal you can compare", [
                         "A good proposal lists the material, the height, the total length, each gate and its width, and the hardware. It should also say whether removing the old fence and hauling it away is included. Two quotes for \"a six-foot privacy fence\" can be very different jobs once those details are written down.",

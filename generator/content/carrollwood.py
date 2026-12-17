@@ -34,7 +34,7 @@ THEME = dict(
     town_sections=["intro", "nearby", "materials", "faq"],
 )
 
-LICENSED = "Licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured with general liability and workers' compensation coverage."
+LICENSED = "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties; licensed and fully insured with general liability and workers' compensation coverage."
 
 CONTENT = {
     "labels": {"estimate": "Request a Free Estimate", "glance": "What You Get", "or_call": "or call", "read_more": "Read more &rarr;",
@@ -162,7 +162,7 @@ CONTENT = {
         ("Can you remove my old fence?",
          "Yes. We remove and haul away your existing fence as part of the project, listed as a separate line on your quote so you can see exactly what it costs."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and carries general liability and workers' compensation insurance. We can provide a certificate of insurance on request."),
+         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We can provide a certificate of insurance on request."),
         ("Do I need a permit for a fence in Carrollwood?",
          "Carrollwood, Northdale, and Lake Magdalene are in unincorporated Hillsborough County, where wood, PVC and chain link fences are on the county's permit-exempt list. Zoning rules still apply. We check the requirements for your address and give you a fence diagram to submit with the permit if you need one."),
         ("Can you reuse my old fence posts?",

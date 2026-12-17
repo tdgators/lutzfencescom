@@ -78,7 +78,7 @@ COPY = dict(
     town_why=[
         "{brand} is owned by Tom &amp; Kate Donnelly, so the people who sign your {town} quote are the ones who check the finished fence.",
         "Each {town} installation is backed by our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>; the materials keep their own makers' coverage.",
-        "{brand} is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and can send your {town} association a certificate of insurance if it asks.",
+        "{brand} serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured, and can send your {town} association a certificate of insurance if it asks.",
     ],
     town_permit=[
         "{town} is not inside any city, so Hillsborough County is the government that reviews fence work there, and the association usually reviews it before that. We check the rules for your address and provide the fence diagram if you need to apply for a permit.",
@@ -114,7 +114,7 @@ THEME = dict(
     town_sections=["intro", "materials", "nearby", "faq"],
 )
 
-LICENSED = "76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured, and we can send a certificate of insurance to your association."
+LICENSED = "76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured, and we can send a certificate of insurance to your association."
 
 CONTENT = {
     "labels": {"estimate": "Book a Design Visit", "glance": "The Short Version", "or_call": "or call us at", "read_more": "See the details &rarr;",
@@ -123,7 +123,7 @@ CONTENT = {
                "related_new": "Related Reading", "page_faq": "Questions We Hear in FishHawk",
                "modal_title": "Book a FishHawk Design Visit"},
     "trust": [
-        ("Licensed &amp; Fully Insured", "Hillsborough, Pasco, Hernando, Pinellas, and Polk counties"),
+        ("Licensed &amp; Fully Insured", "Serving Hillsborough, Pasco, Hernando, Pinellas, and Polk counties"),
         ("Finished Detail by Detail", "Caps, hinges, latches, top line"),
         ("76-Week Warranty", '<a href="warranty.html">On our installation work</a>'),
         ("Tom &amp; Kate Donnelly", "Owners of 76 FENCE Tampa"),
@@ -336,7 +336,7 @@ CONTENT = {
         ("Does my FishHawk association have to approve the fence?",
          "Yes. Its architectural review signs off on a fence before installation, and a neighborhood association may add rules of its own. We draw the plan and gather the product sheets, you submit them, and we book the crew once you have the approval letter."),
         ("Are you licensed and insured?",
-         "Yes. 76 FENCE Tampa is licensed in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and fully insured. If your association wants a certificate of insurance, we'll send one."),
+         "Yes. 76 FENCE Tampa serves Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and is licensed and fully insured. If your association wants a certificate of insurance, we'll send one."),
         ("Do I need a permit for a fence in FishHawk or Lithia?",
          "Neither has a city government; Hillsborough County handles fence permitting for both. It can matter what kind of fence you're building and whether it surrounds a pool. We check the rules for your address and provide the fence diagram if you need to apply for a permit."),
         ("How do you handle a yard that slopes toward a pond?",
