@@ -232,9 +232,9 @@ CONTENT = {
             "intro": ["If you love the look of wood, a new wood fence built properly — with new posts in concrete and a sealer applied — will far outlast an old fence that was never protected."],
             "sections": [
                 ("Cedar or pine", ["Pressure-treated pine is economical and sturdy; cedar has a richer look and natural insect resistance."]),
-                ("Making it last", ["Seal or stain within the first year and every few years after. We offer <a href=\"fence-staining.html\">staining and sealing</a> to protect your investment."]),
+                ("Making it last", ["Seal or stain within the first year and every few years after. We offer <a href=\"fence-staining.html\">staining and sealing</a> for fences we installed."]),
             ],
-            "glance": ["Cedar or pressure-treated pine", "Privacy, board-on-board, shadowbox", "New posts set in concrete", "Staining service available"],
+            "glance": ["Cedar or pressure-treated pine", "Privacy, board-on-board, shadowbox", "New posts set in concrete", "Staining for fences we install"],
         },
         "aluminum-fence": {
             "tagline": "Open, rust-proof fencing for pools and lakefront yards.",

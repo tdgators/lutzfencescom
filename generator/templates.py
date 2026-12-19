@@ -133,7 +133,7 @@ def footer_html():
     </div>
     <div class="footer-bottom">
       <div>&copy; {SITE['year']} {SITE['brand']}&trade;. All rights reserved. {SITE['name']} is a division of {SITE['parent']}, a registered DBA in the State of {SITE['state_full']}.</div>
-      <div><a href="privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="tel:{SITE['phone_tel']}">{SITE['phone']}</a> &nbsp;|&nbsp; <a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
+      <div><a href="privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="https://76fence.com/tampa/contract-terms" target="_blank" rel="noopener">Contract Terms</a> &nbsp;|&nbsp; <a href="tel:{SITE['phone_tel']}">{SITE['phone']}</a> &nbsp;|&nbsp; <a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
     </div>
   </div>
 </footer>

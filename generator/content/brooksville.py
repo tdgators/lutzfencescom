@@ -275,9 +275,9 @@ CONTENT = {
             "sections": [
                 ("Cedar vs. pressure-treated pine", ["Pressure-treated pine is the budget-friendly choice and holds up well when it's sealed. Cedar costs more but has a richer grain and natural resistance to insects."]),
                 ("Styles we build", ["Stockade, board-on-board, shadowbox, picket, horizontal, and ranch-style rail fences. On hills, wood can be built to follow the slope smoothly."]),
-                ("Keeping it looking good", ["Florida sun and humidity are hard on wood. Plan to seal or stain within the first year and every few years after — we offer <a href=\"fence-staining.html\">staining and sealing</a> too."]),
+                ("Keeping it looking good", ["Florida sun and humidity are hard on wood. Plan to seal or stain within the first year and every few years after — we offer <a href=\"fence-staining.html\">staining and sealing</a> for fences we installed."]),
             ],
-            "glance": ["Cedar or pressure-treated pine", "Easy to adapt to slopes and angles", "Privacy, ranch &amp; picket styles", "Posts set in concrete", "Staining service available"],
+            "glance": ["Cedar or pressure-treated pine", "Easy to adapt to slopes and angles", "Privacy, ranch &amp; picket styles", "Posts set in concrete", "Staining for fences we install"],
         },
         "aluminum-fence": {
             "tagline": "Rust-proof, open, and the go-to for pools and views.",

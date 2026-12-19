@@ -269,9 +269,9 @@ CONTENT = {
             "intro": ["Wood suits established neighborhoods like Temple Terrace and parts of Lutz, where many homes favor a natural, traditional look."],
             "sections": [
                 ("Design choices", ["Board-on-board, shadowbox, horizontal, and capped designs let you tailor the look. Cedar offers a richer grain; pressure-treated pine is more economical."]),
-                ("Upkeep", ["Wood needs sealing or staining to hold up in Florida sun and humidity. We offer <a href=\"fence-staining.html\">staining and sealing</a> to keep it looking its best."]),
+                ("Upkeep", ["Wood needs sealing or staining to hold up in Florida sun and humidity. We offer <a href=\"fence-staining.html\">staining and sealing</a> for fences we installed."]),
             ],
-            "glance": ["Cedar or pressure-treated pine", "Custom designs", "Natural look", "Staining available"],
+            "glance": ["Cedar or pressure-treated pine", "Custom designs", "Natural look", "Staining for fences we install"],
         },
         "aluminum-fence": {
             "tagline": "Elegant, open, and the favorite for pools and preserve lots.",
