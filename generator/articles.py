@@ -61,7 +61,236 @@ R_HORSE = ("Horse &amp; Pasture Fences", "horse-pasture-fence.html", "Rail and m
 R_PICKET = ("Picket Fence", "picket-fence.html", "The classic front-yard fence.")
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
+R_POOL = ("Pool Fences", "pool-fence.html", "Barriers that keep the pool safe and the view open.")
+R_CHAIN = ("Chain Link Fence", "chain-link-fence.html", "Sturdy, practical and easy to maintain.")
+R_SEMI = ("Semi-Privacy Fence", "semi-privacy-fence.html", "Airflow and light with most of the privacy.")
+
 ARTICLES = {
+    "fence-guides/pool-patio-fence-layout": dict(
+        kicker="Fence Guides", photo='pool-fence.webp',
+        photo_alt='Black aluminum pool fence around a lit backyard pool at dusk',
+        blurb='Laying out a pool fence so the patio still works for lounging, cooking and cleaning.',
+        sites={
+            "fishhawk": dict(
+                name='Planning a Fence Around Your Pool and Patio',
+                tagline='The fence has to do its job. It can also leave you a patio you enjoy using.',
+                meta_title='Pool and Patio Fence Layout in FishHawk, FL | {brand}',
+                meta='How FishHawk homeowners lay out a fence around a pool and patio: sight lines from the house, room for furniture, gate placement, pool equipment, privacy panels and planting.',
+                intro=[
+                    "Most pool fence advice stops at safety. That comes first, but you'll also be living with this fence every weekend: walking through its gate with a tray of burgers, looking past it at the water, trimming the plants beside it. A little layout work early makes the finished patio feel planned instead of penned in.",
+                ],
+                glance=[
+                    'Start with how you use the patio',
+                    'Watch the water from the house',
+                    'Put gates on the natural path',
+                    'Keep climbable things away',
+                    'Leave access to the equipment',
+                ],
+                sections=[
+                    ('Draw the patio before the fence', ['Sketch the pool, the deck, the grill, the dining table and the loungers. Then mark how people walk between them. A fence that hugs the coping can leave no room to pull out a chair. One that takes in the whole yard gives you more space but also puts the lawn inside the pool area, which may not be what you want with small children.']),
+                    ('Keep an eye on the water', ['Stand at the kitchen sink and the family room door and check what you can see. Open aluminum between the house and the pool lets you watch swimmers from inside. If you want screening, use it on the sides that face the neighbors rather than between you and the water. A fence never replaces an adult watching.']),
+                    ('Put the gate where people walk', ['People take the shortest route. If the gate is off to one side, somebody will be tempted to prop it open. Place it on the path between the house and the pool, with space to stand while it closes behind you. Pool gates need to close and latch by themselves, so keep mats, planters and door stops out of the way.']),
+                    ("Think about what's next to the fence", ["A bench, a storage box or a big planter against the fence can become a step for a child. Keep those pieces well inside, and choose plants that won't grow into a ladder. Low shrubs and grasses soften the line without blocking the view."]),
+                    ("Don't trap the equipment", ['The pump, filter and heater need regular service. Decide whether they sit inside the fence, outside it, or behind their own screen, and leave the pool company a clear way in. A small screened area can hide the equipment, but it needs airflow and enough space to work.']),
+                    ('Rules for pools and rules for your street', ['Florida has a pool safety law, and local codes can add to it. Those change, so we check what currently applies to your address before we settle the layout. Your association will likely want to review the fence as well. If a permit is needed, you apply as the owner and we give you the fence diagram. Our <a href="pool-fence-inspection-florida.html">pool inspection guide</a> goes into the details.']),
+                ],
+                faqs=[
+                    ('Should the fence go right around the pool or around the yard?', 'Either can work. A closer fence keeps the lawn separate from the water, and a wider one gives the patio more room. We look at how you use the yard and what the rules allow.'),
+                    ('Can I have privacy and still see the pool?', "Yes. A common mix is solid panels along the neighbor's side and open aluminum where you want the view."),
+                    ("When should I plan the fence if I'm building a pool?", "While the pool and deck are still on paper. It's easier to plan posts, gates and equipment access before the deck is poured."),
+                ],
+                related=[R_POOL, R_ALUMINUM, R_GATES],
+            ),
+        },
+    ),
+    "fence-guides/garden-orchard-fence": dict(
+        kicker="Fence Guides", photo='chain-link',
+        photo_alt='Black chain link fence around a planted yard',
+        blurb='Keeping deer, rabbits and dogs out of the vegetables and fruit trees.',
+        sites={
+            "plantcity": dict(
+                name='Fencing a Garden or Small Orchard',
+                tagline="Figure out what's eating the crop first. Then build the fence that stops it.",
+                meta_title='Garden and Orchard Fence Ideas in Plant City, FL | {brand}',
+                meta='Fencing a vegetable garden or a few fruit trees around Plant City: rabbits, deer, dogs and digging animals, mesh and board options, gate width, sunlight and room to grow.',
+                intro=[
+                    "People around Plant City know how to grow things, and plenty of them do it at home: a few rows of vegetables, some citrus, a line of blueberries. Something always shows up to eat it. A garden fence works when it's built for the animal doing the damage, so start by finding out who that is.",
+                ],
+                glance=[
+                    'Identify the animal first',
+                    'Small mesh low for rabbits',
+                    'Height matters for deer',
+                    'Make the gate fit your wheelbarrow',
+                    "Don't shade your own crop",
+                ],
+                sections=[
+                    ("Know what you're up against", ['Tracks, droppings and bite marks tell you a lot. Rabbits work low and leave clean cuts. Deer browse higher up and tear leaves. Raccoons climb, and armadillos root around for insects and wreck the bed on the way. The family dog may be guilty too. Each one gets past a different kind of fence.']),
+                    ('Rabbits and diggers', ["The bottom of the fence does the work here. You want openings too small to squeeze through and an edge that can't be pushed up. Running mesh down into the soil, or bending it outward along the ground, discourages digging. Check the bottom edge after heavy rain, because washed-out sand is an open door."]),
+                    ('Deer', ["Deer jump well, so a low fence mostly slows them down. A taller fence helps, and so does keeping the enclosed area small, since deer tend to avoid jumping into tight spaces. No ordinary garden fence is a guarantee. If height is the plan, check what's allowed on your property before you order."]),
+                    ('Picking the material', ["Chain link is sturdy, lets light and air through, and takes finer mesh along the bottom. Wood posts with welded wire suit a garden close to the house. If the garden is part of the view, a board or picket fence with mesh fixed behind it looks tidier. Skip solid panels on the sunny side, because they'll shade the rows."]),
+                    ('Leave room to work', ["Set the fence back from the beds so you can walk around them, and leave fruit trees the space they'll need when they're grown. Make the gate wide enough for the wheelbarrow, or for the mower or tractor if you'll be bringing one in. Put it on the side where the water and tools are."]),
+                    ('Before you dig', ['Irrigation lines are easy to forget and easy to hit, so mark them. Public utilities need a locate request, and we take care of that when we build. City and county rules differ around here and they get revised, so we check what applies to your address now, including whether an existing farm use makes any difference.']),
+                ],
+                faqs=[
+                    ("What's the best fence to keep rabbits out?", "One with small openings near the ground and a bottom edge that's buried or bent outward so they can't get under."),
+                    ('Will a regular backyard fence stop deer?', 'It may discourage them, but deer can clear many backyard fences. Height and a small enclosed area both help.'),
+                    ('Can you fence just the garden and not the whole yard?', "Yes. A small enclosure can tie into an existing fence or stand on its own. We'll quote the part you need."),
+                ],
+                related=[R_CHAIN, R_SPLIT, R_GATES],
+            ),
+        },
+    ),
+    "fence-guides/corner-lot-fence": dict(
+        kicker="Fence Guides", photo='fence-gates.webp',
+        photo_alt='Dark metal fence and gate in front of a bungalow under oak trees',
+        blurb='Two street sides, one yard: privacy, visibility and curb appeal on a corner.',
+        sites={
+            "templeterrace": dict(
+                name='Fencing a Corner Lot',
+                tagline='A corner house has two fronts. The fence has to look right from both.',
+                meta_title='Corner Lot Fence Ideas in Temple Terrace, FL | {brand}',
+                meta='Planning a fence for a corner lot in Temple Terrace: which side counts as the front, keeping sight lines clear for drivers, privacy on the side street, gates, sidewalks and old trees.',
+                intro=[
+                    "On a corner, the side yard isn't tucked between two houses. It's out on the street where everyone walks and drives by. That makes it the part of the property you'd most like to screen, and also the part where the fence is most visible and most likely to have extra rules. Here's how to think it through.",
+                ],
+                glance=[
+                    'Ask how your side street is treated',
+                    'Keep the corner clear for drivers',
+                    'Mix open and private sections',
+                    'Show the good side to the street',
+                    'Find the real edge of your lot',
+                ],
+                sections=[
+                    ('You may have two front yards', ["Cities often treat the street side of a corner lot differently from an ordinary side yard, and sometimes as a second front. That can affect how tall or solid the fence can be, and how far back it has to sit. How it's handled depends on the city or county and can change, so it's the first thing we check for a corner property."]),
+                    ('Leave drivers a clear view', ["A tall solid fence right at the intersection can hide a child on a bike or a car pulling up to the stop sign. The same goes for the spot where your driveway, or your neighbor's, meets the sidewalk. Even apart from any rule, pulling the fence back or keeping it low and open there is the considerate choice."]),
+                    ('Privacy where you live, openness where they look', ["You don't need one fence all the way around. A solid section can shelter the patio and back yard, then change to something open as it comes toward the street corner. The switch looks best at a natural break, such as the back corner of the house or a gate."]),
+                    ("It's a public face, so finish it like one", ['Neighbors on two streets will see this fence every day. Put the finished side outward, keep the top line steady, and choose a color that belongs with the house. Setting the fence back enough for a strip of planting softens a long run and keeps sprinklers and string trimmers off it.']),
+                    ("The sidewalk isn't always the property line", ["The grass beside the street often includes public right-of-way, even though you're the one who mows it. Your survey shows where your lot really ends. Look for utility boxes, water meters and street trees along that edge too. On these older blocks, large roots may decide where a post can go."]),
+                    ('Use the second street', ["A corner lot has one real advantage: another way in. A side-street gate can make it easier to bring in a mower, a small trailer or trash carts. Ask about driveway and curb rules before planning regular vehicle access, because a gate alone doesn't give you a driveway."]),
+                ],
+                faqs=[
+                    ('Can I put a privacy fence on the street side of my corner lot?', 'Often some version of it, but height and placement may be limited there. We check the current rules for your address before you choose a design.'),
+                    ('Do I need approval?', 'You may need a permit from whoever governs your address. You apply as the owner, and we supply the fence diagram.'),
+                    ('What style suits a corner?', 'A mix usually works well: solid around the private yard, and picket or ornamental metal nearer the street.'),
+                ],
+                related=[R_PICKET, R_SEMI, R_PRIVACY],
+            ),
+        },
+    ),
+    "fence-guides/seasonal-home-fence-checklist": dict(
+        kicker="Fence Guides", photo='vinyl',
+        photo_alt='White vinyl fence around a green backyard',
+        blurb='What to check on the fence before you leave your winter home for the summer.',
+        sites={
+            "zephyrhills": dict(
+                name='Heading North? A Fence Checklist Before You Leave',
+                tagline='Your fence will sit through the rainy season without you. Give it an hour before you go.',
+                meta_title='Seasonal Home Fence Checklist in Zephyrhills, FL | {brand}',
+                meta='A fence checklist for Zephyrhills winter residents: tighten gates, trim plants, move sprinklers, take photos and set up someone to look in, plus low-upkeep choices for a part-time home.',
+                intro=[
+                    "If you spend winters in Zephyrhills and summers somewhere cooler, your fence gets the hard half of the year on its own. Afternoon storms, fast-growing vines and daily sprinklers all go to work while you're away. An hour of attention before you lock up can save you from coming back to a gate lying in the grass.",
+                ],
+                glance=[
+                    'Walk the whole line',
+                    'Latch and secure every gate',
+                    'Cut plants back hard',
+                    'Aim sprinklers away',
+                    'Leave a contact and photos',
+                ],
+                sections=[
+                    ('Walk it and push on it', ['Go along both sides if you can. Give each post a push and look for loose rails, missing caps and boards that are coming away. A small wobble in April can be a down section by September. If something needs repair, book it before your last week in town, not on the way to the airport.']),
+                    ('Settle the gates', ["Gates take the most abuse in the wind. Tighten the hinges, make sure the latch catches, and secure any gate that won't be used so it can't swing for months. If the lawn service needs to get in, tell them which gate to use and how it should be left."]),
+                    ('Cut everything back', ['Plants that touch the fence now will be through it by fall. Trim shrubs well clear, pull vines off at the root, and rake leaves away from the bottom. Look up as well: a dead limb over the fence is worth dealing with before storm season.']),
+                    ('Check the sprinklers', ["A head that hits the fence every morning leaves stains and keeps wood wet. Turn on each zone, watch where the water lands, and adjust anything that's off. If you're on well water, this matters even more, because the minerals can leave rusty marks."]),
+                    ('Bring in what can fly', ["Take down hanging pots, flags, shade cloth and anything tied to the fence. Those things pull on it in the wind and can end up in a neighbor's yard. Don't lean furniture or a boat cover frame against the panels either."]),
+                    ('Take pictures and leave a name', ["Walk the line once more with your phone and photograph every side. If there's storm damage, you'll have a record of how it looked before. Give a neighbor or property manager your number, and ask them to have a look after any big storm."]),
+                    ("If you're due for a new one", ["A part-time home is a good case for vinyl or aluminum, which don't need staining. We can measure while you're here, and work out approvals and dates around your travel. Community rules and local ordinances change, sometimes over the summer, so we check the current ones before building rather than going by last year's."]),
+                ],
+                faqs=[
+                    ("What fence needs the least care when I'm away?", "Vinyl and aluminum. Both still benefit from a rinse, trimmed plants and a gate check, but there's nothing to stain or seal."),
+                    ("Can you install a fence while I'm up north?", "It can often be arranged once you've approved the layout and the approvals are in place. We'd need access and a good way to reach you."),
+                    ("What should I do if a storm damages the fence while I'm gone?", 'Ask someone nearby to take photos and make sure nothing is a hazard, then call us. If you have insurance, contact your insurer before repairs start.'),
+                ],
+                related=[R_VINYL, R_ALUMINUM, R_CARE],
+            ),
+        },
+    ),
+    "fence-guides/long-country-driveway-fence": dict(
+        kicker="Fence Guides", photo='split-rail',
+        photo_alt='Crossbuck wood rail fence along a green lawn',
+        blurb='Fencing both sides of a long drive so it looks good and still works for trucks.',
+        sites={
+            "dadecity": dict(
+                name='Fencing a Long Country Driveway',
+                tagline="It's the first thing visitors see and the last thing you want to mow around.",
+                meta_title='Fencing a Long Country Driveway Near Dade City, FL | {brand}',
+                meta='Ideas for fencing a long driveway or rural frontage near Dade City: one side or both, rail styles, room for trucks and mowing, culverts and ditches, side gates and doing it in stages.',
+                intro=[
+                    "Turn off a county road near Dade City and there's a good chance the house is a long way back. A fence along that drive gives the place an entrance and keeps animals off the lane. It's also a lot of fence, so small decisions about spacing and style get multiplied over hundreds of feet.",
+                ],
+                glance=[
+                    'Decide what it needs to hold',
+                    'Leave wide shoulders',
+                    'Keep ditches and culverts open',
+                    'Add side gates to the fields',
+                    'Build the front first if you like',
+                ],
+                sections=[
+                    ('Is it for looks, for livestock, or both?', ["A decorative rail fence and a working pasture fence can look alike from the road, but they aren't built alike. If cattle, horses or goats will be on the other side, the fence has to be planned for them, often with wire mesh on the animal side. If it's only marking the drive, you can go lighter and space things more simply."]),
+                    ('One side or two', ['Fencing both sides creates a proper lane, so you can move animals across it and leave the entrance gate open during the day. Fencing one side costs less and may be all you need if the other side is woods or lawn. Think about where the lane ends as well, so the fence arrives somewhere sensible near the house.']),
+                    ('Give trucks and mowers some room', ["The gravel may be narrow, but a delivery truck's mirrors aren't. Set the lines back from the edge of the drive so there's space to pass, turn and pull over. That strip will need cutting, so make it wide enough for your mower to get through in full passes. Allow extra at any bend, since long trailers cut the inside corner."]),
+                    ('Ditches, culverts and wet spots', ["Many country drives cross a roadside ditch on a culvert. The land around it may be public right-of-way or carry a drainage easement, and the pipe has to stay clear. Fences shouldn't block that flow. Look at the drive after a good rain, because soft ground is easier to plan around than to fix later."]),
+                    ('Styles that suit a long view', ["Three- or four-rail board fence is the classic look, and dark colors settle into the landscape. Split rail and crossbuck are more rustic. Vinyl rail skips the painting, which counts when there's this much of it. Some owners use board for the stretch that shows from the road, then change to field fence farther in."]),
+                    ('Gates off the lane', ["Add a gate into each field from the drive while the fence is being built. Place them where a tractor can swing in without a three-point turn. Stout posts are needed at gates, ends and corners, since that's where a long run of fence pulls hardest."]),
+                    ('Before the first post', ["A long line calls for a current survey, because the old tree row may not be the boundary. Rules for road frontage and farm property vary from place to place, and they're updated, so we check with the office that covers your address before the design is final. If a permit applies, you submit it with the diagram we draw."]),
+                ],
+                faqs=[
+                    ('Can we do the driveway in stages?', 'Yes. Many people build the entrance and road frontage first and extend the lane later. Plan the whole route up front so the pieces line up.'),
+                    ("What's the least expensive option for a long drive?", 'Usually wire field fence. A common compromise is board fence at the entrance and wire along the rest.'),
+                    ('Will the fence get in the way of deliveries?', "Not if it's set back far enough. Tell us the largest vehicle that comes in and we'll plan the width around it."),
+                ],
+                related=[R_SPLIT, R_DRIVEWAY, R_HORSE],
+            ),
+        },
+    ),
+    "fence-guides/sun-sand-fence-material": dict(
+        kicker="Fence Guides", photo='hurricane-fence-repair.webp',
+        photo_alt='White vinyl privacy fence with lattice top along a Florida side yard',
+        blurb='How vinyl, wood, aluminum and chain link hold up to full sun, sandy soil and sprinklers.',
+        sites={
+            "springhill": dict(
+                name='Choosing a Fence for a Sunny, Sandy Yard',
+                tagline='Full sun, dry sand and a sprinkler every other morning. Some fences mind that more than others.',
+                meta_title='Best Fence for a Sunny, Sandy Yard in Spring Hill | {brand}',
+                meta='Which fence suits a sunny Spring Hill yard with sandy soil: how vinyl, wood, aluminum and chain link handle UV, heat, sprinklers, mowers and well-water stains, in plain language.',
+                intro=[
+                    "If your yard has more sun than shade and more sand than soil, you've got a typical Spring Hill lot. It drains quickly, which is nice, but it bakes a fence all day and doesn't give the posts much to grip. The good news is that every common fence can work here. They just age in different ways, so pick the kind of upkeep you can live with.",
+                ],
+                glance=[
+                    'Sun is harder on wood than rain',
+                    'Light colors stay cooler',
+                    'Posts matter as much as panels',
+                    'Sprinklers leave marks',
+                    'Match the fence to your upkeep',
+                ],
+                sections=[
+                    ('Vinyl: wash it and forget it', ["Vinyl doesn't rot and never needs stain. White reflects heat and shows less fading, while darker colors get hotter to the touch in July. Ask what the manufacturer's warranty says about fading for the color you like. A hose, a soft brush and some mild soap take care of the green film that shows up on the shady side."]),
+                    ('Wood: good-looking, but it needs you', ["Sun dries wood out, and boards can cup, crack and turn gray. New wood should dry for two to three months before staining, and after that it'll want another coat every few years. If you enjoy that sort of project, wood is a lovely fence. If you're reading this hoping to avoid it, look at the other options."]),
+                    ('Aluminum: open and easy', ["Aluminum won't rust, and its powder-coated finish stands up well to sun. Because it's open, wind passes through and the grass on both sides still gets light. It won't give you privacy, so many people use it in back and put solid panels where the neighbors are closest."]),
+                    ('Chain link: the practical one', ["It's usually the lowest-cost choice for keeping a dog in, and there's very little to maintain. Black vinyl-coated chain link almost disappears against the plants. Coated fabric also has another layer of protection over the metal, which helps where sprinklers hit it."]),
+                    ('Sand changes the post work', ['Whatever you choose, the posts carry it. Loose sand moves more easily than clay, so depth and a solid footing matter, especially for tall solid panels that catch the wind. If you already have a fence that\'s tipping, our guide to <a href="fence-guides/leaning-fence-posts.html">leaning fence posts</a> explains why it happens.']),
+                    ('Sprinklers and well water', ["Sandy yards get watered often, and that water lands somewhere. Well water with iron in it can leave orange stains on any light-colored fence. Turn heads away from the fence or switch to a smaller pattern along that edge. It's cheaper than scrubbing."]),
+                    ('One more check', ["Your community may have a say in material and color, and the county has its own codes, which are revised from time to time. We check the current requirements for your address before you commit, so you're choosing from fences you can actually build."]),
+                ],
+                faqs=[
+                    ('Does vinyl get brittle in the Florida sun?', "Fence-grade vinyl is made with UV protection, and quality matters. Ask to see the manufacturer's warranty before you decide."),
+                    ("What's the easiest fence to look after?", 'Vinyl for privacy, aluminum for an open look. Both mostly need rinsing and a clear strip along the bottom.'),
+                    ('Will grass grow along a solid fence?', 'It depends on which way the fence faces. The shaded side can get thin, and a narrow bed of mulch or stone there also keeps the string trimmer away.'),
+                ],
+                related=[R_VINYL, R_WOOD, R_ALUMINUM],
+            ),
+        },
+    ),
     "fence-guides/replacing-old-wood-fence": dict(
         kicker="Fence Guides", photo="wood",
         photo_alt="New wood privacy fence along a shaded backyard",
