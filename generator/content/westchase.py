@@ -59,25 +59,25 @@ CONTENT = {
     },
 
     "home": {
-        "meta_title": "Westchase Fence | Fence Design & Installation in Westchase & Citrus Park — 76 FENCE Tampa",
-        "meta_description": "Fence design, installation, and replacement for Westchase, Citrus Park, Town 'n' Country, and Egypt Lake-Leto. Association-ready proposals. 813-669-4555.",
+        "meta_title": "Westchase Fence Company | HOA-Ready Fences, Westchase FL",
+        "meta_description": "Westchase, FL fence company for new and replacement vinyl, aluminum and wood fences, with drawings for your association. Free estimates: 813-669-4555.",
         "hero": {
             "eyebrow": "Westchase Fence · 76 FENCE Tampa",
-            "h1": "Fences Designed to Get Approved",
-            "lead": "Vinyl, aluminum, and wood fencing for Westchase and northwest Tampa, whether it's new or replacing the fence that came with the house. We plan it around your association's standards, take out and haul off the old fence, and install the approved design.",
+            "h1": "Westchase Fences Designed to Get Approved",
+            "lead": "Looking for a fence company in Westchase? We install vinyl, aluminum, and wood fences, whether it's your first or a replacement for the one that came with the house. We plan it around your association's standards, take out and haul off the old fence, and install the approved design.",
             "cta": "Start Your Project",
             "badges": ["Association-Ready Proposals", "Tear-Out Itemized in Your Proposal",
                        '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Licensed &amp; Insured"],
         },
         "local": {
             "eyebrow": "Built for Westchase",
-            "title": "Planned Communities, Precise Standards",
-            "intro": "Westchase's villages each come with expectations for how a fence looks. We design to them from day one.",
+            "title": "Fencing in Westchase's Villages",
+            "intro": "Your village can have its own expectations for how a fence looks, on top of the community-wide review. Tell us which one you live in and we'll design around its standards.",
             "cards": [
                 ("Modification Review", "Most Westchase homes need association approval before a fence goes in. We prepare the site plan, specs, and product details reviewers ask for."),
                 ("Matching the Village", "Neighborhood standards often set fence style, height, and color. We confirm yours before recommending a design."),
                 ("Water &amp; Preserve Views", "Lots along ponds and conservation areas often call for open aluminum that keeps the view."),
-                ("Clean Installs", "Irrigation lines, sod, and landscaping get protected — and the crew leaves the yard the way they found it."),
+                ("Replacing an Original Fence", "Even a like-for-like replacement can need review. Check before the old fence comes down, and we'll supply the drawing for your request. See <a href=\"fence-replacement.html\">fence replacement</a>."),
             ],
         },
         "process": {
@@ -303,6 +303,44 @@ CONTENT = {
     },
 
     "towns": {
+        # Pages with their own wording (build_towns.py): titles, intro, local cards and FAQs
+        "pages": {
+            "citrus-park": {
+                'meta_title': 'Citrus Park Fence Company | New &amp; Replacement Fences',
+                'meta_description': ('Citrus Park, FL fence company for new and replacement fences in vinyl, wood and aluminum. Old fence removal itemized. Free written proposal: '
+                 '813-669-4555.'),
+                'title': 'Citrus Park Fence Company',
+                'lead': 'New and replacement fences for Citrus Park homes, with a clear written proposal from 76 FENCE Tampa.',
+                'photo': 'horizontal',
+                'intro': ["Citrus Park has planned subdivisions and older streets close together. One home may need an association's sign-off, while another around the "
+                 'corner has no association at all. We find out which applies before designing anything.',
+                 '76 FENCE Tampa is owned and operated by Tom &amp; Kate Donnelly. Your proposal lists the material, height, color, gates and any old-fence removal, '
+                 'so you can compare it line by line with other quotes.',
+                 'Citrus Park is unincorporated, so Hillsborough County sets the fence rules here. They change, so we check the current ones for your address. If a '
+                 'permit applies, you submit it with the diagram we give you. <a href="faq.html#fence-rules">See the local fence rules</a>.'],
+                'local': {'title': 'Choosing a Fence for Your Citrus Park Home',
+                 'cards': [('In a Planned Subdivision',
+                            "Ask for the approved styles and colors first. Vinyl privacy and black aluminum are common picks, and we'll match the details to your "
+                            "association's list."),
+                           ('On an Older Street', 'You may have more choice. Board-on-board wood or a horizontal design can suit an established home well.'),
+                           ('Backing Onto a Busy Road',
+                            "A solid privacy fence blocks the view of traffic and can soften some of the noise. It won't make a yard silent, so we'd rather say that "
+                            'up front.'),
+                           ("Replacing What's There",
+                            'We list removal and haul-away separately. If you share the line with a neighbor, talk to them early. Our <a '
+                            'href="fence-guides/good-neighbor-fence.html">good-neighbor fence tips</a> can help.')]},
+                'faqs': [('Do I need association approval for a fence in Citrus Park?',
+                  'Only if your home has an association with fence rules. Your closing papers or management company can tell you. If it does, we supply the site '
+                  'plan and product details for your application.'),
+                 ('Who sets the fence rules in Citrus Park?',
+                  "Hillsborough County, because Citrus Park isn't its own city. Your association can add rules on top. We check the county's current requirements "
+                  'for your address.'),
+                 ('Can you remove my old fence?', 'Yes. Removal and haul-away are listed separately in the proposal, so you can see what that part costs.'),
+                 ('What should I compare between fence quotes?',
+                  'Check that each one covers the same footage, height, material, gates and removal, and ask what the workmanship warranty covers. Ours runs <a '
+                  'href="warranty.html">76 weeks</a>.')],
+            },
+        },
         "title": "Fences in {town}",
         "lead": "Fence design and installation for {town} homeowners — from 76 FENCE Tampa.",
         "materials_eyebrow": "Materials",

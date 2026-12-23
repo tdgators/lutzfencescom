@@ -210,12 +210,12 @@ SITE_REMOVED_PAGES = {
 
 def redirect_stub(url):
     """Tiny page that forwards to `url` (GitHub Pages has no server-side redirects).
-    noindex + canonical tell search engines to index the target instead."""
+    An instant refresh plus the canonical is what Google reads as a permanent move. No noindex:
+    it asks Google to drop the old address instead of passing it on to the new one."""
     full = url if url.startswith("https://") else f"https://{SITE['domain']}{url}"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Redirecting&hellip;</title>
-<meta name="robots" content="noindex">
 <link rel="canonical" href="{full}">
 <meta http-equiv="refresh" content="0; url={url}">
 <script>location.replace("{url}" + location.search + location.hash);</script>

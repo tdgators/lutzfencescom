@@ -297,6 +297,82 @@ CONTENT = {
     },
 
     "towns": {
+        # Pages with their own wording (build_towns.py): titles, intro, local cards and FAQs
+        "pages": {
+            "trinity": {
+                'meta_title': 'Fence Company in Trinity, FL | HOA, Pool &amp; Dog Fences',
+                'meta_description': ('Trinity, FL fence company for backyard privacy, pools and dogs. Drawings and product details for your HOA. Licensed and insured. Free quotes: '
+                 '813-669-4555.'),
+                'title': 'Fence Company in Trinity, FL',
+                'lead': "Privacy, pool and dog fencing for Trinity backyards, planned around your HOA's standards by 76 FENCE Tampa.",
+                'photo': 'vinyl',
+                'intro': ["In Trinity, the first question usually isn't which fence you like. It's which fences your association allows. We start there, so you don't fall "
+                 'for a style that gets turned down.',
+                 '76 FENCE Tampa is owned and operated by Tom &amp; Kate Donnelly. We measure the yard, talk through who uses it, and send a written quote with a '
+                 'diagram of the fence line.',
+                 'Trinity is in Pasco County. We check what the county currently asks for at your address, and if a permit applies, you submit it with our diagram. '
+                 '<a href="faq.html#fence-rules">See the local fence rules</a>.'],
+                'local': {'title': 'Planning a Fence in a Trinity Neighborhood',
+                 'cards': [('Start With Your HOA',
+                            'Ask for the current fence standards and the application form. Look for rules on color, height, style and how close to the front of the '
+                            'house a fence can start. Our <a href="hoa-fence-approval-guide.html">HOA approval guide</a> covers the rest.'),
+                           ('Pond Behind the House',
+                            'Many associations want open fencing along water. Aluminum keeps the view, and closer pickets at the bottom help with small dogs. More '
+                            'in <a href="fence-guides/pond-lot-safety-kids-dogs.html">pond lots, kids and dogs</a>.'),
+                           ("Joining a Neighbor's Fence",
+                            "If the house next door already has a fence, tell us. We'll look at whose it is, where it sits against your survey and how the two lines "
+                            'should meet.'),
+                           ('Gates That Fit the Side Yard',
+                            "Measure your mower, bins and anything else that uses the side yard. It's easier to size the gate now than to widen it later.")]},
+                'faqs': [('Does my Trinity HOA have to approve my fence?',
+                  'Most Trinity neighborhoods have an association, so plan on it. You send in the application, and we give you the fence diagram and product details '
+                  'to go with it. Wait for written approval before installation.'),
+                 ('Which county handles fence rules in Trinity?',
+                  'Pasco County. Rules change, so we check the current requirements for your address instead of relying on what a neighbor was told.'),
+                 ("What's a good fence for a small dog?",
+                  "Aluminum with extra pickets along the bottom, or a solid privacy fence set close to the ground. We'll look at the low spots in your yard too, "
+                  "because that's where small dogs get out."),
+                 ('Can you fence around a pool in Trinity?',
+                  "Yes. We build aluminum and vinyl pool barriers with self-closing, self-latching gates, planned around Florida's residential pool safety "
+                  'requirements.')],
+            },
+            "odessa": {
+                'meta_title': 'Fence Company in Odessa, FL | Yards, Lake Lots &amp; Acreage',
+                'meta_description': ('Odessa, FL fence company for new neighborhoods, lake lots and acreage. Privacy, aluminum, split rail and wide gates. Free written quotes: '
+                 '813-669-4555.'),
+                'title': 'Fence Company in Odessa, FL',
+                'lead': "Fencing for Odessa's new neighborhoods, lake lots and larger properties, from 76 FENCE Tampa.",
+                'photo': 'split-rail',
+                'intro': ['An Odessa fence might be 100 feet of vinyl behind a new house or a long line around a few acres. Those are different jobs, so we look at the '
+                 'property before we talk about materials.',
+                 "You'll work with 76 FENCE Tampa, owned and operated by Tom &amp; Kate Donnelly. Your quote is in writing and shows the fence line and each gate.",
+                 'Odessa addresses can fall in Pasco or Hillsborough County. We confirm which one covers yours and check its current requirements. If you need a '
+                 'permit, you submit it with the diagram we provide. <a href="faq.html#fence-rules">See the local fence rules</a>.'],
+                'local': {'title': 'Fencing Different Odessa Properties',
+                 'cards': [('New Neighborhoods',
+                            "The yard may still be settling and the sod may be new. Get your HOA's fence standards early, and tell us where the sprinkler lines run. "
+                            'If you\'re in <a href="fence-company-starkey-ranch-fl.html">Starkey Ranch</a>, see that page too.'),
+                           ('Lake Lots',
+                            'Think about the view, the slope and wet ground near the shore. Open aluminum is a common pick by the water, with privacy panels only '
+                            'where you need them.'),
+                           ('Acreage',
+                            'Long runs add up, so spend where it counts: a sturdy front, gates wide enough for a trailer, and simpler fencing along the back.'),
+                           ('More Than One Fence',
+                            'You can mix them. Privacy by the patio and split rail or chain link farther out often makes more sense than one style everywhere. Split '
+                            'rail needs mesh if you have dogs.')]},
+                'faqs': [('Is Odessa in Pasco or Hillsborough County?',
+                  'Odessa addresses are found in both. The county matters because each sets its own fence rules, so we confirm yours before finishing the plan.'),
+                 ("What's the most affordable way to fence a large lot?",
+                  'Chain link usually costs the least per foot. Many owners use it, or another open style, on the long back stretches and put the nicer fence where '
+                  'people see it.'),
+                 ('How wide should my gate be?',
+                  "Measure the widest thing that has to go through, such as a boat trailer or mower, then leave room to turn. We'll check the approach with you, not "
+                  'just the opening.'),
+                 ('Do Odessa homes need HOA approval?',
+                  'It depends on the neighborhood. Newer planned communities usually do, while many older and larger properties have no association. Check your '
+                  "closing papers if you aren't sure.")],
+            },
+        },
         "title": "Backyard Fences in {town}",
         "lead": "Pet-friendly, pool-safe fencing for {town} families — from 76 FENCE Tampa.",
         "materials_eyebrow": "Options",

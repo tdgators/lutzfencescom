@@ -41,6 +41,8 @@ def build_towns():
         intro = COPY['town_intros'][i % len(COPY['town_intros'])].format(**fmt)
         why = COPY['town_why'][i % len(COPY['town_why'])].format(**fmt)
         permit = COPY['town_permit'][i % len(COPY['town_permit'])].format(**fmt)
+        # A page's own wording (content towns.pages.<slug>); anything it leaves out uses the shared town wording.
+        own = T(f"towns.pages.{slug}", {})
         note = T(f"towns.notes.{slug}")
         note_html = f"\n        <p>{note}</p>" if note else ""
         near = neighbors(i)
@@ -54,9 +56,20 @@ def build_towns():
   <a class="more" href="{m['slug']}.html">Learn More &rarr;</a>
 </div>''' for m in MATERIALS[:6])
 
-        content = page_hero(f"Serving {name}, {SITE['state']}", tt("title", "Fence Company in {town}, {state}", **fmt),
-            tt("lead", "Residential &amp; commercial fence installation, repair, and maintenance for {town} and the surrounding {region} area.", **fmt),
+        content = page_hero(f"Serving {name}, {SITE['state']}", own.get("title") or tt("title", "Fence Company in {town}, {state}", **fmt),
+            own.get("lead") or tt("lead", "Residential &amp; commercial fence installation, repair, and maintenance for {town} and the surrounding {region} area.", **fmt),
             [("Home", "index.html"), ("Service Areas", "service-areas.html"), (name, None)])
+
+        intro_html = (f"""<p>{intro}</p>
+        <p>{why}</p>
+        <p>{permit} <a href="faq.html#fence-rules">See the local fence rules</a>.</p>{note_html}""" if "intro" not in own
+                      else "\n        ".join(f"<p>{p}</p>" for p in own["intro"]))
+        local_html = ""
+        if "local" in own:
+            local_cards = "".join(f'<div class="card"><h3>{h}</h3><p>{p}</p></div>' for h, p in own["local"]["cards"])
+            local_html = f"""
+    <div class="section-head" style="margin-top:48px"><h2>{own["local"]["title"]}</h2></div>
+    <div class="grid grid-2">{local_cards}</div>"""
 
         parts = {
             "intro": lambda alt: f'''
@@ -64,12 +77,10 @@ def build_towns():
   <div class="container">
     <div class="split">
       <div>
-        <p>{intro}</p>
-        <p>{why}</p>
-        <p>{permit} <a href="faq.html#fence-rules">See the local fence rules</a>.</p>{note_html}
+        {intro_html}
       </div>
-      <div class="tile-img">{fence_illustration(TOWN_HERO_KINDS[i % len(TOWN_HERO_KINDS)])}</div>
-    </div>
+      <div class="tile-img">{fence_illustration(own.get("photo") or TOWN_HERO_KINDS[i % len(TOWN_HERO_KINDS)])}</div>
+    </div>{local_html}
   </div>
 </section>
 ''',
@@ -104,7 +115,7 @@ def build_towns():
   <div class="container">
     <div style="max-width:800px;margin:0 auto">
       <div class="section-head"><h2>{tt("faq_title", "{town} Fence FAQs", **fmt)}</h2></div>
-      {faq_accordion(town_faqs)}
+      {faq_accordion(own.get("faqs") or town_faqs)}
     </div>
   </div>
 </section>
@@ -116,6 +127,6 @@ def build_towns():
 {warranty_callout("your fence")}
 {cta_banner(tt("cta_title", "Ready for a Free {town} Estimate?", **fmt), tt("cta_sub", "Call, text, or request a quote online and we'll get right back to you.", **fmt))}
 '''
-        title = tt("meta_title", "Fence Company in {town}, {state} | {brand}", **fmt)
-        desc = tt("meta_description", "{brand} installs and repairs vinyl, wood, aluminum, chain link, and composite fencing in {town}, {state}. Free estimates — call " + SITE['phone'] + ".", **fmt)
+        title = own.get("meta_title") or tt("meta_title", "Fence Company in {town}, {state} | {brand}", **fmt)
+        desc = own.get("meta_description") or tt("meta_description", "{brand} installs and repairs vinyl, wood, aluminum, chain link, and composite fencing in {town}, {state}. Free estimates — call " + SITE['phone'] + ".", **fmt)
         write(f"fence-company-{slug}-fl.html", page(title, desc, f"fence-company-{slug}-fl.html", content))

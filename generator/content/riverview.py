@@ -476,6 +476,47 @@ CONTENT = {
                             "sections": [("Near ponds and swales", ["On lots that slope toward a pond or drainage swale, erosion can undermine fence posts. A low wall can level the fence line and keep soil from washing away."])], "glance": ["Erosion control", "Stable fence base"]},
     },
     "towns": {
+        # Pages with their own wording (build_towns.py): titles, intro, local cards and FAQs
+        "pages": {
+            "riverview": {
+                'meta_title': 'Fence Company in Riverview, FL | Privacy, Dog &amp; Pool Fences',
+                'meta_description': 'Riverview, FL fence company for privacy, dog and pool fences, gates and replacements. Clear steps and itemized written quotes. Call 813-669-4555.',
+                'title': 'Fence Company in Riverview, FL',
+                'lead': 'Privacy, dog and pool fences, gates and replacements for Riverview homes, explained step by step by 76 FENCE Tampa.',
+                'photo': 'wood',
+                'intro': ["Whether it's your first fence or you're replacing the one the builder put in, we'll walk the yard with you and explain what it takes. Then you get "
+                 'an itemized quote to think over.',
+                 'Tom &amp; Kate Donnelly own 76 FENCE Tampa, so the people explaining your Riverview quote are the ones accountable for the result.',
+                 'Riverview is unincorporated Hillsborough County, with newer master-planned subdivisions as well as older streets and lots along the Alafia River. '
+                 'We look up what your address needs, and if a permit applies, you submit it with our fence diagram. <a href="faq.html#fence-rules">See the local '
+                 'fence rules</a>.'],
+                'local': {'title': 'Common Riverview Fence Projects',
+                 'cards': [('Dog Fences',
+                            "Tell us your dog's size and whether it digs, jumps or squeezes through gaps. That decides the height, the picket spacing and what "
+                            'happens at the bottom of the fence. See <a href="dog-fence.html">dog fences</a>.'),
+                           ('Small Backyards',
+                            'On a compact lot, gate swing and side-yard access matter as much as the fence. We wrote a guide to <a '
+                            'href="fence-guides/small-backyard-fence.html">fencing a small backyard</a>.'),
+                           ('Old Builder Fences',
+                            "If yours is leaning or the pickets are splitting, we can price the removal and the new fence together. Here's <a "
+                            'href="fence-guides/replacing-builder-fence.html">what to expect</a>.'),
+                           ('Pond and River Lots',
+                            'Open aluminum keeps the view and lets air through. Low ground near the water can affect where posts go, so we look at that on the '
+                            'visit.')]},
+                'faqs': [('What kind of dog fence works best in Riverview?',
+                  "For most dogs, a solid privacy fence they can't see through is the calmest choice. For pond lots or HOAs that want open fencing, aluminum with "
+                  'close pickets at the bottom works for many smaller dogs.'),
+                 ('Do I need a permit for a fence in Riverview?',
+                  'It can depend on the type of fence, where it goes and whether it encloses a pool. Hillsborough County sets the rules and they change, so we check '
+                  'what your address needs. You submit any permit with the diagram we provide.'),
+                 ('Does my HOA have to approve the fence first?',
+                  'In most Riverview subdivisions, yes. Get the approval in writing before anything is installed. We prepare the drawing and product details for '
+                  'your application.'),
+                 ('Do I have to call 811?',
+                  "Florida law calls for a locate request at least 2 full business days before digging, and it's free. On our jobs, we file the ticket. Private "
+                  "lines, like sprinklers or pool wiring, aren't marked, so point those out to us.")],
+            },
+        },
         "title": "Fence Installation in {town}, FL",
         "lead": "Privacy, pool, dog and gate fencing for {town} homeowners, explained step by step by 76 FENCE Tampa.",
         "materials_eyebrow": "Options",

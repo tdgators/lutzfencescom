@@ -166,12 +166,12 @@ CONTENT = {
 
     # ------------------------------------------------------------------ homepage
     "home": {
-        "meta_title": "Valrico Fence | Fence Installation in Valrico, FL — 76 FENCE Tampa",
-        "meta_description": "Backyard privacy, pool, pasture and driveway gate fencing for Valrico, Bloomingdale, Dover, Durant and River Hills. Licensed and insured. Call 813-669-4555.",
+        "meta_title": "Valrico Fence Company | Fence Installation in Valrico, FL",
+        "meta_description": "Fence installation in Valrico, FL for backyards, pools and acreage, plus walk, double and driveway gates. Free written estimates. Call 813-669-4555.",
         "hero": {
             "eyebrow": "Valrico Fence · 76 FENCE Tampa",
-            "h1": "From the Back Porch to the Back Acre",
-            "lead": "Valrico lots often start as a backyard and end as open land. We fence both, with one layout, one crew and one quote.",
+            "h1": "Valrico Fence Installation, From Back Porch to Back Acre",
+            "lead": "Need a fence company in Valrico? We install privacy, pool and pasture fencing for subdivision yards and open land, with one layout, one crew and one written quote.",
             "cta": "Schedule a Property Walk",
             "badges": ["Yard &amp; Acreage Fencing", "Driveway &amp; Farm Gates",
                        '<a href="warranty.html" style="color:inherit">76-Week Warranty</a>', "Owner-Led Team"],
