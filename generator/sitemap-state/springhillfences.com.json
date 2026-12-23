@@ -88,12 +88,16 @@
   "lastmod": "2026-12-18"
  },
  "/fence-guides/": {
-  "hash": "8814b97bf508c72bc5e928fbe037a774b4d855de1ecb43d82cdde3c081fbca7c",
-  "lastmod": "2026-12-18"
+  "hash": "a20a6796c47e4576481ef640953fd5968cd0e3a733ea3960d25db12c24df61a3",
+  "lastmod": "2026-12-23"
  },
  "/fence-guides/leaning-fence-posts/": {
   "hash": "5e0f70ae31bfbcc378a57cb2206076cabea51a52f7b25b264f47d7ae963ab478",
   "lastmod": "2026-12-18"
+ },
+ "/fence-guides/sun-sand-fence-material/": {
+  "hash": "4dbf37caa15ed508d27602dae8b337ef24a1e6223d34ba81e96dd18f121e3e00",
+  "lastmod": "2026-12-23"
  },
  "/fence-materials/": {
   "hash": "0462c1ed611b818914885eb2aeb260203b81f3ffd537163a937f048132d4ea23",

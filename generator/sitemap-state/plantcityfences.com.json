@@ -88,12 +88,16 @@
   "lastmod": "2026-12-18"
  },
  "/fence-guides/": {
-  "hash": "151a8b0cfb47ba6c671ff81f101988da8776f0b895906356f40cb27e9ce9a644",
-  "lastmod": "2026-12-18"
+  "hash": "932a7ccb069f49623460e6086aa514f24b0d1b717b1c9c8828088d642a255fea",
+  "lastmod": "2026-12-23"
  },
  "/fence-guides/farm-ranch-gates/": {
   "hash": "8b4335d7697dab1c8016bed7792f12656b89eb578572dfb38ae504532224fb8b",
   "lastmod": "2026-12-18"
+ },
+ "/fence-guides/garden-orchard-fence/": {
+  "hash": "1f12e1ac5c9c7f5a75ce41e664b5162a503d26153eb00bbc53223dca3042575d",
+  "lastmod": "2026-12-23"
  },
  "/fence-materials/": {
   "hash": "7c84b545d43b097eab926eda4f7734d45d5ff5bc989d2a847783ad1048c0dcc1",
