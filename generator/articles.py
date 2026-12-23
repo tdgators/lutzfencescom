@@ -249,7 +249,7 @@ ARTICLES = {
                     ("What's the least expensive option for a long drive?", 'Usually wire field fence. A common compromise is board fence at the entrance and wire along the rest.'),
                     ('Will the fence get in the way of deliveries?', "Not if it's set back far enough. Tell us the largest vehicle that comes in and we'll plan the width around it."),
                 ],
-                related=[R_SPLIT, R_DRIVEWAY, R_HORSE],
+                related=[R_SPLIT, R_DRIVEWAY, ("Pasture &amp; Livestock Fence Basics", "fence-guides/pasture-livestock-fence-basics.html", "Choosing a fence for the animals behind it.")],
             ),
         },
     ),
