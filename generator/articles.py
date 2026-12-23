@@ -62,6 +62,180 @@ R_PICKET = ("Picket Fence", "picket-fence.html", "The classic front-yard fence."
 R_SOLAR = ("Fencing Around Ground-Mounted Solar", "fence-guides/ground-mounted-solar-fence.html", "What to plan before fencing an array.")
 
 ARTICLES = {
+    "fence-guides/replacing-old-wood-fence": dict(
+        kicker="Fence Guides", photo="wood",
+        photo_alt="New wood privacy fence along a shaded backyard",
+        blurb="What turns up when an old wood fence comes out, and how to plan for it.",
+        sites={
+            "brandon": dict(
+                name="Replacing an Old Wood Fence: What Turns Up",
+                tagline="An old fence hides a few things. It's better to know about them before the new one is ordered.",
+                meta_title="Replacing an Old Wood Fence in Brandon, FL | {brand}",
+                meta="What Brandon homeowners find when an old wood fence comes out: lines that don't match the survey, tree roots, vines, buried concrete and shared fences, plus choosing what goes back.",
+                intro=["Plenty of Brandon backyards still have a wood fence that's been patched more than once. A new picket here, a propped-up post there, and eventually there's more patch than fence. Taking it out is the simple part. What slows a job down is what the old fence was hiding, so here's what to look for while it's still standing."],
+                glance=["Compare the old line to your survey", "Look for roots and vines", "Ask who owns a shared fence", "Decide on wood or a new material", "Check current local rules"],
+                sections=[
+                    ("The old line may not be the property line", [
+                        "People tend to treat an old fence as the boundary. Often it isn't. It may have been set a foot or two inside the lot to dodge a tree, or it may have drifted over the line when someone rebuilt it years ago. Putting the new fence in the same holes repeats the mistake.",
+                        "Dig out your survey before you ask for a quote. We need a copy before we build, and it settles the question of where the new fence belongs.",
+                    ]),
+                    ("Roots, vines and things that grew in", [
+                        "Trees that were saplings when the fence went up may now have roots right where the posts need to go. Sometimes the answer is to shift a post or change the spacing. Cutting large roots can hurt the tree, so point out any tree you want to keep.",
+                        "Vines are the other surprise. They can be the only thing holding a rotten panel upright. We can remove some growth, with any charge shown on your quote. A line that's badly overgrown may need a clearing company first.",
+                    ]),
+                    ("What's under the ground", [
+                        "Old posts were often set in concrete, and a fence that's been repaired a few times can have two or three footings side by side. Irrigation lines and low-voltage lighting wires also tend to run along fences. Utility locates don't usually mark those private lines, so show us where yours are if you know.",
+                    ]),
+                    ("When the fence is shared", [
+                        "If your neighbor's yard is on the other side, find out who owns the old fence before anyone takes it down. Check your survey and your closing papers, then have a friendly conversation. Agree on the date, who's paying, and what happens with their dog while the line is open. A short note in writing saves arguments later.",
+                    ]),
+                    ("Wood again, or something else?", [
+                        "Wood is still a good choice if you like the look and don't mind looking after it. New wood needs two to three months to dry before it's stained. If you're replacing the fence because you're tired of the upkeep, vinyl gives you the same privacy without staining, and aluminum suits a side where you'd rather see out.",
+                        "You can also mix them: privacy along the back and something open near the front. Just plan where the two styles meet so the change looks intentional.",
+                    ]),
+                    ("Don't assume the old rules still apply", [
+                        "A fence that was fine when it was built isn't automatically fine to rebuild the same way. Local codes and ordinances change, and height, placement and permit rules can depend on your address and the type of fence. We check the current requirements with the local office before we build. If you need a permit, you submit it as the owner, and we give you the fence diagram to go with it.",
+                    ]),
+                ],
+                faqs=[
+                    ("Can the new fence go exactly where the old one was?", "Often, but not always. We compare the old line with your survey first, because old fences aren't always on the right spot."),
+                    ("Can I keep part of the old fence?", "If a section is solid, sometimes. The new boards won't match the old ones in color for a while, and the older section will likely wear out first."),
+                    ("How soon can I stain a new wood fence?", "Give it two to three months to dry. We offer staining for fences we installed."),
+                ],
+                related=[R_REPLACE, R_WOOD, R_VINYL],
+            ),
+        },
+    ),
+    "fence-guides/small-backyard-fence": dict(
+        kicker="Fence Guides", photo="picket",
+        photo_alt="White picket fence enclosing a small yard between two homes",
+        blurb="Getting privacy and access in a small yard without making it feel boxed in.",
+        sites={
+            "riverview": dict(
+                name="Fencing a Small Backyard",
+                tagline="When every foot counts, where the fence goes matters as much as what it's made of.",
+                meta_title="Small Backyard Fence Ideas in Riverview, FL | {brand}",
+                meta="Fence ideas for small Riverview backyards: where to use privacy and where to stay open, colors that feel lighter, gates that save space, side yards, drainage and AC access.",
+                intro=["Many newer Riverview homes sit close to their neighbors, with a compact yard behind and a narrow strip down each side. A fence can turn that into a private outdoor room, or it can make it feel like a hallway. The difference comes down to a handful of choices you make before anything is built."],
+                glance=["Put privacy where you're overlooked", "Stay open where there's a view", "Choose gates that swing the right way", "Keep room around the AC", "Don't block drainage"],
+                sections=[
+                    ("Decide which sides need privacy", [
+                        "Sit where you'd actually sit, on the patio or by the grill, and look around. Usually one or two directions feel exposed and the rest are fine. Solid panels belong on those sides. If the back of the yard faces a pond or open space, a see-through fence there makes the whole yard feel longer, and your HOA may want it anyway.",
+                    ]),
+                    ("Keep it from feeling closed in", [
+                        "Light colors bounce sunlight around, while a dark solid fence can feel heavy up close. Horizontal lines make a short run look wider, if your association allows that style. Semi-privacy panels, or a lattice top, let in some air and light and still block most of the view.",
+                        "Tall isn't always better either. In a small yard a tall solid fence also throws more shade, which matters if you're trying to grow grass along it.",
+                    ]),
+                    ("Gates that don't eat the yard", [
+                        "A gate needs clear space to swing, and in a tight side yard that space may be your only path. Think about which way it should open and what's behind it: trash carts, a hose reel, the AC unit. Measure your mower and carts before you pick a width. It's an easy thing to check now and an annoying thing to discover later.",
+                    ]),
+                    ("The side yard is a work area", [
+                        "Most of the equipment lives there: the AC condenser, the electric meter, cleanouts and hose bibs. Leave room for a technician to work and for air to move around the condenser, and make sure the meter can still be reached. We mark these on the site visit so a post doesn't end up in the way.",
+                    ]),
+                    ("Let the water through", [
+                        "Homes that sit close together often share a shallow swale between them that carries rain to the street or a pond. A fence can usually cross that area, but it shouldn't dam it. Keep the bottom of the fence clear of the flow line, and don't fill the swale to level the ground. Your survey will show if a drainage easement runs there too.",
+                    ]),
+                    ("Check the rules for your lot", [
+                        "On a small lot, a foot or two of setback is a real piece of the yard. City and county rules vary and get updated, and your HOA may have its own. We check with the local office on what applies now, before the layout is final, so the plan you approve is one you can build.",
+                    ]),
+                ],
+                faqs=[
+                    ("Will a privacy fence make my yard look smaller?", "It can if it's dark and solid on every side. Using privacy only where you need it, with lighter colors or an open section, keeps the yard feeling bigger."),
+                    ("Can I connect to my neighbor's fence?", "Only with their permission, and the HOA may have a say. We generally prefer your fence to stand on its own posts so it doesn't depend on theirs."),
+                    ("Do I need to fence the whole yard?", "No. Many people fence the back and sides and tie into the house, and some only screen the patio."),
+                ],
+                related=[("Semi-Privacy Fence", "semi-privacy-fence.html", "Airflow and light with most of the privacy."), R_GATES, R_PICKET],
+            ),
+        },
+    ),
+    "fence-guides/hoa-fence-application-mistakes": dict(
+        kicker="Fence Guides", photo="hurricane-fence-repair.webp",
+        photo_alt="White vinyl privacy fence with lattice top along a Florida side yard",
+        blurb="The small gaps that stall an HOA fence application, and how to avoid them.",
+        sites={
+            "wesleychapel": dict(
+                name="Why HOA Fence Applications Get Sent Back",
+                tagline="Most delays aren't about the fence. They're about something missing from the paperwork.",
+                meta_title="HOA Fence Application Mistakes in Wesley Chapel | {brand}",
+                meta="Common reasons HOA fence applications stall in Wesley Chapel: vague descriptions, missing surveys, old guidelines, unmarked gates and easements, and what to have ready before you apply.",
+                intro=["If you live in Seven Oaks, Meadow Pointe, Epperson or most other Wesley Chapel communities, your fence probably starts with an application. Reviewers can only approve what's in front of them. When something is missing or unclear, the packet comes back and you wait for another review. These are the gaps to close before you send it."],
+                glance=["Use the current guidelines", "Mark the fence line on a survey", "Name the exact style and color", "Show every gate", "Wait for written approval"],
+                sections=[
+                    ("Working from old guidelines", [
+                        "Associations revise their rules, and the copy in your closing folder may be out of date. So might your neighbor's fence, which could have been approved under an earlier version. Ask the management company for the current fence guidelines and the current form before you choose anything.",
+                    ]),
+                    ("A description that's too vague", [
+                        "\"White vinyl fence\" leaves a reviewer guessing. Is it full privacy, semi-privacy or picket? How tall? Which white? Spell out the style, height, color and post cap, and attach a picture of that exact product. We give you those details for the fence you pick.",
+                    ]),
+                    ("No clear line on the survey", [
+                        "A sketch on notebook paper is a common reason for questions. Use a copy of your property survey and draw the fence where it will really go, including where it meets the house and how far it sits from each property line. If you can't find your survey, look through your closing papers or ask the title company. Do that early, since it's the piece people most often have to hunt for.",
+                    ]),
+                    ("Gates, easements and CDD land left off", [
+                        "Show each gate, its width and which way it swings. If the survey has an easement, mark it, and keep the fence out of it unless you know it's allowed. In communities with a CDD, the ground behind your lot may belong to the district. A plan that shows you've noticed gets fewer questions than one that ignores it.",
+                    ]),
+                    ("Mixing up HOA approval and local rules", [
+                        "They're two separate checks. Your association looks at its own standards. The county or city has its own codes and ordinances, and those can change from year to year. A yes from one doesn't cover the other. We check the current local requirements for your address, and you submit any permit as the property owner, with our fence diagram attached.",
+                    ]),
+                    ("Starting before the answer comes back", [
+                        "A verbal okay from a board member isn't approval. Wait for the written decision and read it for conditions, such as a different color or a gate moved a few feet. Building first can mean paying to change a brand-new fence.",
+                    ]),
+                    ("Have this ready before you apply", [
+                        "Put these in one folder: the current guidelines, the completed form, your survey with the fence and gates drawn on it, a product sheet with the color, and any contractor paperwork they ask for. Our <a href=\"hoa-fence-approval-guide.html\">HOA approval guide</a> walks through the process step by step.",
+                    ]),
+                ],
+                faqs=[
+                    ("My neighbor has the same fence. Is mine automatically approved?", "No. Rules may have changed since theirs was approved, and your lot may be treated differently, for example if it backs up to a pond."),
+                    ("Do you submit the HOA application for me?", "The application comes from you as the owner. We give you the fence diagram and product details to include."),
+                    ("What if they ask for changes?", "Send us their comments. We can adjust the style, color or layout and give you an updated diagram to send back."),
+                ],
+                related=[R_HOA_GUIDE, R_VINYL, R_ALUMINUM],
+            ),
+        },
+    ),
+    "fence-guides/fence-on-a-slope": dict(
+        kicker="Fence Guides", photo="aluminum",
+        photo_alt="Black aluminum fence running along a gentle slope",
+        blurb="Stepped or following the ground: how a fence handles a yard that isn't flat.",
+        sites={
+            "valrico": dict(
+                name="Fencing a Sloped Yard",
+                tagline="A fence can step down a slope or follow it. Which one suits you depends on the yard and the material.",
+                meta_title="Fencing a Sloped Yard in Valrico, FL | {brand}",
+                meta="How a fence handles a sloped Valrico yard: stepped panels or a line that follows the ground, which materials suit each, closing gaps for dogs, gates on a grade, and water runoff.",
+                intro=["Florida has a reputation for being flat, and then you try to run a level fence across a real backyard. Some Valrico lots drop noticeably from the house to the back line, and even a gentle grade adds up over a long run. That's no reason to skip the fence. It just means deciding how the fence will deal with the slope before the posts go in."],
+                glance=["Stepped or following the grade", "Some materials bend to a slope better", "Close the gaps under the steps", "Hang gates on the flattest spot", "Leave a path for rain"],
+                sections=[
+                    ("Two ways down a hill", [
+                        "A stepped fence keeps each panel level and drops the next one a little lower, like a staircase. It looks crisp, but it leaves a triangle of open space under the low end of each panel. The steeper the ground, the bigger the triangle.",
+                        "A fence that follows the grade is called racked. The posts stay upright while the rails tilt to match the ground, so the bottom stays close to the soil. It looks smoother on a long, steady slope and leaves fewer gaps.",
+                    ]),
+                    ("What each material can do", [
+                        "Wood is the most flexible, because it can be built board by board to fit the ground. Many aluminum panels can rack, up to a limit set by the panel. Chain link handles gradual changes well. Solid vinyl panels have less give, so they're often stepped on anything more than a mild slope.",
+                        "If you have your heart set on one style, tell us early. We'll measure the drop and tell you whether that panel can follow it or needs to step.",
+                    ]),
+                    ("Dealing with the gaps", [
+                        "A small gap under a step may not bother you. It will interest a beagle. Options include shorter steps, boards trimmed to fit the ground on a wood fence, or a bit of grading. Piling soil against the fence isn't a good fix, since damp dirt shortens the life of wood and washes out anyway.",
+                        "If the fence is part of a pool barrier, gaps matter for safety and inspection, so mention the pool at the start.",
+                    ]),
+                    ("Gates need level ground", [
+                        "A gate that swings uphill will scrape. Where we can, we put gates on the flattest part of the line or have them swing toward the low side. For a wide opening on a sloping drive, a slide gate can work better, provided there's a level run beside it.",
+                    ]),
+                    ("Water runs downhill too", [
+                        "In a summer storm, a slope sends water straight at the low end of the fence. Leave it somewhere to go. A solid fence that sits tight to the ground across that path collects leaves and mulch, and the soil around the posts can wash out. After the first few big rains, walk the line and look for bare spots around the footings.",
+                    ]),
+                    ("Height on a slope, and the local rules", [
+                        "On uneven ground, the same fence can measure differently depending on where you hold the tape. Codes and ordinances set how height is measured and where a fence can go, and they're updated from time to time. We check what currently applies to your address with the local office before settling the design. An HOA, if you have one, may have its own answer.",
+                    ]),
+                ],
+                faqs=[
+                    ("Is a fence on a slope more expensive?", "It can be, because of extra labor, longer posts or custom cutting. We look at the grade on the site visit, and your quote shows the price for your yard."),
+                    ("Can the top of the fence stay perfectly level?", "On a mild slope, sometimes. Over a bigger drop, a level top means a very tall fence at the low end, so stepping usually makes more sense."),
+                    ("Should I level the yard first?", "Usually not just for the fence. If you're already planning grading or a retaining wall, do that work first so the posts go into finished ground."),
+                ],
+                related=[R_WOOD, R_ALUMINUM, R_GATES],
+            ),
+        },
+    ),
     "fence-guides/fence-next-to-preserve": dict(
         kicker="Fence Guides", photo="fence-replacement.webp",
         photo_alt="Long board-on-board wood privacy fence beside a green Florida lawn",
