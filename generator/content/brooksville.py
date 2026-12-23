@@ -194,7 +194,7 @@ CONTENT = {
         ("Are you licensed and insured?",
          "Yes. 76 FENCE Tampa serves communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties, is licensed, and carries general liability and workers' compensation insurance. We can send you a certificate of insurance on request."),
         ("Do I need a permit for a fence in Brooksville or Hernando County?",
-         "It depends on your address. The City of Brooksville has its own fence rules. In unincorporated Hernando County, a permit is required for fences 7 feet or taller, and shorter ones still have to follow the county's height and placement rules. A fence that's part of a pool barrier has to meet Florida's pool law. We check the requirements for your address. If a permit is needed, the owner submits it, and we provide the fence diagram."),
+         "It depends on your address. The City of Brooksville has its own fence rules. Outside the city, Hernando County's rules apply. Codes change, and what's required can depend on the fence and where it sits. A fence that's part of a pool barrier has to meet Florida's pool law. We check the requirements for your address. If a permit is needed, the owner submits it, and we provide the fence diagram."),
         ("Do you build fencing on acreage and small farms?",
          "Yes. Split rail, ranch-style wood, and wire-mesh combinations are common on larger Hernando County properties. We'll walk the line with you and plan corners, gates, and equipment access. For large-animal pasture fencing, ask us — we'll tell you honestly whether it's the right fit for our crews."),
         ("Can you install a fence on a hill or sloped yard?",

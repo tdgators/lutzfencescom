@@ -219,7 +219,7 @@ SITES = {
                 ("Do I need HOA approval for a fence in New Tampa?",
                  "Almost always. Most New Tampa and North Tampa neighborhoods — including Tampa Palms, Hunter's Green, Cross Creek, and K-Bar Ranch — have architectural review. We'll help you pick an approvable design and prepare what your committee needs."),
                 ("Do I need a permit for a fence in Tampa?",
-                 "It depends on your address. Tampa, Temple Terrace and unincorporated Hillsborough County each set their own rules. Temple Terrace requires a permit, and the county exempts wood, PVC and chain link fences. We confirm the rules for your address and give you a fence diagram to submit if a permit is needed."),
+                 "It depends on your address. Tampa, Temple Terrace and unincorporated Hillsborough County each set their own rules, and those rules change. We confirm the current ones for your address and give you a fence diagram to submit if a permit is needed."),
                 ("What fence works best for a home that backs up to a preserve or pond?",
                  "Aluminum is the most popular choice, because it secures the yard without blocking the view, and it's often what HOAs require on water and preserve lots. We'll also check for easements and setbacks before we lay out the line."),
             ],
@@ -275,7 +275,7 @@ SITES = {
                 "We serve communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and are licensed and insured, and we provide the fence diagram when a {town} project needs a Hillsborough County permit.",
             ],
             town_permit=[
-                "{town} is in unincorporated Hillsborough County, where wood, PVC and chain link fences are on the county's permit-exempt list. Zoning rules still apply, so we check the requirements for your address.",
+                "{town} is in unincorporated Hillsborough County, so the county's codes apply. They change from time to time, so we check the current requirements for your address.",
                 "Deed-restricted sections of {town} can have their own rules on fence height and style. We'll help you check before you choose a design.",
             ],
         ),
