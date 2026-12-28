@@ -163,7 +163,7 @@ SITES = {
                 "From small backyards to multi-acre lots, {brand} installs and repairs fencing throughout {town}. Tell us what you need to keep in, keep out, or keep private, and we'll recommend the material that fits.",
             ],
             town_why=[
-                "{brand} is owner-operated by Tom &amp; Kate Donnelly and backed by the national {brand} network, so {town} customers get a local point of contact with national buying power.",
+                "{brand} is owner-operated by Tom &amp; Kate Donnelly and backed by the national 76 FENCE network, so {town} customers get a local point of contact with national buying power.",
                 "Every {town} estimate is free, and every installation comes with the manufacturer's warranty plus our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
                 "We serve communities in Hernando, Pasco, Hillsborough, Pinellas, and Polk counties and are licensed and insured, and we check the permit requirements for your {town} address before we quote — no surprises on install day.",
             ],
@@ -229,7 +229,7 @@ SITES = {
                 "Whether your {town} home backs up to a preserve, a pond, or the neighbors, {brand} will recommend a fence that fits the lot, the HOA rules, and your budget.",
             ],
             town_why=[
-                "{brand} is owner-operated by Tom &amp; Kate Donnelly and backed by the national {brand} network — a local team you can reach, with national buying power.",
+                "{brand} is owner-operated by Tom &amp; Kate Donnelly and backed by the national 76 FENCE network — a local team you can reach, with national buying power.",
                 "Every {town} estimate is free, and every installation comes with the manufacturer's warranty plus our <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
                 "We serve communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and are licensed and insured, and we confirm {town} permit and HOA requirements before install day.",
             ],
