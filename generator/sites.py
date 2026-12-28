@@ -96,7 +96,7 @@ SITES = {
                 "Homeowners and businesses in {town} trust {brand} for fence installation because we help with the permit drawings, do the install, and come back for anything that needs fixing down the road.",
             ],
             town_why=[
-                "We're locally owned and operated, backed by the training and manufacturer relationships of the national {brand} network — so you get big-company buying power with small-business accountability.",
+                "We're locally owned and operated, backed by the training and manufacturer relationships of the national 76 FENCE network — so you get big-company buying power with small-business accountability.",
                 "Every {town} estimate is free, and every installation is backed by the manufacturer's warranty plus our own <a href=\"warranty.html\">76-Week Limited Workmanship Warranty</a>.",
                 "We serve communities in Hillsborough, Pasco, Hernando, Pinellas, and Polk counties and are licensed and insured, and we give you a fence diagram to submit if your {town} project needs a permit.",
             ],
