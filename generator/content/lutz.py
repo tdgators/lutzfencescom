@@ -37,8 +37,7 @@ CONTENT = {
                             'Bigger lots may need long runs, wide gates and fencing that suits the animals inside. Start with our <a '
                             'href="horse-pasture-fence.html">horse and pasture fence guide</a>.')]},
                 'faqs': [('Do you repair fences in Lutz?',
-                  "Yes. Send us photos with your address and tell us what's wrong. We'll let you know whether a repair makes sense or whether the fence is near the "
-                  'end of its life.'),
+                  "Often, yes. Send us photos with your address and tell us what's wrong. We'll let you know whether it's a repair we can take on, or whether the fence is near the end of its life."),
                  ('Is my Lutz address in Hillsborough or Pasco County?',
                   'It could be either. Your property tax bill names the county, and we check it as part of planning your fence, because each county sets its own '
                   'rules.'),
